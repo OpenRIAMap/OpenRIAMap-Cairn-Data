@@ -36,5 +36,9 @@
     ]
   ],
   "Class": "BUD",
-  "Kind": "NOM"
+  "Kind": "NOM",
+  "SKind": "CRG",
+  "Builder": "GHZCreeper",
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261129"
 }

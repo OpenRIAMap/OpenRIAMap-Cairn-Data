@@ -9,7 +9,7 @@
   "World": 0,
   "CreateTime": "20260514",
   "CreateBy": "Aunst",
-  "ModifityTime": "20260514",
+  "ModifityTime": "20261129",
   "ModifityBy": "Aunst",
   "CoordG": [
     [
@@ -38,5 +38,7 @@
     ]
   ],
   "Class": "BUD",
-  "Kind": "NOM"
+  "Kind": "NOM",
+  "SKind": "CUL",
+  "Builder": "Miksa12138"
 }

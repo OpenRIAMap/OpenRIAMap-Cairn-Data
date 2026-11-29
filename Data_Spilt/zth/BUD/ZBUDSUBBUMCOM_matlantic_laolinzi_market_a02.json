@@ -5,7 +5,7 @@
   "SKind": "BUM",
   "SKind2": "COM",
   "ID": "ZBUDSUBBUMCOM_matlantic_laolinzi_market_a02",
-  "Name": "A02",
+  "Name": "FFFSkye A02",
   "NofFloor": "1",
   "BuildingID": "ZBUDLARCOM_matlantic_laolinzi_market",
   "Operator": "抹岚工商部",
@@ -37,5 +37,7 @@
         ]
       ]
     ]
-  ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261129"
 }

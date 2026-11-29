@@ -1,0 +1,42 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "SUB",
+  "SKind": "BUM",
+  "SKind2": "COM",
+  "ID": "ZBUDSUBBUMCOM_matlantic_laolinzi_market_b05",
+  "Name": "B05",
+  "NofFloor": "1",
+  "BuildingID": "ZBUDLARCOM_matlantic_laolinzi_market",
+  "CreateBy": "Aunst",
+  "CreateTime": "20261129",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -5150,
+          -64,
+          -8219
+        ],
+        [
+          -5137,
+          -64,
+          -8219
+        ],
+        [
+          -5137,
+          -64,
+          -8232
+        ],
+        [
+          -5150,
+          -64,
+          -8232
+        ]
+      ]
+    ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261129"
+}

@@ -1,0 +1,41 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "SUB",
+  "SKind": "BUM",
+  "SKind2": "COM",
+  "ID": "ZBUDSUBBUMCOM_matlantic_laolinzi_market_b02",
+  "Name": "云芝杂货铺 B02",
+  "NofFloor": "1",
+  "BuildingID": "ZBUDLARCOM_matlantic_laolinzi_market",
+  "Operator": "yunzhi__",
+  "CreateBy": "Aunst",
+  "CreateTime": "20261129",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -5160,
+          -64,
+          -8214
+        ],
+        [
+          -5160,
+          -64,
+          -8201
+        ],
+        [
+          -5149,
+          -64,
+          -8201
+        ],
+        [
+          -5149,
+          -64,
+          -8214
+        ]
+      ]
+    ]
+  ]
+}

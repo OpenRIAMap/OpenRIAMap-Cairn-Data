@@ -36,5 +36,9 @@
     ]
   ],
   "Class": "BUD",
-  "Kind": "NOM"
+  "Kind": "NOM",
+  "SKind": "CUL",
+  "Builder": "Moy_zake",
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261129"
 }

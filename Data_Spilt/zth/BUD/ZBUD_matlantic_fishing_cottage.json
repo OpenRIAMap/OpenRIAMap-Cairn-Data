@@ -56,5 +56,9 @@
     ]
   ],
   "Class": "BUD",
-  "Kind": "NOM"
+  "Kind": "NOM",
+  "SKind": "PUB",
+  "Builder": "Potato_duang",
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261129"
 }

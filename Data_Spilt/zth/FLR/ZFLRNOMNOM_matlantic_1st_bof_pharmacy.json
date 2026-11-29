@@ -11,7 +11,7 @@
   "World": 0,
   "CreateTime": "20260511",
   "CreateBy": "Aunst",
-  "ModifityTime": "20260511",
+  "ModifityTime": "20261129",
   "ModifityBy": "Aunst",
   "CoordG": [
     [
@@ -60,5 +60,7 @@
     ]
   ],
   "Class": "FLR",
-  "Kind": "NOM"
+  "Kind": "NOM",
+  "SKind": "COM",
+  "Operator": "Sare"
 }

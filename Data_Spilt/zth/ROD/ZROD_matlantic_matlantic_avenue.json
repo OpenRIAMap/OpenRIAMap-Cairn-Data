@@ -1,0 +1,31 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "TUK",
+  "ID": "ZROD_matlantic_matlantic_avenue",
+  "Name": "抹岚大道",
+  "tags": {
+    "nomenclator": "30266"
+  },
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aunst",
+  "CreateTime": "20261129",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        -5038,
+        -64,
+        -8132.5
+      ],
+      [
+        -5181.5,
+        -64,
+        -8132.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261129"
+}

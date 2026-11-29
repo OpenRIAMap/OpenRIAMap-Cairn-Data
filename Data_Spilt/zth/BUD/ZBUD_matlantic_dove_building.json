@@ -14,7 +14,7 @@
   "World": 0,
   "CreateTime": "20260514",
   "CreateBy": "Aunst",
-  "ModifityTime": "20260515",
+  "ModifityTime": "20261129",
   "ModifityBy": "Aunst",
   "CoordG": [
     [
@@ -78,5 +78,10 @@
     ]
   ],
   "Class": "BUD",
-  "Kind": "NOM"
+  "Kind": "NOM",
+  "SKind": "RES",
+  "User": "GHZCreeper; WZHSlime; EnderJam_SKQ; Aunst; tong_24",
+  "UnitCount": 5,
+  "FloorsAbove": 5,
+  "FloorsBelow": 0
 }

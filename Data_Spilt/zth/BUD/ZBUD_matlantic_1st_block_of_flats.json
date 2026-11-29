@@ -9,7 +9,7 @@
   "World": 0,
   "CreateTime": "20260511",
   "CreateBy": "Aunst",
-  "ModifityTime": "20260511",
+  "ModifityTime": "20261129",
   "ModifityBy": "Aunst",
   "CoordG": [
     [
@@ -38,5 +38,10 @@
     ]
   ],
   "Class": "BUD",
-  "Kind": "NOM"
+  "Kind": "NOM",
+  "SKind": "RES",
+  "User": "Sare; TGPastor; TFCidZ; 30266; a1_dada; Goodn1ght; sunnyyang",
+  "UnitCount": 7,
+  "FloorsAbove": 4,
+  "FloorsBelow": 0
 }

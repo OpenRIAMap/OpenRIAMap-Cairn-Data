@@ -1,0 +1,31 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "SEC",
+  "ID": "ZROD_matlantic_culture_road_1",
+  "Name": "文化路",
+  "tags": {
+    "nomenclator": "30266"
+  },
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aunst",
+  "CreateTime": "20261129",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        -5181.5,
+        -64,
+        -7931
+      ],
+      [
+        -5181.5,
+        -64,
+        -7937
+      ]
+    ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261129"
+}

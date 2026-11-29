@@ -206,5 +206,10 @@
     ]
   ],
   "Class": "BUD",
-  "Kind": "NOM"
+  "Kind": "LAR",
+  "SKind": "COM",
+  "Operator": "抹岚工商部",
+  "Contact": "GHZCreeper",
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261129"
 }
