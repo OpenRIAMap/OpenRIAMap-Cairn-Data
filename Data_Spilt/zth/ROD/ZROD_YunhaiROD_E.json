@@ -1,0 +1,29 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "SEC",
+  "ID": "ZROD_YunhaiROD_E",
+  "Name": "云海路",
+  "Level": 0,
+  "Oneway": true,
+  "Enter": true,
+  "Exit": true,
+  "SelfJunction": false,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261201",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        8883.5,
+        -64,
+        8485.5
+      ],
+      [
+        8883.5,
+        -64,
+        8913
+      ]
+    ]
+  ]
+}

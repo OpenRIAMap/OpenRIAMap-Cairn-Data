@@ -1,0 +1,42 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "RES",
+  "ID": "ZROD_TiefangALYO",
+  "Name": "铁纺巷环路",
+  "Level": 0,
+  "Oneway": false,
+  "SelfJunction": true,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261201",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        8607.5,
+        -64,
+        8156.5
+      ],
+      [
+        8677.5,
+        -64,
+        8156.5
+      ],
+      [
+        8677.5,
+        -64,
+        8066.5
+      ],
+      [
+        8607.5,
+        -64,
+        8066.5
+      ],
+      [
+        8607.5,
+        -64,
+        8156.5
+      ]
+    ]
+  ]
+}

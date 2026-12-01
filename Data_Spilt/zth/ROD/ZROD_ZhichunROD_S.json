@@ -1,0 +1,34 @@
+{
+  "ID": "ZROD_ZhichunROD_S",
+  "Name": "知春路",
+  "Kind": "SEC",
+  "Level": 0,
+  "Oneway": true,
+  "Enter": true,
+  "Type": "Polyline",
+  "Class": "ROD",
+  "World": 0,
+  "CreateTime": "20260228",
+  "CreateBy": "HyperBird_",
+  "CoordL": [
+    [
+      [
+        8571.5,
+        -64,
+        8347.5
+      ],
+      [
+        8588.5,
+        -64,
+        8347.5
+      ],
+      [
+        9108.5,
+        -64,
+        8347.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261201"
+}

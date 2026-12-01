@@ -1,0 +1,28 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "SEC",
+  "ID": "ZROD_BiexiaROD_W",
+  "Name": "别霞路",
+  "Level": 0,
+  "Oneway": true,
+  "Enter": true,
+  "Exit": true,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261201",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        8571.5,
+        -64,
+        8111.5
+      ],
+      [
+        8571.5,
+        -64,
+        8347.5
+      ]
+    ]
+  ]
+}

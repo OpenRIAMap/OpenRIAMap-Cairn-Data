@@ -1,8 +1,7 @@
 {
   "ID": "ZRODNOMNOM_HuaqingRDE",
   "Name": "画青路",
-  "Kind": "NOM",
-  "SKind": "NOM",
+  "Kind": "SEC",
   "Level": 0,
   "Oneway": false,
   "Enter": true,
@@ -17,9 +16,23 @@
   "CreateBy": "HyperBird_",
   "CoordL": [
     [
-      [8571.5, -64, 8175.5],
-      [8575.5, -64, 8175.5],
-      [9104.5, -64, 8175.5]
+      [
+        8571.5,
+        -64,
+        8175.5
+      ],
+      [
+        8575.5,
+        -64,
+        8175.5
+      ],
+      [
+        9108.5,
+        -64,
+        8175.5
+      ]
     ]
-  ]
+  ],
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261201"
 }

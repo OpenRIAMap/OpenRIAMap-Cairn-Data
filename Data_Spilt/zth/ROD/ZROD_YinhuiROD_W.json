@@ -1,0 +1,28 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "SEC",
+  "ID": "ZROD_YinhuiROD_W",
+  "Name": "迎晖路",
+  "Level": 0,
+  "Oneway": true,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261201",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        8921.5,
+        -64,
+        8087.5
+      ],
+      [
+        8921.5,
+        -64,
+        8347.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261201"
+}

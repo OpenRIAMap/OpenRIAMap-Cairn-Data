@@ -1,0 +1,28 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "RES",
+  "ID": "ZROD_TiefangALY",
+  "Name": "铁纺巷",
+  "Level": 0,
+  "Oneway": false,
+  "Enter": true,
+  "Exit": true,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261201",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        8571.5,
+        -64,
+        8111.5
+      ],
+      [
+        8677.5,
+        -64,
+        8111.5
+      ]
+    ]
+  ]
+}

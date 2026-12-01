@@ -1,0 +1,35 @@
+{
+  "ID": "ZROD_YunhaiROD_W",
+  "Name": "云海路",
+  "Kind": "SEC",
+  "Level": 0,
+  "Oneway": true,
+  "Enter": true,
+  "tags": {
+    "UAdm": "海华",
+    "UAdmG": "闻涛区"
+  },
+  "Type": "Polyline",
+  "Class": "ROD",
+  "World": 0,
+  "CreateTime": "20260228",
+  "CreateBy": "HyperBird_",
+  "CoordL": [
+    [
+      [
+        8875.5,
+        -64,
+        8485.5
+      ],
+      [
+        8875.5,
+        -64,
+        8913
+      ]
+    ]
+  ],
+  "Exit": true,
+  "SelfJunction": false,
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261201"
+}

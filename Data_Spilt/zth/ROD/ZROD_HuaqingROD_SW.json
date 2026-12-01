@@ -1,0 +1,30 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "SEC",
+  "ID": "ZROD_HuaqingROD_SW",
+  "Name": "画青路",
+  "Level": 0,
+  "Oneway": true,
+  "Enter": true,
+  "Exit": true,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261201",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        8571.5,
+        -64,
+        8183.5
+      ],
+      [
+        8579.5,
+        -64,
+        8185.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261201"
+}

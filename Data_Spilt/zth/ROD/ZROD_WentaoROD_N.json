@@ -1,0 +1,76 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "SEC",
+  "ID": "ZROD_WentaoROD_N",
+  "Name": "闻涛路",
+  "Level": 0,
+  "Oneway": true,
+  "Enter": true,
+  "Exit": true,
+  "SelfJunction": false,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261201",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        9100.5,
+        0,
+        8087.5
+      ],
+      [
+        9100.5,
+        0,
+        8485.5
+      ],
+      [
+        9094.5,
+        0,
+        8509.5
+      ],
+      [
+        9094.5,
+        0,
+        8614
+      ],
+      [
+        9100.5,
+        0,
+        8638
+      ],
+      [
+        9100.5,
+        -64,
+        8673.5
+      ],
+      [
+        9100,
+        -64,
+        8676.5
+      ],
+      [
+        9098,
+        -64,
+        8679
+      ],
+      [
+        9095.5,
+        -64,
+        8681
+      ],
+      [
+        9092.5,
+        -64,
+        8681.5
+      ],
+      [
+        8738.5,
+        -64,
+        8681.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261201"
+}

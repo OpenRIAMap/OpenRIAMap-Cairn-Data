@@ -1,0 +1,60 @@
+{
+  "ID": "ZROD_HaibeiAVE_N",
+  "Name": "海北大道",
+  "Kind": "PRI",
+  "Level": 0,
+  "Oneway": true,
+  "Enter": true,
+  "Exit": true,
+  "SelfJunction": false,
+  "tags": {
+    "UAdm": "海华",
+    "UAdmG": "北辰区"
+  },
+  "Type": "Polyline",
+  "Class": "ROD",
+  "World": 0,
+  "CreateTime": "20260228",
+  "CreateBy": "HyperBird_",
+  "ModifityTime": "20261201",
+  "CoordL": [
+    [
+      [
+        9289.5,
+        -64,
+        8489.5
+      ],
+      [
+        9208.5,
+        -64,
+        8489.5
+      ],
+      [
+        9108.5,
+        -64,
+        8489.5
+      ],
+      [
+        9100.5,
+        -64,
+        8485.5
+      ],
+      [
+        8879.5,
+        -64,
+        8485.5
+      ],
+      [
+        8750.5,
+        -64,
+        8485.5
+      ],
+      [
+        8458.5,
+        -64,
+        8485.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aut_moon_white"
+}

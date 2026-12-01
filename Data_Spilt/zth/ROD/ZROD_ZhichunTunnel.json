@@ -1,0 +1,31 @@
+{
+  "ID": "ZROD_ZhichunTunnel",
+  "Name": "知春路隧道",
+  "Kind": "SEC",
+  "Level": -1,
+  "Oneway": true,
+  "Enter": false,
+  "Exit": false,
+  "SelfJunction": false,
+  "Type": "Polyline",
+  "Class": "ROD",
+  "World": 0,
+  "CreateTime": "20260228",
+  "CreateBy": "HyperBird_",
+  "ModifityTime": "20261201",
+  "CoordL": [
+    [
+      [
+        8921.5,
+        -64,
+        8337.5
+      ],
+      [
+        8579.5,
+        -64,
+        8337.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aut_moon_white"
+}

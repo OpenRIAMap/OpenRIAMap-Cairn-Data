@@ -1,0 +1,26 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "IDR",
+  "ID": "ZROD_HECCUPG",
+  "Name": "会展中心地下车库",
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261201",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        8921.5,
+        -64,
+        8087.5
+      ],
+      [
+        9108.5,
+        -64,
+        8087.5
+      ]
+    ]
+  ]
+}
