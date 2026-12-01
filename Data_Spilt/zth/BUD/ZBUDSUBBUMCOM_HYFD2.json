@@ -1,0 +1,40 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "SUB",
+  "SKind": "BUM",
+  "SKind2": "COM",
+  "ID": "ZBUDSUBBUMCOM_HYFD2",
+  "Name": "海崖饭店",
+  "NofFloor": "1",
+  "BuildingID": "ZBUDLARMIX_HYJ",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          9053,
+          -64,
+          8698
+        ],
+        [
+          9098,
+          -64,
+          8698
+        ],
+        [
+          9098,
+          -64,
+          8733
+        ],
+        [
+          9053,
+          -64,
+          8733
+        ]
+      ]
+    ]
+  ]
+}

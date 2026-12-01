@@ -1,0 +1,60 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "SUB",
+  "SKind": "BUM",
+  "SKind2": "COM",
+  "ID": "ZBUDSUBBUMCOM_HHZCG2",
+  "Name": "海花庄茶馆",
+  "NofFloor": "1",
+  "BuildingID": "ZBUDLARMIX_HYJ",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          9102,
+          -64,
+          8735
+        ],
+        [
+          9107,
+          -64,
+          8735
+        ],
+        [
+          9107,
+          -64,
+          8733
+        ],
+        [
+          9120,
+          -64,
+          8733
+        ],
+        [
+          9120,
+          -64,
+          8735
+        ],
+        [
+          9125,
+          -64,
+          8735
+        ],
+        [
+          9125,
+          -64,
+          8752
+        ],
+        [
+          9102,
+          -64,
+          8752
+        ]
+      ]
+    ]
+  ]
+}

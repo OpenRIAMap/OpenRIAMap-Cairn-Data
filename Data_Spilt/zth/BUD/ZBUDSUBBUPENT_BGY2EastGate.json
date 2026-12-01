@@ -1,0 +1,21 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "SUB",
+  "SKind": "BUP",
+  "SKind2": "ENT",
+  "ID": "ZBUDSUBBUPENT_BGY2EastGate",
+  "Name": "东大门",
+  "NofFloor": "1",
+  "BuildingID": "ZBUD_BGY2",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261202",
+  "Type": "Points",
+  "CoordP": [
+    [
+      8858,
+      -64,
+      8808
+    ]
+  ]
+}

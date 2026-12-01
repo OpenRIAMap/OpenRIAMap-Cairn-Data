@@ -1,0 +1,37 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "LAR",
+  "SKind": "PUB",
+  "ID": "ZBUDLARPUB_HECC",
+  "Name": "海华国际会展中心",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          8948,
+          -64,
+          8022
+        ],
+        [
+          9091,
+          -64,
+          8022
+        ],
+        [
+          9091,
+          -64,
+          8159
+        ],
+        [
+          8948,
+          -64,
+          8159
+        ]
+      ]
+    ]
+  ]
+}

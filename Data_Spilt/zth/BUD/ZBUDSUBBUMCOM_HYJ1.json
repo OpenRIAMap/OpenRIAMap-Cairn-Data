@@ -1,0 +1,40 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "SUB",
+  "SKind": "BUM",
+  "SKind2": "COM",
+  "ID": "ZBUDSUBBUMCOM_HYJ1",
+  "Name": "海崖街一期",
+  "NofFloor": "1",
+  "BuildingID": "ZBUDLARMIX_HYJ",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          8927,
+          -64,
+          8624
+        ],
+        [
+          8927,
+          -64,
+          8672
+        ],
+        [
+          9073,
+          -64,
+          8672
+        ],
+        [
+          9073,
+          -64,
+          8624
+        ]
+      ]
+    ]
+  ]
+}

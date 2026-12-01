@@ -1,0 +1,45 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "SUB",
+  "SKind": "BUM",
+  "SKind2": "NOM",
+  "ID": "ZBUDSUBBUMNOM_Fangxingqu",
+  "Name": "方兴衢",
+  "NofFloor": "1",
+  "BuildingID": "ZBUDLARMIX_HYJ",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          8888,
+          -64,
+          8516
+        ],
+        [
+          8963,
+          -64,
+          8516
+        ],
+        [
+          8963,
+          -64,
+          8585
+        ],
+        [
+          8900,
+          -64,
+          8585
+        ],
+        [
+          8888,
+          -64,
+          8573
+        ]
+      ]
+    ]
+  ]
+}

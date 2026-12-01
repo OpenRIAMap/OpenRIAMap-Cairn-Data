@@ -1,0 +1,21 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "SUB",
+  "SKind": "BUP",
+  "SKind2": "ENT",
+  "ID": "ZBUDSUBBUPENT_BGY3SouthGate",
+  "Name": "南门",
+  "NofFloor": "1",
+  "BuildingID": "ZBUD_BGY3",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261202",
+  "Type": "Points",
+  "CoordP": [
+    [
+      8879.5,
+      -64,
+      8454.5
+    ]
+  ]
+}
