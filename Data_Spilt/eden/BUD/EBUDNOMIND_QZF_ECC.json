@@ -1,0 +1,46 @@
+{
+  "World": "eden",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "IND",
+  "ID": "EBUDNOMIND_QZF_ECC",
+  "Name": "附魔广场",
+  "Operator": "Karlren",
+  "Contact": "Karlren",
+  "Access": "受限于经验存量和生产速度，请在合理数量范围内批量附魔。",
+  "Public": true,
+  "Products": [
+    {
+      "product": "附魔工具"
+    }
+  ],
+  "CreateBy": "Karlren",
+  "CreateTime": "20261201",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -2351,
+          -64,
+          2384
+        ],
+        [
+          -2351,
+          -64,
+          2416
+        ],
+        [
+          -2322,
+          -64,
+          2416
+        ],
+        [
+          -2322,
+          -64,
+          2384
+        ]
+      ]
+    ]
+  ]
+}

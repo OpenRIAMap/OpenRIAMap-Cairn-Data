@@ -1,0 +1,49 @@
+{
+  "World": "eden",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "PUB",
+  "ID": "EBUDNOMPUB_QZF_PBB",
+  "Name": "访客楼",
+  "tags": {
+    "nomenclator": "Karlren",
+    "Adm": "EADMDBZL1_QZF"
+  },
+  "extensions": {
+    "link": {
+      "wiki": "https://wiki.ria.red/wiki/石英地"
+    },
+    "character": {
+      "brief": "访客楼的物资通过无偿 (交换监视器提取) 或有偿 (售货机售卖) 方式提供，其中无偿提供的物资以每秒1组的速度轮询补货（有特殊备注到底除外），有偿提供的物资依赖人工补货。"
+    }
+  },
+  "CreateBy": "Karlren",
+  "CreateTime": "20261201",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -2351,
+          -64,
+          2422
+        ],
+        [
+          -2351,
+          -64,
+          2432
+        ],
+        [
+          -2322,
+          -64,
+          2432
+        ],
+        [
+          -2322,
+          -64,
+          2422
+        ]
+      ]
+    ]
+  ]
+}

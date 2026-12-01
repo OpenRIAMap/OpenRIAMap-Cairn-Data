@@ -1,0 +1,107 @@
+{
+  "World": "eden",
+  "Class": "BUD",
+  "Kind": "LAR",
+  "SKind": "IND",
+  "ID": "EBUDLARIND_QD_QZF",
+  "Name": "石英地",
+  "tags": {
+    "nomenclator": "Karlren",
+    "Adm": "EADMDBZL1_QZF",
+    "Pop": "Karlren"
+  },
+  "extensions": {
+    "link": {
+      "wiki": "https://wiki.ria.red/wiki/石英地"
+    },
+    "character": {
+      "brief": "17×17区块的空置域工业区，可承担生物农场型生产。集成多项工业功能，附带有对外开放的附魔广场和物资取用点（公共楼）。"
+    }
+  },
+  "Operator": "Karlren",
+  "Contact": "Karlren",
+  "Access": "部分设施",
+  "Public": true,
+  "Products": [
+    {
+      "product": "混凝土"
+    },
+    {
+      "product": "火药"
+    },
+    {
+      "product": "发光鱿鱼"
+    },
+    {
+      "product": "圆石"
+    },
+    {
+      "product": "骨粉"
+    },
+    {
+      "product": "猪排"
+    },
+    {
+      "product": "宝石胡萝卜"
+    },
+    {
+      "product": "金胡萝卜"
+    },
+    {
+      "product": "熟鱿鱼须"
+    },
+    {
+      "product": "粘液球"
+    },
+    {
+      "product": "玻璃"
+    },
+    {
+      "product": "铁锭"
+    },
+    {
+      "product": "金锭"
+    },
+    {
+      "product": "青金石"
+    },
+    {
+      "product": "锌锭"
+    },
+    {
+      "product": "皮革"
+    },
+    {
+      "product": "油脂"
+    }
+  ],
+  "CreateBy": "Karlren",
+  "CreateTime": "20261201",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -2545,
+          -64,
+          2545
+        ],
+        [
+          -2271,
+          -64,
+          2545
+        ],
+        [
+          -2271,
+          -64,
+          2271
+        ],
+        [
+          -2545,
+          -64,
+          2271
+        ]
+      ]
+    ]
+  ]
+}

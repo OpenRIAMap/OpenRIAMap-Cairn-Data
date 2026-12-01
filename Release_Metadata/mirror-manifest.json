@@ -1,33 +1,33 @@
 {
   "schemaVersion": "openriamap.data-release-mirror-manifest.v1",
-  "releaseId": "review-0b0bd8d38110a7814ff0",
+  "releaseId": "review-e590b03647f9fe301ee8",
   "cosSource": "cos://openriamap-cairn-data-1433163128/",
-  "controlCommit": "d66836731e302e5aa695c9ee56a102d0f344f663",
-  "mirroredAt": "2026-11-29T13:07:45.453Z",
+  "controlCommit": "ad3a8221f7ac56c141a9a38b512cefeb97a87429",
+  "mirroredAt": "2026-12-01T08:55:30.780Z",
   "files": [
     {
       "path": "Current/_release-set.json",
-      "sha256": "2b70544643ea3d2f4f244270fe25ef1f2e6e8af0ee8fd3a6a470d604ccac8209"
+      "sha256": "f603d5e728c3b469b79530ac461b27f8cce5339d483adb225ce78a962fbf145f"
     },
     {
       "path": "Current/eden.json",
-      "sha256": "3e52dbcb92292efa85de4480390dfd464c03665fe63eae3e1fc8a037eb003a26"
+      "sha256": "18b2aefb193749c8bb12aa5893e20dc03fd068696b253c8031f132f229d0d95b"
     },
     {
       "path": "Current/houtu.json",
-      "sha256": "a2ef780f351ebc0051cb360f096affa78d320b0c44101bfb1c4a83bac6b5cdb1"
+      "sha256": "84abe91765c7d3824adc34579538371b1f1ba9c583b68c1d46b9e152c0dae36d"
     },
     {
       "path": "Current/naraku.json",
-      "sha256": "f38b26062edcb9946911c06e9cc57b465206adc36495bf254d40c57e26bed4db"
+      "sha256": "e75e57a9a4c1f76a4e155089b1f99146e3de6ccc4d43c67893e69e31365fa526"
     },
     {
       "path": "Current/zth.json",
-      "sha256": "235b6c730528bc08f64d845190d4bcc7db77d8051d5d7905de1f5de4e0e0a942"
+      "sha256": "ee16f96f0de26171281c760ca888b95d5a87b421a217d98ad470918897a1607c"
     },
     {
       "path": "Data_Merge/eden/eden-chunk-001.json",
-      "sha256": "a951a6f5d552b35cec60684a6f083973cf7ba406dd02e5d3d464b23e127a1f85"
+      "sha256": "8c87199bc34188af73c19e4f14d24fce0e27dadb73cb42944f25d4d3726055eb"
     },
     {
       "path": "Data_Merge/houtu/houtu-chunk-001.json",
@@ -56,6 +56,18 @@
     {
       "path": "Data_Spilt/eden/ADM/EADMDBZL1_QZF.json",
       "sha256": "e7b47b1b4be725e40c83616f2945e9924100eb25b4c7ddb697135e59df764e38"
+    },
+    {
+      "path": "Data_Spilt/eden/BUD/EBUDLARIND_QD_QZF.json",
+      "sha256": "c502e491368bda689b1efac451b67f0bcf9df25c356c6752b1a9a0f01af0bbf0"
+    },
+    {
+      "path": "Data_Spilt/eden/BUD/EBUDNOMIND_QZF_ECC.json",
+      "sha256": "ce195c9ca3e8df2438c4d3bf26afe4331b8409ca78986ab09f67703291c6b460"
+    },
+    {
+      "path": "Data_Spilt/eden/BUD/EBUDNOMPUB_QZF_PBB.json",
+      "sha256": "a5ab8d3fdab32298113d8ef063b8379da638cd71104507763516fb79bb8474c9"
     },
     {
       "path": "Data_Spilt/eden/BUD/INDEX.json",
@@ -4211,7 +4223,7 @@
     },
     {
       "path": "Picture_Index/eden/INDEX.json",
-      "sha256": "7d47ac0539e3152e42a06eaa0dce86082d5e07405f9425942fff7a199da1bf83"
+      "sha256": "a2b5f51ce1166a56280df67eb874767fd042d350f847ee468a3988a726b393f2"
     },
     {
       "path": "Picture_Index/houtu/INDEX.json",
@@ -4551,7 +4563,7 @@
     },
     {
       "path": "Release_Metadata/chunk-catalog/eden-00.json",
-      "sha256": "2a6a0f754489f3c260a48a8f673e7dfaf1bd0b25108d799bb9cf70e3b7016e6d"
+      "sha256": "a8a6d9dcfe7f8851b36e796eb09e9eb3919ca98843411240333d9c0c98c4a45c"
     },
     {
       "path": "Release_Metadata/chunk-catalog/houtu-00.json",
@@ -4567,7 +4579,7 @@
     },
     {
       "path": "Release_Metadata/class-ranges/eden.json",
-      "sha256": "d899050e1102cc9347b5f619931cc604dc7c1d009c4c6c7a01dd8bdd6b34c75f"
+      "sha256": "821e6d774abaa95d57f22c047a8aacdef60cc85619c9772f8ddc5c7d95a78839"
     },
     {
       "path": "Release_Metadata/class-ranges/houtu.json",
@@ -4583,183 +4595,191 @@
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/07.json",
-      "sha256": "fdfec5895dfa28b484ae98d44d4e3bed488330c15cdbd2c85314a69ab9e7a37d"
+      "sha256": "79d2002207e61245112e08a8215b7b53292dc62bb6952ec28b731d4f99583a7a"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/09.json",
-      "sha256": "c743b05d3dc0cae1158738321fbea2b7cb85b5293398ef0c6517d64e2a177386"
+      "sha256": "3d6c435ecdd370624bf82031bc7f1319d9e0f026d8bc12998530fac05b6b6a4b"
+    },
+    {
+      "path": "Release_Metadata/feature-index-shards/eden/0f.json",
+      "sha256": "66cbaee365643c88784accdd668147a8e8e2aea95cd7b6e2033de0480ce7a353"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/10.json",
-      "sha256": "30dd6e3064c19ab425b986bd606dec1859735323d4f019c4ab2609522a128bbf"
+      "sha256": "d24ca44a624fc1e1d1b6da412b5857637141d9909f2f8054061ddd1361ff239b"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/14.json",
-      "sha256": "2af64886c2640ef15e4649f1145fdb0db7c114d3a68fe94f88f140a5cb47de5a"
+      "sha256": "109a9cae03ea26c5899897a40ebf2a2eeb67e26ad0e0ed424addc63edfb38d12"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/19.json",
-      "sha256": "5651eecf2d417eaa781052a1b6e8f830548b5dd2387711270c1eed8533ffcb47"
+      "sha256": "8954720027e354f43c256d9e481a7c006e61441735d717ecc802dc598bc49e50"
+    },
+    {
+      "path": "Release_Metadata/feature-index-shards/eden/1a.json",
+      "sha256": "32c523905e531e56febef86abc1ae009f44cfd74c27bf59751d4e8805dc2b8ea"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/1c.json",
-      "sha256": "d0dc1285e4f51e6027cc6770447d2f3ad8dfa389ebd50e7c24d74864e6ec46d2"
+      "sha256": "7f35a00ff65abfc0928ed3073f2beb9cd3cbd4ead3f26e58db8c053412e6e692"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/25.json",
-      "sha256": "6828091258a622d45d84a1f179cc7d0803f42b2b44e36fc7c83b9e59f407f424"
+      "sha256": "7b2486055507d16a817098c84386085d4060e164d4f9c87637204609c6d1f4c9"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/26.json",
-      "sha256": "ea9f02c8dae192b1012bd8f6e2fb8b0cb463a23bde9a0717fff7872005c9e1b0"
+      "sha256": "8ca7ce51c2d8d0cfddebc051211120a86b4101dd5f0d998449751b44e84a1f80"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/32.json",
-      "sha256": "aeac885c0ce6f36dafbedb3bda6e7051df07f2325e7b72661f4c2e95deb124e1"
+      "sha256": "6b05aab070876246051d8dc291136cdac85c8d66f5fd070cc7cd6cb5a71223fb"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/3a.json",
-      "sha256": "ac2541b577ffa369859e2e2aa6af7fcd8be4f512d77c5a241c8d1546f25e722b"
+      "sha256": "89a0d28cba55cf92ad88235d60e3db4c579eb7463ca7ec3ddd27e0bfeb9e4e13"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/3b.json",
-      "sha256": "6d442fdaca1c1bdbab30ff64f113562cbb6134461f5a630925e4e9f07b894ba7"
+      "sha256": "cd4b0972e2d3504c8148006f54d054e61e3382f75bd68537b84f1bbb7931a461"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/3c.json",
-      "sha256": "45ed8a1dc2e42408ab8e6c8b85bd64709722fa73bd8a9096472089950aa74768"
+      "sha256": "48d91f9ce8db6e2e7fb5e2aace469401a0679cff31fb88428f8ba44e5ee3de50"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/40.json",
-      "sha256": "b12a4a3c2c9d33d9a02ea53afae8677d2cb2edcde4ef780bb6c9a1fb46b80826"
+      "sha256": "fb065ceb16daa279314801eedc08bfb10af7b241efce683b72f9bcf80009ea51"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/45.json",
-      "sha256": "d477a82556cae930c8c2473460d7f7b78ef2421e60ebfc776b66fad23064a396"
+      "sha256": "24b7a1897b22ea5e4506688f0836234d669e2350f9cc3abf367c5dcb8e8fc3ea"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/46.json",
-      "sha256": "05e03d849c286e432bd7034cb684c1c9701572b9b78cff6e6693bbc900dfb424"
+      "sha256": "cecec81664156a5350bf9278487f9e38b4f8cecfc8bd1e867f46efd48a7d532a"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/4c.json",
-      "sha256": "c01645fe2d5f810ab06f585b006fe1b44d06467c9d7e536480c47985537c65fb"
+      "sha256": "b51dc521418e205537c5eb582e3657d430f76041dab679bf2cbaaddd66cfc491"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/55.json",
-      "sha256": "e0ce56bdad8453b0fa6c1a5bf39b039fc9cde6d84d3f870d5771070f7be0df08"
+      "sha256": "76444aa04e26b93ea22baf78b12efca4cf58a8de492fc7733eafc8477745c449"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/59.json",
-      "sha256": "8463e8905928fe5ae9cb2580e9067102b81d8b1e8f79f4a0b8ae23f327263226"
+      "sha256": "8c3fb34d381e4f14986a854be98082d9a0ba52fe7c26fd7f08e87164dff293d3"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/5e.json",
-      "sha256": "725db53e3db982a995e522c9e2800f1e8e34d5fd3bf20c3411b715ef0bc1b9f1"
+      "sha256": "a36be3f7e54b133dc5564170286c0ddafbba1eab8be31ababca8c8b3c61e74e3"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/64.json",
-      "sha256": "7acd73fff84f3def6e02213b2867ce70eee6b9f383628c1cc280a2710912889e"
+      "sha256": "590c6648fec9e64436d3a485f439c91930be93e403ad5c6cdf929e325c4a3bb6"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/6c.json",
-      "sha256": "00a5bf3812a6802edcd80c53ca6b7d4e129221025394ebe19693328322304674"
+      "sha256": "abd722ad826fcf7e2aa0f0c438afd1b35c84f2f52a94bff880c8c2d70f97bcd2"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/70.json",
-      "sha256": "a612c5d7de68f5408229fab79b0be108ebec3a317782abca46639169115302ac"
+      "sha256": "8cb3684808f0952c27bccc73a9b9e25b69ce473133c7e8b341c7e18ffd0a2278"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/73.json",
-      "sha256": "c863d1f2b5249a200641166b1f6142c626fa7ecaa038e8be7344754e7b807024"
+      "sha256": "c6e2d6c0a4646b25013527c61de1f34e0613f90a3424fedf2b06f90bef479669"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/76.json",
-      "sha256": "a967c553f450447d8187ebd7bdaef06f5dfa15e6f89c7b328ff6403011f8defe"
+      "sha256": "8b52a7cc8cb8e86e4b9bb572805148e78efe97801c6933cb3b08311a1f29cede"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/79.json",
-      "sha256": "29cf2e9c688d720c6729cb25eeb45e801f68c56fbce824cd5f882e79cafe3817"
+      "sha256": "148478dbaae98ee164583f5b1291c36a5b41145f1b7d2a3ca23eac0e957bcd40"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/86.json",
-      "sha256": "76654202aafa8c17768bdca0b617bf1e114cc7b830ead8a276c72420fdeca326"
+      "sha256": "b812a3ef2ed0b4c3f4cf8d201be123d3b86aad0a1e2cf3e3c7bc83eb808fae39"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/89.json",
-      "sha256": "4da3b6e57d458e09e4490a8df13af74473e655d0c9002d5698937c8ec99712d6"
+      "sha256": "559fc4ca1a4c2aec84f53fa659cbccd21ca4616bee377e32163e1361cdec3900"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/8d.json",
-      "sha256": "9e004b6871970e842efe1a0438fc6b613af8152ea86ae6d16b3dfa55c253864a"
+      "sha256": "428a02c4a75fa48c327a0737258fbf8521bea96d76de6bd5f48a5befc91bb62d"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/97.json",
-      "sha256": "b9e5f29d62cb3f09c6f45f067bc8634d24329425b9e0f5603f4c69db8bd7cdd9"
+      "sha256": "865b456442f2e6b4482b528bbe1cb39a8654737d742a486e99f520685ad187df"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/99.json",
-      "sha256": "cb2b6e23f5667027933ad004c823f604eb09a2fc0d1cbc809d6b772cd142805a"
+      "sha256": "92b0740118abd20e9477a0308df677e4c69cff2b1b70c539854e9b731e731ffb"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/9e.json",
-      "sha256": "9df535f80888a7ea28e45f431390d929a7be8ccb776cad8134143796a3fa3d4f"
+      "sha256": "9629f6c2df67ac8b4a97539be88a064cf8faa88ca9e59696029ec15a90769e24"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/a6.json",
-      "sha256": "d22f1f4d98f89edeb0be56fb9d843c856dcab6be73ef49623b48958128705ace"
+      "sha256": "43c55eccf93b386697aa5c86db1d2983496152ade26e0d4b1d3d217ee269de70"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/b2.json",
-      "sha256": "46c6b65270ef8b3ecaaa4dcbc8eb12c7d3dc4d43d9434d7c5dd071bc68298c00"
+      "sha256": "d463ac69612a8eeb6ca55c13c6ae03878afdd3286c06bf88da2f85415857b374"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/b5.json",
-      "sha256": "f65378f719701400e1180d566d9d4be308a82d7187cf4d7ec43b43f6354eb0a5"
+      "sha256": "b1a7174eccab9927dbefa3f2d956ad58ede95f2ab8fdef4bb32f393ccc82a5a9"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/b9.json",
-      "sha256": "a9e0f5f936287decf311e6f82e6f4b4bab161d89ce4cd508aa575de13ea57e8b"
+      "sha256": "039a4524446d575e2456857798b4b629bb2c490327772bdbec2061cad8269813"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/be.json",
-      "sha256": "3f8ba165d86dbeb2ddcca93b5f4c69634d5e04aa4986b5194ac139ebf03003d8"
+      "sha256": "2c687bb76148d1740885736e96f7ad8344d0c2a0e69f3ebe8d84c9d0c9bb147b"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/c6.json",
-      "sha256": "7bccd61187141e136fbad49cff33622b0613995c839e220524a60baaa6c5f11e"
+      "sha256": "2e5a1d89afa16560132aa9a22373417bb8fa174cce7b47c981cd87b1b4097458"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/c7.json",
-      "sha256": "9bfed5b1a6a040e67c5d77e3ab897e40c78c1cc7743fc64c95ab6c5467b74701"
+      "sha256": "655e670a26adc10733c1d39792f9d31501bf17db4fd9b25bb5ae26188b97f9d4"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/c9.json",
-      "sha256": "c5db0b9c21b26c76b4d9f5dd1585cca27786f089f17d90aa166988a039db63ad"
+      "sha256": "aa3d13b18dd50e90684caef6a9a741b2c6fd7f856ee81179c6126c8b582d643f"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/cc.json",
-      "sha256": "a75d78cfa9639c02fddfad7287200d76c898f5dd260df89a9c3a834a24e5c7a9"
+      "sha256": "7655704f48171ef346a698389f23dcd0b0979c158cf685ed999c343cb6ed1f15"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/de.json",
-      "sha256": "7267c0e3972a761cbfcc6041115daacf1eb15da2391c8138dd07dcde3f98ebb5"
+      "sha256": "4fac5fc4eafce8d126b1047660aac93752677e432cd73b0b6daa4a6efa7ec4bf"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/f1.json",
-      "sha256": "a4aab2dbc5640a7095e399c77f8ae06cb5625d97b374afdf661ac68e236e737b"
+      "sha256": "e871c7b876dbfbf12944ed0a506dd58057567ecc8d0250aa69737924aee3a833"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/f3.json",
-      "sha256": "5b791daa2670d9a55a22be5e0f9f71427e690700333b99f49c64d737aafbc8d2"
+      "sha256": "44102f52d3569bf79e643429ff350b14ee703bc07b8932fa7ed6434c75c9c163"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/f7.json",
-      "sha256": "9fd114aeadc9ac876f164a1ddf370baf7e5296948a797ee1d74374bb497640a8"
+      "sha256": "d5dce36a5d11470f29956fefbf86aaba749c6e3821efa8a8c2d657acdd987f6d"
     },
     {
       "path": "Release_Metadata/feature-index-shards/eden/ff.json",
-      "sha256": "9ad1e80f61faa25eec0725e54844f35e1eb86454b3c1d1b650f5cf95efa3d123"
+      "sha256": "d81c992b5000d2a179e38d430915b100e1284b582fcf9db0d6f7dd71e237bded"
     },
     {
       "path": "Release_Metadata/feature-index-shards/houtu/01.json",
@@ -6139,11 +6159,11 @@
     },
     {
       "path": "Release_Metadata/release-manifest.json",
-      "sha256": "2b70544643ea3d2f4f244270fe25ef1f2e6e8af0ee8fd3a6a470d604ccac8209"
+      "sha256": "f603d5e728c3b469b79530ac461b27f8cce5339d483adb225ce78a962fbf145f"
     },
     {
       "path": "Release_Metadata/worlds/eden.json",
-      "sha256": "d3ff50218e1d1efedcfe908fffb990a8d9c24c189dba281cc19218315e76b19d"
+      "sha256": "da4df6635e2ac908b988d53c39aea01bb26c5b25b4d1d9b52d7a5423d39e0c13"
     },
     {
       "path": "Release_Metadata/worlds/houtu.json",
