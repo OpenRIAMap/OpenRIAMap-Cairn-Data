@@ -9,11 +9,11 @@
   "ConnectL": [
     {
       "mode": "endpoint",
-      "tgt": "ZRODNOMNOM_NanyeAVEN"
+      "tgt": "ZROD_NanyeAVE_E"
     },
     {
       "mode": "endpoint",
-      "tgt": "ZRODNOMNOM_HuaqingRDW1"
+      "tgt": "ZROD_HuaqingROD_SE"
     }
   ],
   "tags": {
@@ -145,5 +145,5 @@
     ]
   ],
   "ModifityBy": "Aut_moon_white",
-  "ModifityTime": "20261202"
+  "ModifityTime": "20261204"
 }
