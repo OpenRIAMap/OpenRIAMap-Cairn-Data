@@ -1,0 +1,55 @@
+{
+  "World": "eden",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "IND",
+  "ID": "EBUDNOMIND_CF_QZF",
+  "Name": "苦力怕农场",
+  "tags": {
+    "nomenclator": "Karlren",
+    "Adm": "EADMDBZL1_QZF",
+    "Pop": "Karlren"
+  },
+  "extensions": {
+    "link": {
+      "wiki": "https://wiki.ria.red/wiki/石英地"
+    }
+  },
+  "Operator": "Karlren",
+  "Contact": "Karlren",
+  "Public": false,
+  "Products": [
+    {
+      "product": "火药"
+    }
+  ],
+  "CreateBy": "Karlren",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -2459,
+          -64,
+          2384
+        ],
+        [
+          -2459,
+          -64,
+          2432
+        ],
+        [
+          -2438,
+          -64,
+          2432
+        ],
+        [
+          -2438,
+          -64,
+          2384
+        ]
+      ]
+    ]
+  ]
+}

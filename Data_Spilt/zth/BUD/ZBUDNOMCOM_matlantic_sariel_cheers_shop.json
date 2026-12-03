@@ -1,0 +1,39 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "COM",
+  "ID": "ZBUDNOMCOM_matlantic_sariel_cheers_shop",
+  "Name": "起司小店",
+  "Builder": "Sariel_Cheers",
+  "Operator": "Sariel_Cheers",
+  "CreateBy": "Aunst",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -5065,
+          -64,
+          -7937
+        ],
+        [
+          -5065,
+          -64,
+          -7922
+        ],
+        [
+          -5050,
+          -64,
+          -7922
+        ],
+        [
+          -5050,
+          -64,
+          -7937
+        ]
+      ]
+    ]
+  ]
+}

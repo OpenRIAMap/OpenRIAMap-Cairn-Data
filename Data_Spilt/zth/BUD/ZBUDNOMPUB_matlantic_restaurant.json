@@ -1,0 +1,65 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "PUB",
+  "ID": "ZBUDNOMPUB_matlantic_restaurant",
+  "Name": "酒楼",
+  "Builder": "EnderJam_SKQ",
+  "CreateBy": "Aunst",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -5112,
+          -64,
+          -7920
+        ],
+        [
+          -5112,
+          -64,
+          -7940
+        ],
+        [
+          -5111,
+          -64,
+          -7941
+        ],
+        [
+          -5107,
+          -64,
+          -7941
+        ],
+        [
+          -5107,
+          -64,
+          -7944
+        ],
+        [
+          -5076,
+          -64,
+          -7944
+        ],
+        [
+          -5076,
+          -64,
+          -7941
+        ],
+        [
+          -5071,
+          -64,
+          -7941
+        ],
+        [
+          -5071,
+          -64,
+          -7920
+        ]
+      ]
+    ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261202"
+}

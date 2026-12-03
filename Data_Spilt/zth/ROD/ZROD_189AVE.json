@@ -1,0 +1,26 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "RES",
+  "ID": "ZROD_189AVE",
+  "Name": "轻工大道",
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261202",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        9208,
+        -64,
+        8408
+      ],
+      [
+        9208,
+        -64,
+        8505.5
+      ]
+    ]
+  ]
+}

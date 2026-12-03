@@ -1,0 +1,37 @@
+{
+  "ID": "ZRH4PFB_7",
+  "Name": "乌村",
+  "LineID": "ZRH4",
+  "World": "zth",
+  "Class": "RIL",
+  "Kind": "PFB",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261203",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          9466,
+          -64,
+          8567
+        ],
+        [
+          9466,
+          -64,
+          8580
+        ],
+        [
+          9499,
+          -64,
+          8580
+        ],
+        [
+          9499,
+          -64,
+          8567
+        ]
+      ]
+    ]
+  ]
+}

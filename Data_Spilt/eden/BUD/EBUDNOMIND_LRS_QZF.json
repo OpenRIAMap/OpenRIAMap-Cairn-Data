@@ -1,0 +1,64 @@
+{
+  "World": "eden",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "IND",
+  "ID": "EBUDNOMIND_LRS_QZF",
+  "Name": "青金石原料场",
+  "tags": {
+    "nomenclator": "Karlren",
+    "Adm": "EADMDBZL1_QZF",
+    "Pop": "Karlren"
+  },
+  "extensions": {
+    "link": {
+      "wiki": "https://wiki.ria.red/wiki/石英地"
+    }
+  },
+  "Operator": "Karlren",
+  "Contact": "Karlren",
+  "Public": false,
+  "Products": [
+    {
+      "product": "蓝色刚玉"
+    },
+    {
+      "product": "蓝色水晶"
+    },
+    {
+      "product": "下界石英"
+    },
+    {
+      "product": "岩浆块"
+    }
+  ],
+  "CreateBy": "Karlren",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -2480,
+          -64,
+          2357
+        ],
+        [
+          -2480,
+          -64,
+          2376
+        ],
+        [
+          -2465,
+          -64,
+          2376
+        ],
+        [
+          -2465,
+          -64,
+          2357
+        ]
+      ]
+    ]
+  ]
+}

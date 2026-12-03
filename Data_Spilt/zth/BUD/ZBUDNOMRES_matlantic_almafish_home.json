@@ -1,0 +1,60 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "RES",
+  "ID": "ZBUDNOMRES_matlantic_almafish_home",
+  "Name": "almafish家",
+  "Builder": "almafish",
+  "User": "almafish",
+  "UnitCount": 1,
+  "CreateBy": "Aunst",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -5053,
+          -64,
+          -7869
+        ],
+        [
+          -5053,
+          -64,
+          -7856
+        ],
+        [
+          -5054,
+          -64,
+          -7856
+        ],
+        [
+          -5054,
+          -64,
+          -7850
+        ],
+        [
+          -5066,
+          -64,
+          -7850
+        ],
+        [
+          -5066,
+          -64,
+          -7858
+        ],
+        [
+          -5076,
+          -64,
+          -7858
+        ],
+        [
+          -5076,
+          -64,
+          -7869
+        ]
+      ]
+    ]
+  ]
+}

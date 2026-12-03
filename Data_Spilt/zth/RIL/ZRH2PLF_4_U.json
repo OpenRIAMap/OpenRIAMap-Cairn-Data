@@ -1,0 +1,31 @@
+{
+  "ID": "ZRH2PLF_4_U",
+  "Name": "乌村-东站台",
+  "Situation": true,
+  "Connect": true,
+  "lines": [
+    {
+      "ID": "ZRH2_U",
+      "Avaliable": true,
+      "Overtaking": false,
+      "getin": true,
+      "getout": true,
+      "NextOT": false
+    }
+  ],
+  "World": "zth",
+  "Class": "RIL",
+  "Kind": "PLF",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261203",
+  "Type": "Points",
+  "CoordP": [
+    [
+      9432.5,
+      -64,
+      8599.5
+    ]
+  ],
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261203"
+}

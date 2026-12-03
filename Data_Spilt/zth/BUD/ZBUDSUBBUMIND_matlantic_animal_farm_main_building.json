@@ -1,0 +1,97 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "SUB",
+  "SKind": "BUM",
+  "SKind2": "IND",
+  "ID": "ZBUDSUBBUMIND_matlantic_animal_farm_main_building",
+  "Name": "主楼",
+  "NofFloor": "1",
+  "BuildingID": "ZBUDLARIND_matlantic_animal_farm",
+  "ProductionType": "手工繁殖、采收、宰杀",
+  "Products": [
+    {
+      "product": "羊毛"
+    },
+    {
+      "product": "皮革"
+    },
+    {
+      "product": "各类动物掉落物"
+    }
+  ],
+  "CreateBy": "Aunst",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -5112,
+          -64,
+          -7920
+        ],
+        [
+          -5064,
+          -64,
+          -7920
+        ],
+        [
+          -5064,
+          -64,
+          -7905
+        ],
+        [
+          -5079,
+          -64,
+          -7905
+        ],
+        [
+          -5079,
+          -64,
+          -7899
+        ],
+        [
+          -5088,
+          -64,
+          -7899
+        ],
+        [
+          -5088,
+          -64,
+          -7905
+        ],
+        [
+          -5090,
+          -64,
+          -7903
+        ],
+        [
+          -5095,
+          -64,
+          -7903
+        ],
+        [
+          -5097,
+          -64,
+          -7905
+        ],
+        [
+          -5103,
+          -64,
+          -7905
+        ],
+        [
+          -5103,
+          -64,
+          -7899
+        ],
+        [
+          -5112,
+          -64,
+          -7899
+        ]
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "World": "eden",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "CRG",
+  "ID": "EBUDNOMCRG_TC_QZF",
+  "Name": "储罐集群",
+  "tags": {
+    "nomenclator": "Karlren",
+    "Adm": "EADMDBZL1_QZF"
+  },
+  "extensions": {
+    "link": {
+      "wiki": "https://wiki.ria.red/wiki/石英地"
+    },
+    "character": {
+      "brief": "自东向西依次为熔岩储罐、生物乙醇储罐、水储罐与液态肥料储罐。\n通过ME接口与存储总线作为子网提供无限流体资源。"
+    }
+  },
+  "Operator": "Karlren",
+  "Contact": "Karlren",
+  "Public": false,
+  "CreateBy": "Karlren",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -2459,
+          -64,
+          2438
+        ],
+        [
+          -2459,
+          -64,
+          2459
+        ],
+        [
+          -2357,
+          -64,
+          2459
+        ],
+        [
+          -2357,
+          -64,
+          2438
+        ]
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "World": "eden",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "IND",
+  "ID": "EBUDNOMIND_GSF_QZF",
+  "Name": "发光鱿乐园",
+  "tags": {
+    "nomenclator": "Karlren",
+    "Adm": "EADMDBZL1_QZF",
+    "Pop": "Karlren"
+  },
+  "extensions": {
+    "link": {
+      "wiki": "https://wiki.ria.red/wiki/石英地"
+    }
+  },
+  "Operator": "Karlren",
+  "Contact": "Karlren",
+  "Public": false,
+  "Products": [
+    {
+      "product": "发光鱿鱼"
+    },
+    {
+      "product": "生鱿鱼须"
+    },
+    {
+      "product": "熟鱿鱼须"
+    },
+    {
+      "product": "三叉戟"
+    },
+    {
+      "product": "鹦鹉螺壳"
+    }
+  ],
+  "CreateBy": "Karlren",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -2459,
+          -64,
+          2357
+        ],
+        [
+          -2459,
+          -64,
+          2378
+        ],
+        [
+          -2438,
+          -64,
+          2378
+        ],
+        [
+          -2438,
+          -64,
+          2357
+        ]
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "World": "eden",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "IND",
+  "ID": "EBUDNOMIND_CSS_QZF",
+  "Name": "混凝土固化机组",
+  "tags": {
+    "nomenclator": "Karlren",
+    "Adm": "EADMDBZL1_QZF",
+    "Pop": "Karlren"
+  },
+  "extensions": {
+    "link": {
+      "wiki": "https://wiki.ria.red/wiki/石英地"
+    },
+    "character": {
+      "brief": "16色混凝土各自设有8对成形总线与破坏总线，由样板供应器控制输入输出，直接由主网调控"
+    }
+  },
+  "Operator": "Karlren",
+  "Contact": "Karlren",
+  "Public": false,
+  "Products": [
+    {
+      "product": "混凝土"
+    }
+  ],
+  "CreateBy": "Karlren",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -2473,
+          -64,
+          2403
+        ],
+        [
+          -2473,
+          -64,
+          2417
+        ],
+        [
+          -2465,
+          -64,
+          2417
+        ],
+        [
+          -2465,
+          -64,
+          2403
+        ]
+      ]
+    ]
+  ]
+}

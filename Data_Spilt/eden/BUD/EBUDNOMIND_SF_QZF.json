@@ -1,0 +1,106 @@
+{
+  "World": "eden",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "IND",
+  "ID": "EBUDNOMIND_SF_QZF",
+  "Name": "石精灵农场",
+  "tags": {
+    "nomenclator": "Karlren",
+    "Adm": "EADMDBZL1_QZF",
+    "Pop": "Karlren"
+  },
+  "extensions": {
+    "link": {
+      "wiki": "https://wiki.ria.red/wiki/石英地"
+    }
+  },
+  "Operator": "Karlren",
+  "Contact": "Karlren",
+  "Public": false,
+  "Products": [
+    {
+      "product": "钻石"
+    },
+    {
+      "product": "金锭"
+    },
+    {
+      "product": "钻石"
+    },
+    {
+      "product": "铁锭"
+    },
+    {
+      "product": "红石粉"
+    },
+    {
+      "product": "青金石"
+    },
+    {
+      "product": "煤炭"
+    },
+    {
+      "product": "鞍"
+    },
+    {
+      "product": "铁马铠"
+    },
+    {
+      "product": "金马铠"
+    },
+    {
+      "product": "钻石马铠"
+    },
+    {
+      "product": "钻石之心"
+    },
+    {
+      "product": "末影珍珠\t"
+    },
+    {
+      "product": "苦力怕的头"
+    },
+    {
+      "product": "僵尸的头"
+    },
+    {
+      "product": "荧光林地寻路地图"
+    },
+    {
+      "product": "命名牌"
+    },
+    {
+      "product": "金苹果"
+    }
+  ],
+  "CreateBy": "Karlren",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -2378,
+          -64,
+          2384
+        ],
+        [
+          -2378,
+          -64,
+          2432
+        ],
+        [
+          -2357,
+          -64,
+          2432
+        ],
+        [
+          -2357,
+          -64,
+          2384
+        ]
+      ]
+    ]
+  ]
+}

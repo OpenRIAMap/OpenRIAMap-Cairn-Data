@@ -1,0 +1,31 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "RES",
+  "ID": "ZROD_189STR",
+  "Name": "轻工中街",
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261202",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        9100.5,
+        -64,
+        8408
+      ],
+      [
+        9290.5,
+        -64,
+        8408
+      ],
+      [
+        9289.5,
+        -64,
+        8505.5
+      ]
+    ]
+  ]
+}

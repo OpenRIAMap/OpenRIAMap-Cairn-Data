@@ -1,0 +1,46 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "SUB",
+  "SKind": "BUM",
+  "SKind2": "IND",
+  "ID": "ZBUDSUBBUMIND_matlantic_animal_farm_egg_farm",
+  "Name": "鸡蛋农场",
+  "NofFloor": "1",
+  "BuildingID": "ZBUDLARIND_matlantic_animal_farm",
+  "ProductionType": "等鸡生蛋，用漏斗收集",
+  "Products": [
+    {
+      "product": "鸡蛋"
+    }
+  ],
+  "CreateBy": "Aunst",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -5112,
+          -64,
+          -7898
+        ],
+        [
+          -5108,
+          -64,
+          -7898
+        ],
+        [
+          -5108,
+          -64,
+          -7894
+        ],
+        [
+          -5112,
+          -64,
+          -7894
+        ]
+      ]
+    ]
+  ]
+}

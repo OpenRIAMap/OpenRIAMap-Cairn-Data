@@ -1,0 +1,29 @@
+{
+  "ID": "ZRH4PLF_7_D",
+  "Name": "乌村-南站台",
+  "Situation": true,
+  "Connect": true,
+  "lines": [
+    {
+      "ID": "ZRH4_D",
+      "stationCode": "7",
+      "Avaliable": true,
+      "Overtaking": false,
+      "getin": true,
+      "getout": true
+    }
+  ],
+  "World": "zth",
+  "Class": "RIL",
+  "Kind": "PLF",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261203",
+  "Type": "Points",
+  "CoordP": [
+    [
+      9482.5,
+      -64,
+      8581.5
+    ]
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "World": "eden",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "IND",
+  "ID": "EBUDNOMIND_MP_QZF",
+  "Name": "主电站",
+  "tags": {
+    "nomenclator": "Karlren",
+    "Adm": "EADMDBZL1_QZF",
+    "Pop": "Karlren"
+  },
+  "extensions": {
+    "link": {
+      "wiki": "https://wiki.ria.red/wiki/石英地"
+    },
+    "character": {
+      "brief": "设置有两台满级锅炉，装机容量589824su\n180Mfe蓄电池存储，通过能源P2P总线为石英地机械动力设备供能。\n72MAE存储，直接接入主网。"
+    }
+  },
+  "Operator": "Karlren",
+  "Contact": "Karlren",
+  "Public": false,
+  "Products": [
+    {
+      "product": "FE"
+    }
+  ],
+  "CreateBy": "Karlren",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -2378,
+          -64,
+          2357
+        ],
+        [
+          -2378,
+          -64,
+          2378
+        ],
+        [
+          -2357,
+          -64,
+          2378
+        ],
+        [
+          -2357,
+          -64,
+          2357
+        ]
+      ]
+    ]
+  ]
+}

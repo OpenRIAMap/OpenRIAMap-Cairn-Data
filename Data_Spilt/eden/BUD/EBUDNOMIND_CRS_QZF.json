@@ -1,0 +1,64 @@
+{
+  "World": "eden",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "IND",
+  "ID": "EBUDNOMIND_CRS_QZF",
+  "Name": "混凝土原料站",
+  "tags": {
+    "nomenclator": "Karlren",
+    "Adm": "EADMDBZL1_QZF",
+    "Pop": "Karlren"
+  },
+  "extensions": {
+    "link": {
+      "wiki": "https://wiki.ria.red/wiki/石英地"
+    },
+    "character": {
+      "brief": "沙子与砂砾粉碎轮组：砂砾轮组分配有3对粉碎轮，沙子轮组分配有3组6对粉碎轮；产物通过输入总线输入主网。\n混凝土合成分子装配室组：两单元分别设有1个样板供应器和6个分子装配室，直接由主网调控。"
+    }
+  },
+  "Operator": "Karlren",
+  "Contact": "Karlren",
+  "Public": false,
+  "Products": [
+    {
+      "product": "沙子"
+    },
+    {
+      "product": "沙砾"
+    },
+    {
+      "product": "混凝土"
+    }
+  ],
+  "CreateBy": "Karlren",
+  "CreateTime": "20261202",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -2476,
+          -64,
+          2423
+        ],
+        [
+          -2476,
+          -64,
+          2432
+        ],
+        [
+          -2465,
+          -64,
+          2432
+        ],
+        [
+          -2465,
+          -64,
+          2423
+        ]
+      ]
+    ]
+  ]
+}

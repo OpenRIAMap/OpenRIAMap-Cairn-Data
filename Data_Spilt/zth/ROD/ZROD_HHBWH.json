@@ -1,7 +1,7 @@
 {
   "ID": "ZROD_HHBWH",
   "Name": "海华北西高架",
-  "Kind": "SVS",
+  "Kind": "SED",
   "Level": 1,
   "Oneway": true,
   "Enter": false,
@@ -141,5 +141,5 @@
     ]
   ],
   "ModifityBy": "Aut_moon_white",
-  "ModifityTime": "20261201"
+  "ModifityTime": "20261202"
 }
