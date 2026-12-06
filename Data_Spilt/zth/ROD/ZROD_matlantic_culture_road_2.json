@@ -1,7 +1,7 @@
 {
   "World": "zth",
   "Class": "ROD",
-  "Kind": "SEC",
+  "Kind": "PRI",
   "ID": "ZROD_matlantic_culture_road_2",
   "Name": "文化路",
   "tags": {
@@ -25,5 +25,7 @@
         -8013
       ]
     ]
-  ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261206"
 }

@@ -1,7 +1,7 @@
 {
   "World": "zth",
   "Class": "ROD",
-  "Kind": "TUK",
+  "Kind": "PRI",
   "ID": "ZROD_matlantic_matlantic_avenue",
   "Name": "抹岚大道",
   "tags": {
@@ -27,5 +27,5 @@
     ]
   ],
   "ModifityBy": "Aunst",
-  "ModifityTime": "20261129"
+  "ModifityTime": "20261204"
 }

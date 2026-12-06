@@ -1,0 +1,56 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "SEC",
+  "ID": "ZROD_matlantic_south_gate_street",
+  "Name": "南门街",
+  "tags": {
+    "nomenclator": "30266"
+  },
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aunst",
+  "CreateTime": "20261204",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        -5115.5,
+        -64,
+        -7888.5
+      ],
+      [
+        -5119.5,
+        -64,
+        -7885.5
+      ],
+      [
+        -5134.5,
+        -64,
+        -7881.5
+      ],
+      [
+        -5167.5,
+        -64,
+        -7877.5
+      ],
+      [
+        -5198.5,
+        -64,
+        -7877.5
+      ],
+      [
+        -5201,
+        -64,
+        -7878.5
+      ],
+      [
+        -5220.5,
+        -64,
+        -7878.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261204"
+}

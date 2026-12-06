@@ -1,0 +1,41 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "SEC",
+  "ID": "ZROD_matlantic_ghzcreeper_street",
+  "Name": "帕酱街",
+  "tags": {
+    "nomenclator": "30266"
+  },
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aunst",
+  "CreateTime": "20261204",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        -5115.5,
+        -64,
+        -7933
+      ],
+      [
+        -5178,
+        -64,
+        -7933
+      ],
+      [
+        -5180,
+        -64,
+        -7931
+      ],
+      [
+        -5240.5,
+        -64,
+        -7930.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261204"
+}

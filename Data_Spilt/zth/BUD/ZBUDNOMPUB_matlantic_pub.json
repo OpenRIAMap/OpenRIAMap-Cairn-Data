@@ -1,0 +1,60 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "PUB",
+  "ID": "ZBUDNOMPUB_matlantic_pub",
+  "Name": "酒馆",
+  "Builder": "Potato_duang",
+  "CreateBy": "Aunst",
+  "CreateTime": "20261206",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -5191,
+          -64,
+          -8011
+        ],
+        [
+          -5203,
+          -64,
+          -8011
+        ],
+        [
+          -5203,
+          -64,
+          -8012
+        ],
+        [
+          -5206,
+          -64,
+          -8012
+        ],
+        [
+          -5206,
+          -64,
+          -8011
+        ],
+        [
+          -5218,
+          -64,
+          -8011
+        ],
+        [
+          -5218,
+          -64,
+          -7992
+        ],
+        [
+          -5191,
+          -64,
+          -7992
+        ]
+      ]
+    ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261206"
+}

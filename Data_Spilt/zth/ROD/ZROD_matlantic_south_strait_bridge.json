@@ -1,0 +1,29 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "PRI",
+  "ID": "ZROD_matlantic_south_strait_bridge",
+  "Name": "南海峡大桥",
+  "tags": {
+    "nomenclator": "Aunst"
+  },
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aunst",
+  "CreateTime": "20261206",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        -5220.5,
+        -64,
+        -7864.5
+      ],
+      [
+        -5220.5,
+        -64,
+        -7716.5
+      ]
+    ]
+  ]
+}

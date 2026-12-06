@@ -1,0 +1,31 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "SEC",
+  "ID": "ZROD_matlantic_renmin_street",
+  "Name": "人民街",
+  "tags": {
+    "nomenclator": "30266"
+  },
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aunst",
+  "CreateTime": "20261204",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        -5201,
+        -64,
+        -7931
+      ],
+      [
+        -5201,
+        -64,
+        -7878.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261204"
+}

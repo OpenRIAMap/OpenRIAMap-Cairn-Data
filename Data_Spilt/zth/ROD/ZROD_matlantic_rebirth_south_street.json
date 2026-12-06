@@ -1,0 +1,56 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "RES",
+  "ID": "ZROD_matlantic_rebirth_south_street",
+  "Name": "重生南小街",
+  "tags": {
+    "nomenclator": "Aunst"
+  },
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aunst",
+  "CreateTime": "20261206",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        -5267,
+        -64,
+        -7902.5
+      ],
+      [
+        -5264.5,
+        -64,
+        -7902.5
+      ],
+      [
+        -5261.5,
+        -64,
+        -7901.5
+      ],
+      [
+        -5257.5,
+        -64,
+        -7897.5
+      ],
+      [
+        -5240.5,
+        -64,
+        -7897.5
+      ],
+      [
+        -5240.5,
+        -64,
+        -7903.5
+      ],
+      [
+        -5220.5,
+        -64,
+        -7903.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261206"
+}

@@ -1,7 +1,7 @@
 {
   "World": "zth",
   "Class": "ROD",
-  "Kind": "TUK",
+  "Kind": "SEC",
   "ID": "ZROD_matlantic_resonance_torii_avenue",
   "Name": "共鸣鸟居大道",
   "Level": 0,
@@ -27,5 +27,5 @@
     "nomenclator": "30266"
   },
   "ModifityBy": "Aunst",
-  "ModifityTime": "20261129"
+  "ModifityTime": "20261204"
 }

@@ -1,0 +1,59 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "IND",
+  "ID": "ZBUDNOMIND_matlantic_vegetable_greenhouse",
+  "Name": "蔬菜温室",
+  "Builder": "Potato_duang",
+  "ProductionType": "手动采集",
+  "Products": [
+    {
+      "product": "南瓜"
+    },
+    {
+      "product": "西瓜"
+    },
+    {
+      "product": "甜菜根"
+    },
+    {
+      "product": "胡萝卜"
+    },
+    {
+      "product": "马铃薯"
+    },
+    {
+      "product": "小麦"
+    }
+  ],
+  "CreateBy": "Aunst",
+  "CreateTime": "20261205",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -5261,
+          -64,
+          -7897
+        ],
+        [
+          -5229,
+          -64,
+          -7897
+        ],
+        [
+          -5229,
+          -64,
+          -7882
+        ],
+        [
+          -5261,
+          -64,
+          -7882
+        ]
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "PUB",
+  "ID": "ZBUDNOMPUB_matlantic_farmhouse",
+  "Name": "农舍",
+  "Builder": "Potato_duang",
+  "CreateBy": "Aunst",
+  "CreateTime": "20261206",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -5265,
+          -64,
+          -7902
+        ],
+        [
+          -5265,
+          -64,
+          -7893
+        ],
+        [
+          -5278,
+          -64,
+          -7893
+        ],
+        [
+          -5278,
+          -64,
+          -7902
+        ]
+      ]
+    ]
+  ]
+}

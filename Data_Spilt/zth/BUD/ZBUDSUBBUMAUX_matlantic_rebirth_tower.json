@@ -1,0 +1,41 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "SUB",
+  "SKind": "BUM",
+  "SKind2": "AUX",
+  "ID": "ZBUDSUBBUMAUX_matlantic_rebirth_tower",
+  "Name": "重生塔",
+  "NofFloor": "1",
+  "BuildingID": "ZBUDLARCUL_matlantic_rebirth_square",
+  "Builder": "Potato_duag",
+  "CreateBy": "Aunst",
+  "CreateTime": "20261206",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -5303,
+          -64,
+          -7934
+        ],
+        [
+          -5290,
+          -64,
+          -7934
+        ],
+        [
+          -5290,
+          -64,
+          -7921
+        ],
+        [
+          -5303,
+          -64,
+          -7921
+        ]
+      ]
+    ]
+  ]
+}

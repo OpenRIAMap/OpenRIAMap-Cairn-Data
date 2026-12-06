@@ -1,0 +1,46 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "PRI",
+  "ID": "ZROD_matlantic_rebirth_middle_road",
+  "Name": "重生中路",
+  "tags": {
+    "nomenclator": "30266"
+  },
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aunst",
+  "CreateTime": "20261204",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        -5194.5,
+        -64,
+        -7990.5
+      ],
+      [
+        -5222.5,
+        -64,
+        -7990.5
+      ],
+      [
+        -5231.5,
+        -64,
+        -7988.5
+      ],
+      [
+        -5235,
+        -64,
+        -7986
+      ],
+      [
+        -5238.5,
+        -64,
+        -7981
+      ]
+    ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261204"
+}

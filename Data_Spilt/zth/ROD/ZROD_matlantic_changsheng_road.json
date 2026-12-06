@@ -1,0 +1,28 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "PRI",
+  "ID": "ZROD_matlantic_changsheng_road",
+  "Name": "昌盛路",
+  "Level": 0,
+  "Oneway": false,
+  "CreateBy": "Aunst",
+  "CreateTime": "20261204",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        -5220.5,
+        -64,
+        -7930.5
+      ],
+      [
+        -5220.5,
+        -64,
+        -7864.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aunst",
+  "ModifityTime": "20261206"
+}
