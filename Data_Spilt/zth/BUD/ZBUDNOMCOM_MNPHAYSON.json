@@ -1,0 +1,37 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "COM",
+  "ID": "ZBUDNOMCOM_MNPHAYSON",
+  "Name": "草森便利店",
+  "CreateBy": "CPKrobot",
+  "CreateTime": "20261209",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -468.5,
+          -64,
+          9718.5
+        ],
+        [
+          -468.5,
+          -64,
+          9729.5
+        ],
+        [
+          -451.5,
+          -64,
+          9729.5
+        ],
+        [
+          -451.5,
+          -64,
+          9718.5
+        ]
+      ]
+    ]
+  ]
+}

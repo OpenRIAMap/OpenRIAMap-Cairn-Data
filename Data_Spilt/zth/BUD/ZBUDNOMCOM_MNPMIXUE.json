@@ -1,0 +1,37 @@
+{
+  "World": "zth",
+  "Class": "BUD",
+  "Kind": "NOM",
+  "SKind": "COM",
+  "ID": "ZBUDNOMCOM_MNPMIXUE",
+  "Name": "蜜鳕冰城",
+  "CreateBy": "CPKrobot",
+  "CreateTime": "20261209",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          -474.5,
+          -64,
+          9748.5
+        ],
+        [
+          -474.5,
+          -64,
+          9760.5
+        ],
+        [
+          -462.5,
+          -64,
+          9760.5
+        ],
+        [
+          -462.5,
+          -64,
+          9748.5
+        ]
+      ]
+    ]
+  ]
+}
