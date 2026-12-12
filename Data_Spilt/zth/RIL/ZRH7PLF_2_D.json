@@ -6,7 +6,7 @@
   "lines": [
     {
       "ID": "ZRH7_A_01_D",
-      "stationCode": 2,
+      "stationCode": "2",
       "Avaliable": true,
       "Overtaking": false,
       "getin": true,
@@ -26,5 +26,8 @@
     ]
   ],
   "Class": "RIL",
-  "Kind": "PLF"
+  "Kind": "PLF",
+  "staID": "ZRH7STA_2",
+  "ModifityBy": "Ozstk639",
+  "ModifityTime": "20261213"
 }

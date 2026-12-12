@@ -1,0 +1,18 @@
+{
+  "ID": "ZRT1STA_19",
+  "Name": "溯东站",
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "CreateBy": "639",
+  "CoordP": [
+    [
+      5468.5,
+      0,
+      4896.5
+    ]
+  ],
+  "Class": "RIL",
+  "Kind": "STA",
+  "DPLID": "ZRT1_01A"
+}

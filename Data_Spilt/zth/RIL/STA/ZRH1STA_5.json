@@ -1,0 +1,18 @@
+{
+  "ID": "ZRH1STA_5",
+  "Name": "西石星三岛",
+  "World": "zth",
+  "Class": "RIL",
+  "Kind": "STA",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261128",
+  "Type": "Points",
+  "CoordP": [
+    [
+      9440,
+      -64,
+      9500
+    ]
+  ],
+  "DPLID": "ZRH1_A"
+}

@@ -1,0 +1,33 @@
+{
+  "ID": "ZRTL1PLF_02_D",
+  "Name": "星台南接入口",
+  "Situation": true,
+  "lines": [
+    {
+      "ID": "ZRTL1_01A",
+      "Avaliable": true,
+      "IOMode": 1
+    },
+    {
+      "ID": "ZRT4_01C_U",
+      "Avaliable": true,
+      "IOMode": 0
+    }
+  ],
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "CreateBy": "639",
+  "CoordP": [
+    [
+      1933.5,
+      -64,
+      6911.5
+    ]
+  ],
+  "Class": "RIL",
+  "Kind": "TOJ",
+  "Auto": true,
+  "MultiDir": false,
+  "Default": "ZRT4_01C_U"
+}

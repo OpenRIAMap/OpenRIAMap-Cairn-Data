@@ -1,0 +1,18 @@
+{
+  "ID": "ZRT4STA_10",
+  "Name": "白霖站",
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "CreateBy": "639",
+  "CoordP": [
+    [
+      4913.5,
+      0,
+      4615.5
+    ]
+  ],
+  "Class": "RIL",
+  "Kind": "STA",
+  "DPLID": "ZRT4_01A"
+}

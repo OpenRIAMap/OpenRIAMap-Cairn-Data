@@ -1,0 +1,20 @@
+{
+  "ID": "ZRT4STA_20",
+  "Name": "星台站",
+  "elevation": "",
+  "CoordP": [
+    [
+      1931.5,
+      -64,
+      6773.5
+    ]
+  ],
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "CreateBy": "639",
+  "ModifityTime": "20261017",
+  "Class": "RIL",
+  "Kind": "STA",
+  "DPLID": "ZRT4_01C"
+}

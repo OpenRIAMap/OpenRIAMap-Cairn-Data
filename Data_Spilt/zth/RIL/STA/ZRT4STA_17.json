@@ -1,0 +1,20 @@
+{
+  "ID": "ZRT4STA_17",
+  "Name": "岭上西站",
+  "elevation": "",
+  "CoordP": [
+    [
+      3017.5,
+      -64,
+      6405.5
+    ]
+  ],
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "CreateBy": "639",
+  "ModifityTime": "20261017",
+  "Class": "RIL",
+  "Kind": "STA",
+  "DPLID": "ZRT4_01C"
+}

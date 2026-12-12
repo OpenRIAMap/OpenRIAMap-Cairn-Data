@@ -1,0 +1,19 @@
+{
+  "ID": "ZRT1STA_03",
+  "Name": "峡西站",
+  "elevation": "",
+  "CoordP": [
+    [
+      2030.5,
+      -64,
+      3121.5
+    ]
+  ],
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "ModifityTime": "20261017",
+  "Class": "RIL",
+  "Kind": "STA",
+  "DPLID": "ZRT1_01C"
+}

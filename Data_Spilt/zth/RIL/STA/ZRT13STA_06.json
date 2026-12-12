@@ -1,0 +1,20 @@
+{
+  "ID": "ZRT13STA_06",
+  "Name": "桐山站",
+  "elevation": "",
+  "CoordP": [
+    [
+      817.5,
+      -64,
+      9730.5
+    ]
+  ],
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "CreateBy": "639",
+  "ModifityTime": "20261017",
+  "Class": "RIL",
+  "Kind": "STA",
+  "DPLID": "ZRT13_01B"
+}

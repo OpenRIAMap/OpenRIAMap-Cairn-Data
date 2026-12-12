@@ -1,0 +1,18 @@
+{
+  "ID": "ZRH4STA_7",
+  "Name": "乌村",
+  "World": "zth",
+  "Class": "RIL",
+  "Kind": "STA",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261203",
+  "Type": "Points",
+  "CoordP": [
+    [
+      9482.5,
+      -64,
+      8573.5
+    ]
+  ],
+  "DPLID": "ZRH4"
+}

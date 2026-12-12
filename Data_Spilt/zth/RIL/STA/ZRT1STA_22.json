@@ -1,0 +1,19 @@
+{
+  "ID": "ZRT1STA_22",
+  "Name": "幽南高架东站",
+  "elevation": "",
+  "CoordP": [
+    [
+      5982.5,
+      -64,
+      4896.5
+    ]
+  ],
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "ModifityTime": "20261017",
+  "Class": "RIL",
+  "Kind": "STA",
+  "DPLID": "ZRT1_01D"
+}

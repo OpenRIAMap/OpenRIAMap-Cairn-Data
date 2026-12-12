@@ -1,0 +1,20 @@
+{
+  "ID": "ZRT4STA_01",
+  "Name": "北庭站",
+  "elevation": "",
+  "CoordP": [
+    [
+      7459.5,
+      -64,
+      3967.5
+    ]
+  ],
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "CreateBy": "639",
+  "ModifityTime": "20261017",
+  "Class": "RIL",
+  "Kind": "STA",
+  "DPLID": "ZRT4_01B"
+}

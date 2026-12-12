@@ -1,0 +1,19 @@
+{
+  "ID": "ZRT1STA_15",
+  "Name": "西城港站",
+  "elevation": "",
+  "CoordP": [
+    [
+      5014.5,
+      -64,
+      4875.5
+    ]
+  ],
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "ModifityTime": "20261017",
+  "Class": "RIL",
+  "Kind": "STA",
+  "DPLID": "ZRT1_01A"
+}

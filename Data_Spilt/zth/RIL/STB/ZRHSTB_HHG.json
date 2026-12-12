@@ -1,0 +1,44 @@
+{
+  "ID": "ZRHSTB_HHG",
+  "Name": "海华港",
+  "World": "zth",
+  "Class": "RIL",
+  "Kind": "STB",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261128",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          9148,
+          -64,
+          8884
+        ],
+        [
+          9163,
+          -64,
+          8884
+        ],
+        [
+          9163,
+          -64,
+          8907
+        ],
+        [
+          9148,
+          -64,
+          8907
+        ]
+      ]
+    ]
+  ],
+  "platforms": [
+    {
+      "ID": "ZRH1PLF_1_D"
+    },
+    {
+      "ID": "ZRH1PLF_1_U"
+    }
+  ]
+}

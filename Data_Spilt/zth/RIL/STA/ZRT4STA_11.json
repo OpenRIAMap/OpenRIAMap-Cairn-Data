@@ -1,0 +1,18 @@
+{
+  "ID": "ZRT4STA_11",
+  "Name": "三灯站",
+  "World": "zth",
+  "Class": "RIL",
+  "Kind": "STA",
+  "Type": "Points",
+  "CoordP": [
+    [
+      4558.5,
+      -64,
+      4818.5
+    ]
+  ],
+  "CreateBy": "Ozstk639",
+  "CreateTime": "20261211",
+  "DPLID": "ZRT4_01A"
+}

@@ -1,0 +1,19 @@
+{
+  "ID": "ZRT1STA_06",
+  "Name": "山岸站",
+  "elevation": "",
+  "CoordP": [
+    [
+      3515.5,
+      -64,
+      3121.5
+    ]
+  ],
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "ModifityTime": "20261017",
+  "Class": "RIL",
+  "Kind": "STA",
+  "DPLID": "ZRT1_01C"
+}

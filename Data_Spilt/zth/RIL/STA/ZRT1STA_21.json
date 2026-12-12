@@ -1,0 +1,19 @@
+{
+  "ID": "ZRT1STA_21",
+  "Name": "漪泱站",
+  "elevation": "",
+  "CoordP": [
+    [
+      5847.5,
+      -64,
+      4896.5
+    ]
+  ],
+  "Type": "Points",
+  "World": 0,
+  "CreateTime": "20251225",
+  "ModifityTime": "20261017",
+  "Class": "RIL",
+  "Kind": "STA",
+  "DPLID": "ZRT1_01D"
+}
