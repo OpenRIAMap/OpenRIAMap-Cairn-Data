@@ -1,0 +1,59 @@
+{
+  "World": "zth",
+  "ID": "ZRTSTF_HaihuabeiSubwayStation_B1FGExit",
+  "Name": "海华北地铁站G口",
+  "NofFloor": "B1F",
+  "staBuildingID": "ZSTB_HaihuabeiRailwayStation",
+  "elevation": 60,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261214",
+  "Type": "Polygon",
+  "CoordG": [
+    [
+      [
+        [
+          8745,
+          -64,
+          8407
+        ],
+        [
+          8745,
+          -64,
+          8412
+        ],
+        [
+          8724,
+          -64,
+          8412
+        ],
+        [
+          8724,
+          -64,
+          8420
+        ],
+        [
+          8714,
+          -64,
+          8420
+        ],
+        [
+          8714,
+          -64,
+          8415
+        ],
+        [
+          8719,
+          -64,
+          8415
+        ],
+        [
+          8719,
+          -64,
+          8407
+        ]
+      ]
+    ]
+  ],
+  "Class": "RIL",
+  "Kind": "STF"
+}

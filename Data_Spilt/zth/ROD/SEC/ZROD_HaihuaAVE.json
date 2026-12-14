@@ -1,0 +1,74 @@
+{
+  "World": "zth",
+  "Class": "ROD",
+  "Kind": "SEC",
+  "ID": "ZROD_HaihuaAVE",
+  "Name": "海华大道",
+  "Level": 0,
+  "Oneway": true,
+  "SelfJunction": true,
+  "ConnectL": [
+    {
+      "mode": "middle",
+      "tgt": "ZROD_HaikangwanBRI_W"
+    },
+    {
+      "mode": "middle",
+      "tgt": "ZROD_HaikangwanBRI_E"
+    }
+  ],
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261214",
+  "Type": "Polyline",
+  "CoordL": [
+    [
+      [
+        9321.5,
+        -64,
+        8907.5
+      ],
+      [
+        9355.5,
+        -64,
+        8907.5
+      ],
+      [
+        9355.5,
+        -64,
+        8899.5
+      ],
+      [
+        9321.5,
+        -64,
+        8899.5
+      ],
+      [
+        9313,
+        -64,
+        8895.5
+      ],
+      [
+        9175.5,
+        -64,
+        8896.5
+      ],
+      [
+        9175.5,
+        -64,
+        8911.5
+      ],
+      [
+        9313,
+        -64,
+        8911.5
+      ],
+      [
+        9321.5,
+        -64,
+        8907.5
+      ]
+    ]
+  ],
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261214"
+}

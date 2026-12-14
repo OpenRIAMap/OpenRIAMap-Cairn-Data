@@ -5,8 +5,8 @@
   "Connect": true,
   "lines": [
     {
-      "ID": "ZRH1_A_D",
-      "stationCode": 4,
+      "ID": "ZRH1_D",
+      "stationCode": "4",
       "Avaliable": true,
       "Overtaking": false,
       "getin": true,
@@ -27,7 +27,7 @@
       9280
     ]
   ],
-  "ModifityBy": "Aut_moon_white",
-  "ModifityTime": "20261128",
+  "ModifityBy": "Ozstk639",
+  "ModifityTime": "20261213",
   "staID": "ZRH1STA_4"
 }

@@ -1,10 +1,12 @@
 {
+  "World": "zth",
   "ID": "ZRH7STA_1",
-  "Name": "海华北站",
+  "Name": "海华北",
+  "DPLID": "ZRH7",
+  "bureau": "H",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261214",
   "Type": "Points",
-  "World": 0,
-  "CreateTime": "20251231",
-  "CreateBy": "HyperBird_",
   "CoordP": [
     [
       8790.5,
@@ -13,6 +15,5 @@
     ]
   ],
   "Class": "RIL",
-  "Kind": "STA",
-  "DPLID": "ZRH7_A_01"
+  "Kind": "STA"
 }

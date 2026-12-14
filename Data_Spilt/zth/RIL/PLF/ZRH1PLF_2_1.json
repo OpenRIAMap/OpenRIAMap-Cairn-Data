@@ -1,0 +1,30 @@
+{
+  "World": "zth",
+  "ID": "ZRH1PLF_2_1",
+  "Name": "海华屿-4站台",
+  "elevation": 68,
+  "Situation": true,
+  "Connect": true,
+  "lines": [
+    {
+      "Avaliable": true,
+      "Overtaking": false,
+      "getin": true,
+      "getout": true,
+      "ID": "ZRH1_D"
+    }
+  ],
+  "staID": "ZRH1STA_2",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261213",
+  "Type": "Points",
+  "CoordP": [
+    [
+      9344,
+      -64,
+      9016.5
+    ]
+  ],
+  "Class": "RIL",
+  "Kind": "PLF"
+}
