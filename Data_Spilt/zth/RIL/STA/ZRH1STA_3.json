@@ -1,0 +1,20 @@
+{
+  "World": "zth",
+  "ID": "ZRH1STA_3",
+  "Name": "海华西石星机场",
+  "elevation": 77,
+  "DPLID": "ZRH1",
+  "bureau": "H",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261215",
+  "Type": "Points",
+  "Class": "RIL",
+  "Kind": "STA",
+  "CoordP": [
+    [
+      9440,
+      -64,
+      9096
+    ]
+  ]
+}

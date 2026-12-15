@@ -1,0 +1,29 @@
+{
+  "World": "zth",
+  "ID": "ZRH10PLF_1_5",
+  "Name": "海华屿-5站台",
+  "elevation": 59,
+  "Situation": true,
+  "lines": [
+    {
+      "Avaliable": true,
+      "Overtaking": false,
+      "getin": true,
+      "getout": true,
+      "ID": "ZRH10_D"
+    }
+  ],
+  "staID": "ZRH10STA_1",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261215",
+  "Type": "Points",
+  "Class": "RIL",
+  "Kind": "PLF",
+  "CoordP": [
+    [
+      9357.5,
+      -64,
+      8990.5
+    ]
+  ]
+}

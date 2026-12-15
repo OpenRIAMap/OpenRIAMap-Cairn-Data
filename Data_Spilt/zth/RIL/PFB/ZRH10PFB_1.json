@@ -1,0 +1,37 @@
+{
+  "World": "zth",
+  "ID": "ZRH10PFB_1",
+  "Name": "海华屿",
+  "staID": "ZRH10STA_1",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261215",
+  "Type": "Polygon",
+  "Class": "RIL",
+  "Kind": "PFB",
+  "CoordG": [
+    [
+      [
+        [
+          9349,
+          -64,
+          8992
+        ],
+        [
+          9366,
+          -64,
+          8992
+        ],
+        [
+          9366,
+          -64,
+          9008
+        ],
+        [
+          9349,
+          -64,
+          9008
+        ]
+      ]
+    ]
+  ]
+}

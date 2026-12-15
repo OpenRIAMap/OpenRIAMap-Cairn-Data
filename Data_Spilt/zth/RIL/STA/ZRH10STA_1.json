@@ -1,0 +1,19 @@
+{
+  "World": "zth",
+  "ID": "ZRH10STA_1",
+  "Name": "海华屿",
+  "DPLID": "ZRH10",
+  "bureau": "H",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261215",
+  "Type": "Points",
+  "Class": "RIL",
+  "Kind": "STA",
+  "CoordP": [
+    [
+      9357.5,
+      -64,
+      9000
+    ]
+  ]
+}

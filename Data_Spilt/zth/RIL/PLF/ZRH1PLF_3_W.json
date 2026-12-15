@@ -1,0 +1,31 @@
+{
+  "World": "zth",
+  "ID": "ZRH1PLF_3_W",
+  "Name": "海华西石星机场-西站台",
+  "elevation": 77,
+  "Situation": true,
+  "lines": [
+    {
+      "Avaliable": true,
+      "Overtaking": false,
+      "getin": true,
+      "getout": true,
+      "ID": "ZRH1_D"
+    }
+  ],
+  "staID": "ZRH1STA_3",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261215",
+  "Type": "Points",
+  "Class": "RIL",
+  "Kind": "PLF",
+  "CoordP": [
+    [
+      9437.5,
+      -64,
+      9096
+    ]
+  ],
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261216"
+}

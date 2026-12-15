@@ -1,0 +1,31 @@
+{
+  "World": "zth",
+  "ID": "ZSBP_AirportXSH",
+  "Name": "铁路海华西石星机场站",
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261215",
+  "Type": "Points",
+  "Class": "RIL",
+  "Kind": "SBP",
+  "platforms": [
+    {
+      "ID": "ZRH1PLF_3_W"
+    },
+    {
+      "ID": "ZRH1PLF_3_E"
+    },
+    {
+      "ID": "ZRH5PLF_32_S"
+    },
+    {
+      "ID": "ZRH5PLF_32_N"
+    }
+  ],
+  "CoordP": [
+    [
+      9440,
+      -64,
+      9096
+    ]
+  ]
+}

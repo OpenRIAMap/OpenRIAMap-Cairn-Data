@@ -7,6 +7,30 @@
   "CreateBy": "Aut_moon_white",
   "CreateTime": "20261213",
   "Type": "Polygon",
+  "Class": "RIL",
+  "Kind": "STB",
+  "platforms": [
+    {
+      "ID": "ZRH1PLF_2_1"
+    },
+    {
+      "ID": "ZRH1PLF_2_2"
+    },
+    {
+      "ID": "ZRH2PLF_3_3"
+    },
+    {
+      "ID": "ZRH2PLF_3_1"
+    },
+    {
+      "ID": "ZRH10PLF_1_5"
+    },
+    {
+      "ID": "ZRH10PLF_1_6"
+    }
+  ],
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261213",
   "CoordG": [
     [
       [
@@ -92,23 +116,5 @@
         ]
       ]
     ]
-  ],
-  "Class": "RIL",
-  "Kind": "STB",
-  "platforms": [
-    {
-      "ID": "ZRH1PLF_2_1"
-    },
-    {
-      "ID": "ZRH1PLF_2_2"
-    },
-    {
-      "ID": "ZRH2PLF_3_3"
-    },
-    {
-      "ID": "ZRH2PLF_3_1"
-    }
-  ],
-  "ModifityBy": "Aut_moon_white",
-  "ModifityTime": "20261213"
+  ]
 }
