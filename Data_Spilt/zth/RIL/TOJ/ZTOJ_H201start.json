@@ -1,0 +1,36 @@
+{
+  "World": "zth",
+  "ID": "ZTOJ_H201start",
+  "Name": "海华西石星机场站-H201起点道岔",
+  "Situation": true,
+  "lines": [
+    {
+      "Avaliable": true,
+      "IOMode": 0,
+      "ID": "ZRH1_U"
+    },
+    {
+      "Avaliable": true,
+      "IOMode": 2,
+      "ID": "ZRH201_D"
+    }
+  ],
+  "Auto": false,
+  "Default": "ZRH1_U",
+  "MultiDir": true,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261216",
+  "Type": "Points",
+  "CoordP": [
+    [
+      9442.5,
+      -64,
+      9076.5
+    ]
+  ],
+  "Class": "RIL",
+  "Kind": "TOJ",
+  "Control": "道岔控制拉杆位于东站台（海华1号线上行台）上车点附近的轨道旁，可以在矿车上操作。拉杆标记有标记有“灯亮前往海华2号线”。\n若拉下拉杆、红石灯亮，则可前往H201并最终汇入H2下行正线；\n反之保持H1上行正线运行。",
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261216"
+}

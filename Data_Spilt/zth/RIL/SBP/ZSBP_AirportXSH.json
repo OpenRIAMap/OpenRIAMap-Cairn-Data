@@ -1,7 +1,7 @@
 {
   "World": "zth",
   "ID": "ZSBP_AirportXSH",
-  "Name": "铁路海华西石星机场站",
+  "Name": "海华西石星机场",
   "CreateBy": "Aut_moon_white",
   "CreateTime": "20261215",
   "Type": "Points",
@@ -25,7 +25,9 @@
     [
       9440,
       -64,
-      9096
+      9115.5
     ]
-  ]
+  ],
+  "ModifityBy": "Aut_moon_white",
+  "ModifityTime": "20261216"
 }

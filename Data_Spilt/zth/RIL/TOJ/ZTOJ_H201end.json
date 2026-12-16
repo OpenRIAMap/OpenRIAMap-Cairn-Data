@@ -1,0 +1,33 @@
+{
+  "World": "zth",
+  "ID": "ZTOJ_H201end",
+  "Name": "西石星立交-H201终点道岔",
+  "Situation": true,
+  "lines": [
+    {
+      "Avaliable": true,
+      "IOMode": 0,
+      "ID": "ZRH2_D"
+    },
+    {
+      "Avaliable": true,
+      "IOMode": 1,
+      "ID": "ZRH201_D"
+    }
+  ],
+  "Auto": true,
+  "Default": "ZRH2_D",
+  "MultiDir": true,
+  "CreateBy": "Aut_moon_white",
+  "CreateTime": "20261216",
+  "Type": "Points",
+  "CoordP": [
+    [
+      9442.5,
+      -64,
+      9019.5
+    ]
+  ],
+  "Class": "RIL",
+  "Kind": "TOJ"
+}
