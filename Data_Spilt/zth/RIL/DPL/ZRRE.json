@@ -1,17 +1,14 @@
 {
-  "ID": "ZRRE_261217210808",
-  "Name": "社营东轻线",
   "World": "zth",
-  "Class": "RIL",
-  "Kind": "RLE",
-  "CreateBy": "卡戎",
-  "CreateTime": "20261217",
+  "ID": "ZRRE",
+  "Name": "社营东轻线",
   "bureau": "R",
   "line": "E",
   "color": "#3f6be0",
   "startplf": "主岛",
   "endplf": "海风湾",
-  "direction": 2,
+  "CreateBy": "卡戎",
+  "CreateTime": "20261217",
   "Type": "Polyline",
   "CoordL": [
     [
@@ -100016,5 +100013,7 @@
         -1304.15
       ]
     ]
-  ]
+  ],
+  "Class": "RIL",
+  "Kind": "DPL"
 }

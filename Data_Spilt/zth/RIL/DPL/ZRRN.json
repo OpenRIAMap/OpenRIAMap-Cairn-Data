@@ -1,17 +1,14 @@
 {
-  "ID": "ZRRN_261217224014",
-  "Name": "社营北轻线",
   "World": "zth",
-  "Class": "RIL",
-  "Kind": "RLE",
-  "CreateBy": "卡戎",
-  "CreateTime": "20261217",
+  "ID": "ZRRN",
+  "Name": "社营北轻线",
   "bureau": "R",
   "line": "N",
   "color": "#ff0000",
   "startplf": "主岛",
   "endplf": "纹月神社",
-  "direction": 2,
+  "CreateBy": "卡戎",
+  "CreateTime": "20261217",
   "Type": "Polyline",
   "CoordL": [
     [
@@ -100016,5 +100013,7 @@
         -14319.5
       ]
     ]
-  ]
+  ],
+  "Class": "RIL",
+  "Kind": "DPL"
 }
