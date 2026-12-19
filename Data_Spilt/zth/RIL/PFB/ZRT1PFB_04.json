@@ -1,1 +1,1 @@
-{"ID":"ZRT1PFB_04","Name":"西屿站","Type":"Polygon","World":0,"CreateTime":"20251225","CreateBy":"639","CoordG":[[[[2658.5,-63,3109.5],[2658.5,-63,3133.5],[2693.5,-63,3133.5],[2693.5,-63,3109.5]]]],"Class":"RIL","Kind":"PFB","staID":"ZRT1STA_04","OID":"Z53"}
+{"OID":"Z53","ID":"ZRT1PFB_04","Name":"西屿站","World":0,"Type":"Polygon","Class":"RIL","Kind":"PFB","staID":"ZRT1STA_04","CreateBy":"639","CreateTime":"20251225","CoordG":[[[[2658.5,-63,3109.5],[2658.5,-63,3133.5],[2693.5,-63,3133.5],[2693.5,-63,3109.5]]]]}

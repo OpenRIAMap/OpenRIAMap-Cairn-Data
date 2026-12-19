@@ -1,1 +1,1 @@
-{"ID":"ZRT4STA_15","Name":"快乐小镇站","elevation":"","CoordP":[[3718.5,-64,6175.5]],"Type":"Points","World":0,"CreateTime":"20251225","CreateBy":"639","ModifityTime":"20261017","Class":"RIL","Kind":"STA","DPLID":"ZRT4_01A","OID":"Z270"}
+{"OID":"Z270","ID":"ZRT4STA_15","Name":"快乐小镇站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT4_01A","CreateBy":"639","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[3718.5,-64,6175.5]]}

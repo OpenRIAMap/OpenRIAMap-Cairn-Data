@@ -1,1 +1,1 @@
-{"ID":"ZRT4STA_17","Name":"岭上西站","elevation":"","CoordP":[[3017.5,-64,6405.5]],"Type":"Points","World":0,"CreateTime":"20251225","CreateBy":"639","ModifityTime":"20261017","Class":"RIL","Kind":"STA","DPLID":"ZRT4_01C","OID":"Z272"}
+{"OID":"Z272","ID":"ZRT4STA_17","Name":"岭上西站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT4_01C","CreateBy":"639","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[3017.5,-64,6405.5]]}

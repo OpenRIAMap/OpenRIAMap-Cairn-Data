@@ -1,1 +1,1 @@
-{"ID":"ZRT1PFB_03","Name":"峡西站","Type":"Polygon","World":0,"CreateTime":"20251225","CreateBy":"639","CoordG":[[[[2013.5,-63,3109.5],[2013.5,-63,3133.5],[2048.5,-63,3133.5],[2048.5,-63,3109.5]]]],"Class":"RIL","Kind":"PFB","staID":"ZRT1STA_03","OID":"Z52"}
+{"OID":"Z52","ID":"ZRT1PFB_03","Name":"峡西站","World":0,"Type":"Polygon","Class":"RIL","Kind":"PFB","staID":"ZRT1STA_03","CreateBy":"639","CreateTime":"20251225","CoordG":[[[[2013.5,-63,3109.5],[2013.5,-63,3133.5],[2048.5,-63,3133.5],[2048.5,-63,3109.5]]]]}

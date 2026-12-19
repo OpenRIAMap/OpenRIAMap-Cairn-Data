@@ -1,1 +1,1 @@
-{"ID":"ZRT13PFB_01_D","Name":"连东站-下行台","Type":"Polygon","World":0,"CreateTime":"20251225","CreateBy":"639","CoordG":[[[[1809.5,-63,7064.5],[1809.5,-63,7072.5],[1847.5,-63,7072.5],[1847.5,-63,7064.5]]]],"Class":"RIL","Kind":"PFB","staID":"ZRT13STA_01","OID":"Z42"}
+{"OID":"Z42","ID":"ZRT13PFB_01_D","Name":"连东站-下行台","World":0,"Type":"Polygon","Class":"RIL","Kind":"PFB","staID":"ZRT13STA_01","CreateBy":"639","CreateTime":"20251225","CoordG":[[[[1809.5,-63,7064.5],[1809.5,-63,7072.5],[1847.5,-63,7072.5],[1847.5,-63,7064.5]]]]}

@@ -1,1 +1,1 @@
-{"ID":"ZRT13PFB_03","Name":"狭原站","Type":"Polygon","World":0,"CreateTime":"20251225","CreateBy":"639","CoordG":[[[[1431.5,-63,7673.5],[1431.5,-63,7709.5],[1451.5,-63,7709.5],[1451.5,-63,7673.5]]]],"Class":"RIL","Kind":"PFB","staID":"ZRT13STA_03","OID":"Z46"}
+{"OID":"Z46","ID":"ZRT13PFB_03","Name":"狭原站","World":0,"Type":"Polygon","Class":"RIL","Kind":"PFB","staID":"ZRT13STA_03","CreateBy":"639","CreateTime":"20251225","CoordG":[[[[1431.5,-63,7673.5],[1431.5,-63,7709.5],[1451.5,-63,7709.5],[1451.5,-63,7673.5]]]]}

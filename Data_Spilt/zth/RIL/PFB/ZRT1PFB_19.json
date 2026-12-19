@@ -1,1 +1,1 @@
-{"ID":"ZRT1PFB_19","Name":"溯东站","Type":"Polygon","World":0,"CreateTime":"20251225","CreateBy":"639","CoordG":[[[[5433.5,-63,4909.5],[5503.5,-63,4909.5],[5503.5,-63,4888.5],[5433.5,-63,4888.5]]]],"Class":"RIL","Kind":"PFB","staID":"ZRT1STA_19","OID":"Z68"}
+{"OID":"Z68","ID":"ZRT1PFB_19","Name":"溯东站","World":0,"Type":"Polygon","Class":"RIL","Kind":"PFB","staID":"ZRT1STA_19","CreateBy":"639","CreateTime":"20251225","CoordG":[[[[5433.5,-63,4909.5],[5503.5,-63,4909.5],[5503.5,-63,4888.5],[5433.5,-63,4888.5]]]]}

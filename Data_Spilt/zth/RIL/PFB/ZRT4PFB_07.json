@@ -1,1 +1,1 @@
-{"ID":"ZRT4PFB_07","Name":"沁洄川站","Type":"Polygon","World":0,"CreateTime":"20251225","CreateBy":"639","CoordG":[[[[5472.5,-64,4626.5],[5436.5,-64,4626.5],[5436.5,-64,4604.5],[5472.5,-64,4604.5]]]],"Class":"RIL","Kind":"PFB","staID":"ZRT4STA_07","OID":"Z78"}
+{"OID":"Z78","ID":"ZRT4PFB_07","Name":"沁洄川站","World":0,"Type":"Polygon","Class":"RIL","Kind":"PFB","staID":"ZRT4STA_07","CreateBy":"639","CreateTime":"20251225","CoordG":[[[[5472.5,-64,4626.5],[5436.5,-64,4626.5],[5436.5,-64,4604.5],[5472.5,-64,4604.5]]]]}

@@ -1,1 +1,1 @@
-{"ID":"ZRT4STA_16","Name":"岭上神社站","elevation":"","CoordP":[[3425.5,-64,6175.5]],"Type":"Points","World":0,"CreateTime":"20251225","CreateBy":"639","ModifityTime":"20261017","Class":"RIL","Kind":"STA","DPLID":"ZRT4_01A","OID":"Z271"}
+{"OID":"Z271","ID":"ZRT4STA_16","Name":"岭上神社站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT4_01A","CreateBy":"639","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[3425.5,-64,6175.5]]}

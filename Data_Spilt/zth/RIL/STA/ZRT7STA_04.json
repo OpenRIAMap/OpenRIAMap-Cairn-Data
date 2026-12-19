@@ -1,1 +1,1 @@
-{"ID":"ZRT7STA_04","Name":"北岿站","elevation":"","CoordP":[[5663.5,-64,4384.5]],"Type":"Points","World":0,"CreateTime":"20251225","ModifityTime":"20261017","Class":"RIL","Kind":"STA","DPLID":"ZRT7_01A","OID":"Z282"}
+{"OID":"Z282","ID":"ZRT7STA_04","Name":"北岿站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT7_01A","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[5663.5,-64,4384.5]]}

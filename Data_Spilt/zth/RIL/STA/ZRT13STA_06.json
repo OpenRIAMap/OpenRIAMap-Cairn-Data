@@ -1,1 +1,1 @@
-{"ID":"ZRT13STA_06","Name":"桐山站","elevation":"","CoordP":[[817.5,-64,9730.5]],"Type":"Points","World":0,"CreateTime":"20251225","CreateBy":"639","ModifityTime":"20261017","Class":"RIL","Kind":"STA","DPLID":"ZRT13_01B","OID":"Z236"}
+{"OID":"Z236","ID":"ZRT13STA_06","Name":"桐山站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT13_01B","CreateBy":"639","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[817.5,-64,9730.5]]}

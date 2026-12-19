@@ -1,1 +1,1 @@
-{"ID":"ZRT4STA_06","Name":"湾北站","elevation":"","CoordP":[[5733.5,-64,4615.5]],"Type":"Points","World":0,"CreateTime":"20251225","CreateBy":"639","ModifityTime":"20261017","Class":"RIL","Kind":"STA","DPLID":"ZRT4_01B","OID":"Z262"}
+{"OID":"Z262","ID":"ZRT4STA_06","Name":"湾北站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT4_01B","CreateBy":"639","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[5733.5,-64,4615.5]]}

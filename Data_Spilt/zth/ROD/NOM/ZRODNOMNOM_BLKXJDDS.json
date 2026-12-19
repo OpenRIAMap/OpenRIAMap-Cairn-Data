@@ -1,1 +1,1 @@
-{"ID":"ZRODNOMNOM_BLKXJDDS","Name":"科学家大道（南）","Kind":"NOM","SKind":"NOM","Level":0,"Oneway":false,"tags":{"nomenclator":"639"},"Type":"Polyline","Class":"ROD","World":0,"CreateTime":"20260226","CreateBy":"639","CoordL":[[[4941,-64,4565],[4950,-64,4569],[5121,-64,4569]]],"OID":"Z367"}
+{"OID":"Z367","ID":"ZRODNOMNOM_BLKXJDDS","Name":"科学家大道（南）","World":0,"Type":"Polyline","Class":"ROD","Kind":"NOM","SKind":"NOM","Level":0,"Oneway":false,"tags":{"nomenclator":"639"},"CreateBy":"639","CreateTime":"20260226","CoordL":[[[4941,-64,4565],[4950,-64,4569],[5121,-64,4569]]]}

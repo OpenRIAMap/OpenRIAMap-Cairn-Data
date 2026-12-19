@@ -1,1 +1,1 @@
-{"ID":"ZRT7STA_05","Name":"沁洄川站","elevation":"","CoordP":[[5465.5,-64,4615.5]],"Type":"Points","World":0,"CreateTime":"20251225","ModifityTime":"20261017","Class":"RIL","Kind":"STA","DPLID":"ZRT7_01A","OID":"Z283"}
+{"OID":"Z283","ID":"ZRT7STA_05","Name":"沁洄川站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT7_01A","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[5465.5,-64,4615.5]]}

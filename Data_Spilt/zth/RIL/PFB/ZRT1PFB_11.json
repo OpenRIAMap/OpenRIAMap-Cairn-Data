@@ -1,1 +1,1 @@
-{"ID":"ZRT1PFB_11","Name":"岚岸站","Type":"Polygon","World":0,"CreateTime":"20251225","CreateBy":"639","CoordG":[[[[4780.5,-63,4372.5],[4780.5,-63,4394.5],[4805.5,-63,4394.5],[4805.5,-63,4372.5]]]],"Class":"RIL","Kind":"PFB","staID":"ZRT1STA_11","OID":"Z60"}
+{"OID":"Z60","ID":"ZRT1PFB_11","Name":"岚岸站","World":0,"Type":"Polygon","Class":"RIL","Kind":"PFB","staID":"ZRT1STA_11","CreateBy":"639","CreateTime":"20251225","CoordG":[[[[4780.5,-63,4372.5],[4780.5,-63,4394.5],[4805.5,-63,4394.5],[4805.5,-63,4372.5]]]]}

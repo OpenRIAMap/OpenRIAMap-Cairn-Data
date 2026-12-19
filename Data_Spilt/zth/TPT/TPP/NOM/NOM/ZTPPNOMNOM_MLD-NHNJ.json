@@ -1,1 +1,1 @@
-{"ID":"ZTPPNOMNOM_MLD-NHNJ","Name":"主岛->南海鸟居","hub":"zthspawn","TGTWarp":"nhnj","elevation":0,"tags":{},"extensions":{},"Type":"Points","World":0,"CreateTime":"20260202","CreateBy":"639","CoordP":[[-770,-64,-1589]],"Class":"TPT","Kind":"TPP","SKind":"NOM","SKind2":"NOM","OID":"Z350"}
+{"OID":"Z350","ID":"ZTPPNOMNOM_MLD-NHNJ","Name":"主岛->南海鸟居","World":0,"Type":"Points","Class":"TPT","Kind":"TPP","SKind":"NOM","SKind2":"NOM","hub":"zthspawn","TGTWarp":"nhnj","elevation":0,"tags":{},"extensions":{},"CreateBy":"639","CreateTime":"20260202","CoordP":[[-770,-64,-1589]]}

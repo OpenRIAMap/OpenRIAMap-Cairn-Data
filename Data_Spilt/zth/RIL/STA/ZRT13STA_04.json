@@ -1,1 +1,1 @@
-{"ID":"ZRT13STA_04","Name":"沙船站","elevation":"","CoordP":[[1150.5,-64,8436.5]],"Type":"Points","World":0,"CreateTime":"20251225","CreateBy":"639","ModifityTime":"20261017","Class":"RIL","Kind":"STA","DPLID":"ZRT13_01B","OID":"Z234"}
+{"OID":"Z234","ID":"ZRT13STA_04","Name":"沙船站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT13_01B","CreateBy":"639","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[1150.5,-64,8436.5]]}

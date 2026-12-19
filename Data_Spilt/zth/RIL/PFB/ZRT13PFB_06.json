@@ -1,1 +1,1 @@
-{"ID":"ZRT13PFB_06","Name":"桐山站","Type":"Polygon","World":0,"CreateTime":"20251225","CreateBy":"639","CoordG":[[[[799.5,-63,9721.5],[799.5,-63,9739.5],[835.5,-63,9739.5],[835.5,-63,9721.5]]]],"Class":"RIL","Kind":"PFB","staID":"ZRT13STA_06","OID":"Z49"}
+{"OID":"Z49","ID":"ZRT13PFB_06","Name":"桐山站","World":0,"Type":"Polygon","Class":"RIL","Kind":"PFB","staID":"ZRT13STA_06","CreateBy":"639","CreateTime":"20251225","CoordG":[[[[799.5,-63,9721.5],[799.5,-63,9739.5],[835.5,-63,9739.5],[835.5,-63,9721.5]]]]}

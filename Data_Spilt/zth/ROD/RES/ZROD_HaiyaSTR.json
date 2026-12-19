@@ -1,1 +1,1 @@
-{"World":"zth","Class":"ROD","Kind":"RES","ID":"ZROD_HaiyaSTR","Name":"海崖街","Level":1,"Oneway":false,"Mode":[{"code":"WALK"}],"CreateBy":"Aut_moon_white","CreateTime":"20261214","Type":"Polyline","CoordL":[[[9102.5,-64,8619.5],[8908.5,-64,8619.5]]],"OID":"Z913"}
+{"OID":"Z913","ID":"ZROD_HaiyaSTR","Name":"海崖街","World":"zth","Type":"Polyline","Class":"ROD","Kind":"RES","Level":1,"Oneway":false,"Mode":[{"code":"WALK"}],"CreateBy":"Aut_moon_white","CreateTime":"20261214","CoordL":[[[9102.5,-64,8619.5],[8908.5,-64,8619.5]]]}

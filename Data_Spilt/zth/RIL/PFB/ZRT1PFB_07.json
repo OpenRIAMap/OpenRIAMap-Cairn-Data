@@ -1,1 +1,1 @@
-{"ID":"ZRT1PFB_07","Name":"乡谷站","Type":"Polygon","World":0,"CreateTime":"20251225","CreateBy":"639","CoordG":[[[[3948.5,-63,3109.5],[3948.5,-63,3133.5],[3983.5,-63,3133.5],[3983.5,-63,3109.5]]]],"Class":"RIL","Kind":"PFB","staID":"ZRT1STA_07","OID":"Z56"}
+{"OID":"Z56","ID":"ZRT1PFB_07","Name":"乡谷站","World":0,"Type":"Polygon","Class":"RIL","Kind":"PFB","staID":"ZRT1STA_07","CreateBy":"639","CreateTime":"20251225","CoordG":[[[[3948.5,-63,3109.5],[3948.5,-63,3133.5],[3983.5,-63,3133.5],[3983.5,-63,3109.5]]]]}

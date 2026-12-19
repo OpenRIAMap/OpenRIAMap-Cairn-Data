@@ -1,1 +1,1 @@
-{"World":"zth","Class":"BUD","Kind":"NOM","SKind":"COM","ID":"ZBUDNOMCOM_MNPABYSSBAR","Name":"深渊酒吧","CreateBy":"CPKrobot","CreateTime":"20261209","Type":"Polygon","CoordG":[[[[-278.5,-64,9757.5],[-278.5,-64,9777.5],[-263.5,-64,9777.5],[-263.5,-64,9757.5]]]],"OID":"Z856"}
+{"OID":"Z856","ID":"ZBUDNOMCOM_MNPABYSSBAR","Name":"深渊酒吧","World":"zth","Type":"Polygon","Class":"BUD","Kind":"NOM","SKind":"COM","CreateBy":"CPKrobot","CreateTime":"20261209","CoordG":[[[[-278.5,-64,9757.5],[-278.5,-64,9777.5],[-263.5,-64,9777.5],[-263.5,-64,9757.5]]]]}

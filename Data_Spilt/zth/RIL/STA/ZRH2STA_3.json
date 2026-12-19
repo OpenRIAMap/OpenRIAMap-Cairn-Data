@@ -1,1 +1,1 @@
-{"World":"zth","ID":"ZRH2STA_3","Name":"海华屿","elevation":68,"DPLID":"ZRH2","CreateBy":"Aut_moon_white","CreateTime":"20261213","Type":"Points","CoordP":[[9344,-64,8995]],"Class":"RIL","Kind":"STA","ModifityBy":"Aut_moon_white","ModifityTime":"20261213","OID":"Z883"}
+{"OID":"Z883","ID":"ZRH2STA_3","Name":"海华屿","World":"zth","Type":"Points","Class":"RIL","Kind":"STA","elevation":68,"DPLID":"ZRH2","CreateBy":"Aut_moon_white","CreateTime":"20261213","ModifityBy":"Aut_moon_white","ModifityTime":"20261213","CoordP":[[9344,-64,8995]]}

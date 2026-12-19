@@ -1,1 +1,1 @@
-{"ID":"ZRT4PFB_03","Name":"旧城站","Type":"Polygon","World":0,"CreateTime":"20251225","CreateBy":"639","CoordG":[[[[6783.5,-63,4350.5],[6783.5,-63,4386.5],[6803.5,-63,4386.5],[6803.5,-63,4350.5]]]],"Class":"RIL","Kind":"PFB","staID":"ZRT4STA_03","OID":"Z74"}
+{"OID":"Z74","ID":"ZRT4PFB_03","Name":"旧城站","World":0,"Type":"Polygon","Class":"RIL","Kind":"PFB","staID":"ZRT4STA_03","CreateBy":"639","CreateTime":"20251225","CoordG":[[[[6783.5,-63,4350.5],[6783.5,-63,4386.5],[6803.5,-63,4386.5],[6803.5,-63,4350.5]]]]}

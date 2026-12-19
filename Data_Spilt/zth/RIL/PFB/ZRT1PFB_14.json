@@ -1,1 +1,1 @@
-{"ID":"ZRT1PFB_14","Name":"北城外站","Type":"Polygon","World":0,"CreateTime":"20251225","CreateBy":"639","CoordG":[[[[4977.5,-63,4771.5],[4977.5,-63,4795.5],[4997.5,-63,4795.5],[4997.5,-63,4771.5]]]],"Class":"RIL","Kind":"PFB","staID":"ZRT1STA_14","OID":"Z63"}
+{"OID":"Z63","ID":"ZRT1PFB_14","Name":"北城外站","World":0,"Type":"Polygon","Class":"RIL","Kind":"PFB","staID":"ZRT1STA_14","CreateBy":"639","CreateTime":"20251225","CoordG":[[[[4977.5,-63,4771.5],[4977.5,-63,4795.5],[4997.5,-63,4795.5],[4997.5,-63,4771.5]]]]}

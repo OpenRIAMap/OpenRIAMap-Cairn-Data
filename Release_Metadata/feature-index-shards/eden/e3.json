@@ -1,1 +1,1 @@
-{"schemaVersion":"openriamap.world-feature-index-shard.v2","releaseId":"oid-backfill-20261219-743e148b","worldId":"eden","shardId":"e3","entries":[{"featureKey":"ROD:EROD_HSR","chunkId":"eden-chunk-001","sourceSha256":"02e8b97ffa7edd685ba501da71f3f8385fce2bbe209ed094567074cf6ba05a10"}]}
+{"schemaVersion":"openriamap.world-feature-index-shard.v2","releaseId":"feature-json-order-20261219-575856d3","worldId":"eden","shardId":"e3","entries":[{"featureKey":"ROD:EROD_HSR","chunkId":"eden-chunk-001","sourceSha256":"c763be3712b296df9b0567e5ff6c157d02242ebdf6b57a3a0bd49aaa97ba8f94"}]}

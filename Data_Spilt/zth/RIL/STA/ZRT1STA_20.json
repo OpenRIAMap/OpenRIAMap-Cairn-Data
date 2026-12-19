@@ -1,1 +1,1 @@
-{"ID":"ZRT1STA_20","Name":"漪泱居前站","elevation":"","CoordP":[[5727.5,-64,4896.5]],"Type":"Points","World":0,"CreateTime":"20251225","ModifityTime":"20261017","Class":"RIL","Kind":"STA","DPLID":"ZRT1_01D","OID":"Z254"}
+{"OID":"Z254","ID":"ZRT1STA_20","Name":"漪泱居前站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT1_01D","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[5727.5,-64,4896.5]]}

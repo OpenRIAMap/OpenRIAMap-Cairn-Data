@@ -1,1 +1,1 @@
-{"ID":"ZWRPNOMNOM_ZDMT","WRPointI2D":"zdmt","Name":"主岛码头","hub":"zthspawn","elevation":0,"tags":{},"extensions":{},"Type":"Points","World":0,"CreateTime":"20260202","CreateBy":"123","CoordP":[[-732,-64,-1614]],"Class":"TPT","Kind":"WRP","SKind":"NOM","SKind2":"NOM","OID":"Z356"}
+{"OID":"Z356","ID":"ZWRPNOMNOM_ZDMT","Name":"主岛码头","World":0,"Type":"Points","Class":"TPT","Kind":"WRP","SKind":"NOM","SKind2":"NOM","WRPointI2D":"zdmt","hub":"zthspawn","elevation":0,"tags":{},"extensions":{},"CreateBy":"123","CreateTime":"20260202","CoordP":[[-732,-64,-1614]]}

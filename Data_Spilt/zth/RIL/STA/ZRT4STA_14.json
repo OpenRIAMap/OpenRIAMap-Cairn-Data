@@ -1,1 +1,1 @@
-{"ID":"ZRT4STA_14","Name":"白令运河站","elevation":"","CoordP":[[4558.5,-64,6042.5]],"Type":"Points","World":0,"CreateTime":"20251225","CreateBy":"639","ModifityTime":"20261017","Class":"RIL","Kind":"STA","DPLID":"ZRT4_01A","OID":"Z269"}
+{"OID":"Z269","ID":"ZRT4STA_14","Name":"白令运河站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT4_01A","CreateBy":"639","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[4558.5,-64,6042.5]]}

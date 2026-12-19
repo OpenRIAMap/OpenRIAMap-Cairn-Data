@@ -1,1 +1,1 @@
-{"ID":"ZRT4STA_08","Name":"北溯工站","elevation":"","CoordP":[[5296.5,-64,4615.5]],"Type":"Points","World":0,"CreateTime":"20251225","CreateBy":"639","ModifityTime":"20261017","Class":"RIL","Kind":"STA","DPLID":"ZRT4_01A","OID":"Z264"}
+{"OID":"Z264","ID":"ZRT4STA_08","Name":"北溯工站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT4_01A","CreateBy":"639","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[5296.5,-64,4615.5]]}
