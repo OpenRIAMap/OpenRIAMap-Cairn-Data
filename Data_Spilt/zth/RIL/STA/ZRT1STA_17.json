@@ -1,1 +1,1 @@
-{"OID":"Z251","ID":"ZRT1STA_17","Name":"南山口站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT1_01A","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[5118.5,-64,4981.5]]}
+{"OID":"Z251","ID":"ZRT1STA_17","Name":"南山口站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT1_01A","DPLALL":[{"ID":"ZRT1_01A"}],"bureau":"T","CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261221","CoordP":[[5118.5,-64,4981.5]]}

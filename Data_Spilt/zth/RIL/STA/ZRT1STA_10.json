@@ -1,1 +1,1 @@
-{"OID":"Z244","ID":"ZRT1STA_10","Name":"海原站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT1_01B","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[4760.5,-64,4090.5]]}
+{"OID":"Z244","ID":"ZRT1STA_10","Name":"海原站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT1_01B","DPLALL":[{"ID":"ZRT1_01B"},{"ID":"ZRT1_01C"}],"bureau":"T","CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261221","CoordP":[[4760.5,-64,4090.5]]}

@@ -1,1 +1,1 @@
-{"OID":"Z866","ID":"ZRT4STA_11","Name":"三灯站","World":"zth","Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT4_01A","CreateBy":"Ozstk639","CreateTime":"20261211","CoordP":[[4558.5,-64,4818.5]]}
+{"OID":"Z866","ID":"ZRT4STA_11","Name":"三灯站","World":"zth","Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT4_01A","DPLALL":[{"ID":"ZRT4_01A"}],"bureau":"T","CreateBy":"Ozstk639","CreateTime":"20261211","ModifityBy":"Ozstk639","ModifityTime":"20261221","CoordP":[[4558.5,-64,4818.5]]}

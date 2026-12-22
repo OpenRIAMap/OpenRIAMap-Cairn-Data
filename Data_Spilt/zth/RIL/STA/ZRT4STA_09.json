@@ -1,1 +1,1 @@
-{"OID":"Z265","ID":"ZRT4STA_09","Name":"原央站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT4_01A","CreateBy":"639","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[5138.5,-64,4615.5]]}
+{"OID":"Z265","ID":"ZRT4STA_09","Name":"原央站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT4_01A","DPLALL":[{"ID":"ZRT4_01A"}],"bureau":"T","CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261221","CoordP":[[5138.5,-64,4615.5]]}

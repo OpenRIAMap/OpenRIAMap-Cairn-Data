@@ -1,1 +1,1 @@
-{"OID":"Z279","ID":"ZRT7STA_01","Name":"花森北山站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT7_01A","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[6141.5,-64,3898.5]]}
+{"OID":"Z279","ID":"ZRT7STA_01","Name":"花森北山站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT7_01A","DPLALL":[{"ID":"ZRT7_01A"}],"bureau":"T","CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261221","CoordP":[[6141.5,-64,3898.5]]}

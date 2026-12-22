@@ -1,1 +1,1 @@
-{"OID":"Z233","ID":"ZRT13STA_03","Name":"狭原站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","elevation":"","DPLID":"ZRT13_01B","CreateBy":"639","CreateTime":"20251225","ModifityTime":"20261017","CoordP":[[1441.5,-64,7691.5]]}
+{"OID":"Z233","ID":"ZRT13STA_03","Name":"狭原站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT13_01B","DPLALL":[{"ID":"ZRT13_01B"}],"bureau":"T","CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261221","CoordP":[[1441.5,-64,7691.5]]}
