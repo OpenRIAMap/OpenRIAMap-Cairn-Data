@@ -1,1 +1,1 @@
-{"OID":"Z262","ID":"ZRT4STA_06","Name":"湾北站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT4_01B","DPLALL":[{"ID":"ZRT4_01B"}],"bureau":"T","CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261221","CoordP":[[5733.5,-64,4615.5]]}
+{"OID":"Z262","ID":"ZRT4STA_06","Name":"湾北站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT4_01B","DPLALL":[{"ID":"ZRT4_01B"}],"bureau":"T","Transfer":false,"CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261222","CoordP":[[5733.5,-64,4615.5]]}

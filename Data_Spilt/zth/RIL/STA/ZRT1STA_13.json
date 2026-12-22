@@ -1,1 +1,1 @@
-{"OID":"Z247","ID":"ZRT1STA_13","Name":"白霖站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT1_01B","DPLALL":[{"ID":"ZRT1_01B"}],"bureau":"T","CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261221","CoordP":[[4930.5,0,4624.5]]}
+{"OID":"Z247","ID":"ZRT1STA_13","Name":"白霖站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT1_01B","DPLALL":[{"ID":"ZRT1_01B"}],"bureau":"T","Transfer":true,"CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261222","CoordP":[[4930.5,0,4624.5]]}

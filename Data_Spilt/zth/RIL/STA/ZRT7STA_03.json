@@ -1,1 +1,1 @@
-{"OID":"Z281","ID":"ZRT7STA_03","Name":"花森站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT7_01A","DPLALL":[{"ID":"ZRT7_01A"}],"bureau":"T","CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261221","CoordP":[[6066.5,-64,4189.5]]}
+{"OID":"Z281","ID":"ZRT7STA_03","Name":"花森站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT7_01A","DPLALL":[{"ID":"ZRT7_01A"}],"bureau":"T","Transfer":false,"CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261222","CoordP":[[6066.5,-64,4189.5]]}

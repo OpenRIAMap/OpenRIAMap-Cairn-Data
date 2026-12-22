@@ -1,1 +1,1 @@
-{"OID":"Z245","ID":"ZRT1STA_11","Name":"岚岸站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT1_01B","DPLALL":[{"ID":"ZRT1_01B"}],"bureau":"T","CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261221","CoordP":[[4791.5,-64,4385.5]]}
+{"OID":"Z245","ID":"ZRT1STA_11","Name":"岚岸站","World":0,"Type":"Points","Class":"RIL","Kind":"STA","DPLID":"ZRT1_01B","DPLALL":[{"ID":"ZRT1_01B"}],"bureau":"T","Transfer":false,"CreateBy":"639","CreateTime":"20251225","ModifityBy":"Ozstk639","ModifityTime":"20261222","CoordP":[[4791.5,-64,4385.5]]}
