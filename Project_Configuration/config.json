@@ -13,74 +13,92 @@
         {
           "runs": [
             {
-              "bold": true,
-              "text": "开发："
-            },
-            {
-              "text": "Venti_Lynn"
+              "text": "本项目基于Venti_Lynn所开发的RailwayOnline作为前端基础，仓库原地址："
             }
           ]
         },
         {
           "runs": [
             {
-              "bold": true,
-              "text": "测绘/测量控件："
-            },
-            {
-              "text": "Ozstk639"
+              "link": "https://github.com/RIA-IBOS/RailwayOnline",
+              "text": "https://github.com/RIA-IBOS/RailwayOnline"
             }
           ]
         },
         {
           "runs": [
             {
-              "bold": true,
-              "text": "数据来源："
+              "text": ""
             }
           ]
         },
         {
           "runs": [
             {
-              "link": "https://satellite.ria.red/",
-              "text": "莉亚红一号卫星"
+              "text": "Cairn核心由Ozstk639所开发，项目仓库"
             }
           ]
         },
         {
           "runs": [
             {
-              "text": "秋月白"
+              "link": "https://github.com/OpenRIAMap/OpenRIAMap-Cairn-Web",
+              "text": "https://github.com/OpenRIAMap/OpenRIAMap-Cairn-Web"
             }
           ]
         },
         {
           "runs": [
             {
-              "text": "FY_杨"
-            }
-          ]
-        },
-        {
-          "runs": [
-            {
-              "text": "暗夜"
-            }
-          ]
-        },
-        {
-          "runs": [
-            {
-              "link": "https://ria-data.vercel.app/",
-              "text": "莉亚数据开放平台"
+              "text": ""
             }
           ]
         }
       ]
     },
     "announcements": {
-      "items": []
+      "items": [
+        {
+          "content": {
+            "paragraphs": [
+              {
+                "runs": [
+                  {
+                    "text": "出于对安全的考量，现在暂时不开放直接通过向媒体库上传图片的形式，因此只能采用外部图床，这里建议采取使用RIAwiki上传图片作为图床使用。"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "如果您无法打开 RIA 系 web 服务，请手动访问此地址，系统将为您自动添加白名单。"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "text": "在页面提示 done 后，再尝试访问相关的 web 服务，本站点所有绑定来源于RIA wiki的图片也将能正常显示。"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "link": "https://wl-kiwvojlq.ria.red/",
+                    "text": "https://wl-kiwvojlq.ria.red/"
+                  }
+                ]
+              }
+            ]
+          },
+          "enabled": true,
+          "id": "341c5206-77ad-493b-bcb3-2dfe9a7bc3a3",
+          "loginOnly": true,
+          "mode": "always",
+          "title": "关于图片绑定，以及RIA系web服务访问受限的解决方案"
+        }
+      ]
     },
     "buttons": {
       "byWorld": {},
@@ -808,7 +826,7 @@
       },
       "pictureControls": {
         "allowExternalLink": true,
-        "allowUpload": true
+        "allowUpload": false
       },
       "railwayRoles": {
         "model": {
@@ -12904,6 +12922,50 @@
                 },
                 "logic": {
                   "overrides": {
+                    "candidates": {
+                      "anchor": {
+                        "candidates": [
+                          "E",
+                          "NE",
+                          "SE",
+                          "N",
+                          "S",
+                          "NW",
+                          "SW",
+                          "W"
+                        ],
+                        "strategy": "featureCenter"
+                      }
+                    },
+                    "collision": {
+                      "collision": {
+                        "collideWith": [
+                          "role:required",
+                          "role:important"
+                        ],
+                        "hidePolicy": "hide",
+                        "paddingPx": 6
+                      },
+                      "density": {
+                        "enabled": false,
+                        "preserveRequired": true,
+                        "preserveSelected": true
+                      },
+                      "groupId": "transportLabel"
+                    },
+                    "stability": {
+                      "stability": {
+                        "cacheKey": "featureID+zoomBucket",
+                        "enabled": true,
+                        "freezeDuringPan": true,
+                        "hysteresisPx": 36,
+                        "keepPreviousAnchor": true,
+                        "keepPreviousCandidate": false,
+                        "recomputeOnMoveEnd": true,
+                        "recomputeOnZoomEnd": true,
+                        "zoomBucketSize": 1
+                      }
+                    },
                     "text": {
                       "labelText": {
                         "abbreviationEnabled": true,
@@ -12993,13 +13055,49 @@
                               }
                             },
                             "sizePx": {
-                              "height": 15,
-                              "width": 15
+                              "height": 16,
+                              "width": 16
                             }
                           },
                           "sourceForm": "library",
-                          "url": "/image-library/%E6%BA%AF%E9%93%81_%E5%A4%A7.png",
+                          "url": "/image-library/TSR_R.png",
                           "value": "T"
+                        },
+                        {
+                          "presentation": {
+                            "behavior": {
+                              "anchor": "geometry",
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              },
+                              "visibility": "independent"
+                            },
+                            "halo": {
+                              "color": {
+                                "color": "#ffffff",
+                                "mode": "fixed"
+                              },
+                              "enabled": false,
+                              "widthPx": 2
+                            },
+                            "placement": {
+                              "anchor": {
+                                "mode": "center"
+                              },
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              }
+                            },
+                            "sizePx": {
+                              "height": 16,
+                              "width": 16
+                            }
+                          },
+                          "sourceForm": "library",
+                          "url": "/image-library/HR_R.png",
+                          "value": "H"
                         }
                       ],
                       "field": "bureau",
@@ -13068,6 +13166,50 @@
                 },
                 "logic": {
                   "overrides": {
+                    "candidates": {
+                      "anchor": {
+                        "candidates": [
+                          "E",
+                          "NE",
+                          "SE",
+                          "N",
+                          "S",
+                          "NW",
+                          "SW",
+                          "W"
+                        ],
+                        "strategy": "featureCenter"
+                      }
+                    },
+                    "collision": {
+                      "collision": {
+                        "collideWith": [
+                          "role:required",
+                          "role:important"
+                        ],
+                        "hidePolicy": "hide",
+                        "paddingPx": 6
+                      },
+                      "density": {
+                        "enabled": false,
+                        "preserveRequired": true,
+                        "preserveSelected": true
+                      },
+                      "groupId": "transportLabel"
+                    },
+                    "stability": {
+                      "stability": {
+                        "cacheKey": "featureID+zoomBucket",
+                        "enabled": true,
+                        "freezeDuringPan": true,
+                        "hysteresisPx": 36,
+                        "keepPreviousAnchor": true,
+                        "keepPreviousCandidate": false,
+                        "recomputeOnMoveEnd": true,
+                        "recomputeOnZoomEnd": true,
+                        "zoomBucketSize": 1
+                      }
+                    },
                     "text": {
                       "labelText": {
                         "abbreviationEnabled": true,
@@ -13161,13 +13303,49 @@
                               }
                             },
                             "sizePx": {
-                              "height": 15,
-                              "width": 15
+                              "height": 16,
+                              "width": 16
                             }
                           },
                           "sourceForm": "library",
-                          "url": "/image-library/%E6%BA%AF%E9%93%81_%E5%A4%A7.png",
+                          "url": "/image-library/TSR_R.png",
                           "value": "T"
+                        },
+                        {
+                          "presentation": {
+                            "behavior": {
+                              "anchor": "geometry",
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              },
+                              "visibility": "independent"
+                            },
+                            "halo": {
+                              "color": {
+                                "color": "#ffffff",
+                                "mode": "fixed"
+                              },
+                              "enabled": false,
+                              "widthPx": 2
+                            },
+                            "placement": {
+                              "anchor": {
+                                "mode": "center"
+                              },
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              }
+                            },
+                            "sizePx": {
+                              "height": 16,
+                              "width": 16
+                            }
+                          },
+                          "sourceForm": "library",
+                          "url": "/image-library/HR_R.png",
+                          "value": "H"
                         }
                       ],
                       "field": "bureau",
@@ -13236,6 +13414,50 @@
                 },
                 "logic": {
                   "overrides": {
+                    "candidates": {
+                      "anchor": {
+                        "candidates": [
+                          "E",
+                          "NE",
+                          "SE",
+                          "N",
+                          "S",
+                          "NW",
+                          "SW",
+                          "W"
+                        ],
+                        "strategy": "featureCenter"
+                      }
+                    },
+                    "collision": {
+                      "collision": {
+                        "collideWith": [
+                          "role:required",
+                          "role:important"
+                        ],
+                        "hidePolicy": "hide",
+                        "paddingPx": 6
+                      },
+                      "density": {
+                        "enabled": false,
+                        "preserveRequired": true,
+                        "preserveSelected": true
+                      },
+                      "groupId": "transportLabel"
+                    },
+                    "stability": {
+                      "stability": {
+                        "cacheKey": "featureID+zoomBucket",
+                        "enabled": true,
+                        "freezeDuringPan": true,
+                        "hysteresisPx": 36,
+                        "keepPreviousAnchor": true,
+                        "keepPreviousCandidate": false,
+                        "recomputeOnMoveEnd": true,
+                        "recomputeOnZoomEnd": true,
+                        "zoomBucketSize": 1
+                      }
+                    },
                     "text": {
                       "labelText": {
                         "abbreviationEnabled": true,
@@ -13394,6 +13616,50 @@
                 },
                 "logic": {
                   "overrides": {
+                    "candidates": {
+                      "anchor": {
+                        "candidates": [
+                          "E",
+                          "NE",
+                          "SE",
+                          "N",
+                          "S",
+                          "NW",
+                          "SW",
+                          "W"
+                        ],
+                        "strategy": "featureCenter"
+                      }
+                    },
+                    "collision": {
+                      "collision": {
+                        "collideWith": [
+                          "role:required",
+                          "role:important"
+                        ],
+                        "hidePolicy": "hide",
+                        "paddingPx": 6
+                      },
+                      "density": {
+                        "enabled": false,
+                        "preserveRequired": true,
+                        "preserveSelected": true
+                      },
+                      "groupId": "transportLabel"
+                    },
+                    "stability": {
+                      "stability": {
+                        "cacheKey": "featureID+zoomBucket",
+                        "enabled": true,
+                        "freezeDuringPan": true,
+                        "hysteresisPx": 36,
+                        "keepPreviousAnchor": true,
+                        "keepPreviousCandidate": false,
+                        "recomputeOnMoveEnd": true,
+                        "recomputeOnZoomEnd": true,
+                        "zoomBucketSize": 1
+                      }
+                    },
                     "text": {
                       "labelText": {
                         "abbreviationEnabled": true,
@@ -15036,10 +15302,10 @@
                   "pointSymbol": {
                     "fallback": {
                       "behavior": {
-                        "anchor": "label",
+                        "anchor": "geometry",
                         "offsetPx": {
                           "x": 0,
-                          "y": 3.7
+                          "y": 0
                         },
                         "visibility": "withLabel"
                       },
@@ -15070,10 +15336,10 @@
                     "icon": {
                       "item": {
                         "behavior": {
-                          "anchor": "label",
+                          "anchor": "geometry",
                           "offsetPx": {
                             "x": 0,
-                            "y": 3.7
+                            "y": 0
                           },
                           "visibility": "withLabel"
                         },
@@ -136803,7 +137069,7 @@
       }
     ]
   },
-  "revision": 181,
+  "revision": 185,
   "schemaVersion": "cairnmap.config-package.v3",
   "workflows": [
     {

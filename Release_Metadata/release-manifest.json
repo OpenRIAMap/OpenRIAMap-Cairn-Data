@@ -1,13 +1,13 @@
 {
   "schemaVersion": "openriamap.current-release-set.v3",
-  "controlCommit": "f81fdfa8b6eac0178f83e387a78971ff4336553b",
-  "formalVersion": 71,
-  "indexRevision": 51,
+  "controlCommit": "cb38d5e589b3fbe9e57984523329e3e9f89561e7",
+  "formalVersion": 72,
+  "indexRevision": 52,
   "projectId": "openriamap-ria",
-  "publicationId": "review-407b78bc3bda201af49a",
-  "publicationVersion": 71,
-  "publishedAt": "2026-12-22T11:44:16.537Z",
-  "releaseId": "review-407b78bc3bda201af49a",
+  "publicationId": "review-a33f1b9a0e2ab490fbc4",
+  "publicationVersion": 72,
+  "publishedAt": "2026-12-23T13:31:25.570Z",
+  "releaseId": "review-a33f1b9a0e2ab490fbc4",
   "worldBindings": [
     {
       "authorityGroupId": "openriamap-ria-formal",
@@ -47,15 +47,15 @@
     },
     {
       "authorityGroupId": "openriamap-ria-formal",
-      "bindingRevision": 44,
-      "contentSha256": "fe2387dee47f4b5e1970a58271159876756045e7a60487d221de930970dc265d",
-      "dataReleaseId": "review-407b78bc3bda201af49a",
-      "operationId": "review-407b78bc3bda201af49a",
-      "updatedAt": "2026-12-22T11:44:16.537Z",
+      "bindingRevision": 45,
+      "contentSha256": "22f6bc71c094420e5255134b8bcf6671594e5ebe1a28201ea662ceabf0247660",
+      "dataReleaseId": "review-a33f1b9a0e2ab490fbc4",
+      "operationId": "review-a33f1b9a0e2ab490fbc4",
+      "updatedAt": "2026-12-23T13:31:25.570Z",
       "worldId": "zth",
-      "worldManifestKey": "releases/review-407b78bc3bda201af49a/manifests/worlds/zth.json",
-      "worldManifestSha256": "98c00a1a54d6b72bc9020016f5605671b9ddb02218fcd7a60ef80e75376950fc",
-      "worldVersion": 67
+      "worldManifestKey": "releases/review-a33f1b9a0e2ab490fbc4/manifests/worlds/zth.json",
+      "worldManifestSha256": "767e4a57fb41516f1282d579f00780a89d1bc1faf636d2680e48b8a2bdb26fa6",
+      "worldVersion": 68
     }
   ],
   "worlds": [
