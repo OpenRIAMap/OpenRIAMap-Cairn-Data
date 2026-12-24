@@ -12372,1463 +12372,6 @@
       "card": {
         "items": [
           {
-            "id": "card-e4f49495-7a18-49f1-8b1b-260583a155f9",
-            "label": {
-              "en": "",
-              "zh": "类型"
-            },
-            "options": {
-              "format": "classification"
-            },
-            "renderer": "text",
-            "section": "main",
-            "source": "Class",
-            "visible": true
-          },
-          {
-            "hideWhenEmpty": true,
-            "id": "card-bcc1dce3-1fcc-4826-bd7b-a762e30ebac3",
-            "label": {
-              "en": "",
-              "zh": "高度(y)"
-            },
-            "renderer": "text",
-            "section": "main",
-            "source": "elevation",
-            "visible": true
-          },
-          {
-            "hideWhenEmpty": true,
-            "id": "card-4a9fde2d-b38e-454a-b7f6-2d9317265acc",
-            "label": {
-              "en": "",
-              "zh": "WIKI链接"
-            },
-            "options": {
-              "format": "externalLink",
-              "linkText": "href"
-            },
-            "renderer": "text",
-            "section": "main",
-            "source": "extensions.link.wiki",
-            "visible": true
-          },
-          {
-            "hideWhenEmpty": true,
-            "id": "card-ea5c1598-f259-44e5-b749-843085205de8",
-            "label": {
-              "en": "",
-              "zh": "简介"
-            },
-            "renderer": "text",
-            "section": "main",
-            "source": "extensions.character.brief",
-            "visible": true
-          },
-          {
-            "afterRemaining": true,
-            "hideWhenEmpty": true,
-            "id": "card-279c1294-1807-4843-99eb-d685085d7724",
-            "label": {
-              "en": "",
-              "zh": "创建时间"
-            },
-            "renderer": "text",
-            "section": "other",
-            "source": "CreateTime",
-            "visible": true
-          },
-          {
-            "afterRemaining": true,
-            "hideWhenEmpty": true,
-            "id": "card-4d7e643c-f627-4f05-a056-fc733ff3d802",
-            "label": {
-              "en": "",
-              "zh": "创建者"
-            },
-            "renderer": "text",
-            "section": "other",
-            "source": "CreateBy",
-            "visible": true
-          },
-          {
-            "afterRemaining": true,
-            "hideWhenEmpty": true,
-            "id": "card-3ad716f7-c10e-41aa-ab24-6ab14b09bf8a",
-            "label": {
-              "en": "",
-              "zh": "最后编辑时间"
-            },
-            "renderer": "text",
-            "section": "other",
-            "source": "ModifityTime",
-            "visible": true
-          },
-          {
-            "afterRemaining": true,
-            "hideWhenEmpty": true,
-            "id": "card-c8b73cd6-590b-48db-bcbc-4ed6126327af",
-            "label": {
-              "en": "",
-              "zh": "编辑者"
-            },
-            "renderer": "text",
-            "section": "other",
-            "source": "ModifityBy",
-            "visible": true
-          },
-          {
-            "capsules": {
-              "clickable": true,
-              "collection": "terminalTargets",
-              "colorField": "color",
-              "deduplicate": "first",
-              "missing": "hide",
-              "nameField": "Name",
-              "sourceMode": "inherited",
-              "sources": [
-                "DPLALL[*].ID"
-              ],
-              "terminalScope": {
-                "rows": [
-                  {
-                    "condition": "include",
-                    "id": "c26-DPL",
-                    "path": {
-                      "class": "RIL",
-                      "kind": "DPL"
-                    }
-                  }
-                ]
-              }
-            },
-            "hideWhenEmpty": true,
-            "id": "c26-STA-display",
-            "label": {
-              "en": "",
-              "zh": "经行线路"
-            },
-            "renderer": "capsules",
-            "section": "main",
-            "source": "DPLALL",
-            "visible": true
-          }
-        ],
-        "mode": "fields",
-        "remaining": {
-          "enabled": true,
-          "exclude": [
-            "CoordP",
-            "CoordL",
-            "CoordG",
-            "Conpoints",
-            "Flrpoints",
-            "PLpoints",
-            "Linepoints",
-            "coordinate",
-            "UpdateTime",
-            "updateTime",
-            "UpdateBy",
-            "updateBy",
-            "Class",
-            "Kind",
-            "Skind",
-            "Skind2",
-            "SKind",
-            "SKind2",
-            "STBuilding",
-            "elevation",
-            "extensions.link.wiki",
-            "extensions.character.brief",
-            "platforms",
-            "platforms"
-          ],
-          "hideWhenEmpty": false,
-          "includeSystem": true,
-          "maxArrayLength": 50,
-          "maxDepth": 3,
-          "order": "record",
-          "section": "other"
-        }
-      },
-      "children": [],
-      "classificationLabels": {
-        "class": {
-          "en": "Railway",
-          "zh": "铁路"
-        },
-        "kind": {
-          "en": "Station",
-          "zh": "站场"
-        }
-      },
-      "fields": [
-        {
-          "cardinality": "single",
-          "description": {
-            "en": "",
-            "zh": ""
-          },
-          "fieldId": "field-929ff3f8-117e-4da5-bc07-b9699ae181b8",
-          "input": "text",
-          "key": "Name",
-          "labels": {
-            "en": "",
-            "zh": "车站名"
-          },
-          "required": true,
-          "scenes": {
-            "editor": true,
-            "infocard": true,
-            "search": true,
-            "workflow": true
-          },
-          "sourceRuntimeField": "Name",
-          "type": "string",
-          "validateExistingData": false
-        },
-        {
-          "cardinality": "single",
-          "description": {
-            "en": "",
-            "zh": ""
-          },
-          "fieldId": "field-206e85ea-30d1-47d0-ab76-a7dcafec63fe",
-          "input": "text",
-          "key": "elevation",
-          "labels": {
-            "en": "",
-            "zh": "高度(y)"
-          },
-          "required": false,
-          "scenes": {
-            "editor": true,
-            "infocard": true,
-            "search": false,
-            "workflow": true
-          },
-          "sourceRuntimeField": "elevation",
-          "type": "number",
-          "validateExistingData": false
-        },
-        {
-          "cardinality": "single",
-          "description": {
-            "en": "",
-            "zh": "由 V1 信息卡注册表迁移的可编辑字段。"
-          },
-          "fieldId": "field-90826901-8db5-4bc1-93a8-c90a5052b972",
-          "input": "text",
-          "key": "extensions.link.wiki",
-          "labels": {
-            "en": "",
-            "zh": "WIKI链接"
-          },
-          "scope": "extensions",
-          "type": "string",
-          "validateExistingData": false
-        },
-        {
-          "cardinality": "single",
-          "description": {
-            "en": "",
-            "zh": "由 V1 信息卡注册表迁移的可编辑字段。"
-          },
-          "fieldId": "field-33552721-f4f1-4646-bb67-8d862d5eab6b",
-          "input": "text",
-          "key": "extensions.character.brief",
-          "labels": {
-            "en": "",
-            "zh": "简介"
-          },
-          "scope": "extensions",
-          "type": "string",
-          "validateExistingData": false
-        },
-        {
-          "cardinality": "single",
-          "description": {
-            "en": "",
-            "zh": ""
-          },
-          "fieldId": "c26-STA-DPLID",
-          "format": "inheritanceTarget",
-          "inheritanceTarget": {
-            "displayField": "Name",
-            "fields": [
-              "ID",
-              "Name",
-              "color"
-            ],
-            "matchField": "ID",
-            "targetScope": {
-              "rows": [
-                {
-                  "condition": "include",
-                  "id": "c26-DPL",
-                  "path": {
-                    "class": "RIL",
-                    "kind": "DPL"
-                  }
-                }
-              ]
-            }
-          },
-          "input": "featureSearch",
-          "key": "DPLID",
-          "labels": {
-            "en": "",
-            "zh": "站场展示线"
-          },
-          "required": false,
-          "type": "string"
-        },
-        {
-          "cardinality": "single",
-          "description": {
-            "en": "",
-            "zh": ""
-          },
-          "fieldId": "c27-sta-dplall",
-          "input": "nested",
-          "key": "DPLALL",
-          "labels": {
-            "en": "",
-            "zh": "全部展示线"
-          },
-          "required": false,
-          "type": "nested",
-          "valueSchema": {
-            "items": {
-              "properties": {
-                "ID": {
-                  "inheritanceTarget": {
-                    "displayField": "Name",
-                    "fields": [
-                      "ID",
-                      "Name",
-                      "color"
-                    ],
-                    "matchField": "ID",
-                    "targetScope": {
-                      "rows": [
-                        {
-                          "condition": "include",
-                          "id": "c27-dplall",
-                          "path": {
-                            "class": "RIL",
-                            "kind": "DPL"
-                          }
-                        }
-                      ]
-                    }
-                  },
-                  "input": "featureSearch",
-                  "labels": {
-                    "en": "",
-                    "zh": "展示线"
-                  },
-                  "type": "string"
-                }
-              },
-              "required": [
-                "ID"
-              ],
-              "type": "object"
-            },
-            "type": "array"
-          }
-        },
-        {
-          "cardinality": "single",
-          "description": {
-            "en": "",
-            "zh": ""
-          },
-          "fieldId": "c27-followup-sta-bureau",
-          "input": "text",
-          "key": "bureau",
-          "labels": {
-            "en": "",
-            "zh": "路局代码"
-          },
-          "required": false,
-          "scenes": {
-            "editor": true,
-            "infocard": true,
-            "search": false,
-            "workflow": true
-          },
-          "sourceRuntimeField": "bureau",
-          "type": "string",
-          "validateExistingData": false
-        },
-        {
-          "cardinality": "single",
-          "description": {
-            "en": "",
-            "zh": "是否为换乘站"
-          },
-          "fieldId": "sta-transfer-20261222",
-          "input": "toggle",
-          "key": "Transfer",
-          "labels": {
-            "en": "",
-            "zh": "换乘"
-          },
-          "optionTable": {
-            "rows": [
-              {
-                "label": {
-                  "en": "",
-                  "zh": "为换乘站"
-                },
-                "value": "true"
-              },
-              {
-                "label": {
-                  "en": "",
-                  "zh": "非换乘站"
-                },
-                "value": "false"
-              }
-            ],
-            "valueType": "boolean"
-          },
-          "optionValueType": "boolean",
-          "required": false,
-          "scope": "root",
-          "type": "boolean"
-        }
-      ],
-      "geometryProfiles": {
-        "Point": {
-          "allowMultipleParts": true,
-          "enabled": true,
-          "renderState": "enabled",
-          "zoomPriority": {
-            "rules": [
-              {
-                "geometryStack": {
-                  "zLevel": 1420
-                },
-                "id": "render-eb303763-74f8-4942-a986-eb59e5da2d0f",
-                "interaction": {
-                  "triggers": {
-                    "boundary": false,
-                    "interior": false,
-                    "label": true,
-                    "line": false,
-                    "point": true
-                  }
-                },
-                "label": {
-                  "candidatePlacement": "aroundAnchor",
-                  "collision": {
-                    "basePriority": 6000,
-                    "role": "important"
-                  },
-                  "mode": "fixed",
-                  "offsetY": 0,
-                  "placement": "near",
-                  "source": "Name",
-                  "style": {
-                    "family": "bubble-dark",
-                    "size": 14
-                  },
-                  "visible": false
-                },
-                "logic": {
-                  "overrides": {
-                    "admission": {},
-                    "text": {
-                      "labelText": {
-                        "abbreviationEnabled": true,
-                        "adaptiveWrap": true,
-                        "align": "left",
-                        "maxChars": 10,
-                        "maxLines": 3,
-                        "minCharsPerLine": 5,
-                        "multiline": true,
-                        "suffix": "..."
-                      }
-                    },
-                    "visibility": {}
-                  },
-                  "templateId": "point-transport-node"
-                },
-                "multipartAnchor": "featureBbox",
-                "priority": {
-                  "base": 0,
-                  "mode": "add"
-                },
-                "representation": "hidden",
-                "style": {
-                  "dashPreset": "solid",
-                  "fill": {
-                    "color": "#2563eb",
-                    "mode": "fixed"
-                  },
-                  "fillOpacity": 0.88,
-                  "lineCap": "round",
-                  "lineJoin": "round",
-                  "pointShape": "circle",
-                  "size": 5,
-                  "stroke": {
-                    "color": "#2563eb",
-                    "mode": "fixed"
-                  },
-                  "strokeOpacity": 0.9,
-                  "weight": 2
-                },
-                "when": {
-                  "zoom": {
-                    "max": 3,
-                    "min": 0
-                  }
-                }
-              },
-              {
-                "geometryStack": {
-                  "zLevel": 1420
-                },
-                "id": "render-26d9d6e1-f999-4176-8bdd-d1d3df2702c0",
-                "interaction": {
-                  "triggers": {
-                    "boundary": false,
-                    "interior": false,
-                    "label": true,
-                    "line": false,
-                    "point": true
-                  }
-                },
-                "label": {
-                  "candidatePlacement": "aroundAnchor",
-                  "collision": {
-                    "basePriority": 6000,
-                    "role": "important"
-                  },
-                  "mode": "fixed",
-                  "offsetX": 10,
-                  "offsetY": 0,
-                  "placement": "E",
-                  "source": "Name",
-                  "style": {
-                    "family": "bubble-dark",
-                    "size": 14
-                  },
-                  "visible": true,
-                  "withDot": false
-                },
-                "logic": {
-                  "overrides": {
-                    "candidates": {
-                      "anchor": {
-                        "candidates": [
-                          "E",
-                          "NE",
-                          "SE",
-                          "N",
-                          "S",
-                          "NW",
-                          "SW",
-                          "W"
-                        ],
-                        "strategy": "featureCenter"
-                      }
-                    },
-                    "collision": {
-                      "collision": {
-                        "collideWith": [
-                          "role:required",
-                          "role:important"
-                        ],
-                        "hidePolicy": "hide",
-                        "paddingPx": 6
-                      },
-                      "density": {
-                        "enabled": false,
-                        "preserveRequired": true,
-                        "preserveSelected": true
-                      },
-                      "groupId": "transportLabel"
-                    },
-                    "stability": {
-                      "stability": {
-                        "cacheKey": "featureID+zoomBucket",
-                        "enabled": true,
-                        "freezeDuringPan": true,
-                        "hysteresisPx": 36,
-                        "keepPreviousAnchor": true,
-                        "keepPreviousCandidate": false,
-                        "recomputeOnMoveEnd": true,
-                        "recomputeOnZoomEnd": true,
-                        "zoomBucketSize": 1
-                      }
-                    },
-                    "text": {
-                      "labelText": {
-                        "abbreviationEnabled": true,
-                        "adaptiveWrap": true,
-                        "align": "left",
-                        "maxChars": 10,
-                        "maxLines": 3,
-                        "minCharsPerLine": 5,
-                        "multiline": true,
-                        "suffix": "..."
-                      }
-                    },
-                    "visibility": {}
-                  },
-                  "templateId": "point-transport-node"
-                },
-                "multipartAnchor": "featureBbox",
-                "priority": {
-                  "base": 6000,
-                  "mode": "add"
-                },
-                "representation": "geometry",
-                "style": {
-                  "dashPreset": "solid",
-                  "pointSymbol": {
-                    "fallback": {
-                      "behavior": {
-                        "anchor": "geometry",
-                        "offsetPx": {
-                          "x": 0,
-                          "y": 0
-                        },
-                        "visibility": "independent"
-                      },
-                      "fill": {
-                        "fallbackColor": "#0ea5e9",
-                        "field": "DPLID.color",
-                        "mode": "field"
-                      },
-                      "fillOpacity": 0.85,
-                      "halo": {
-                        "color": {
-                          "color": "#ffffff",
-                          "mode": "fixed"
-                        },
-                        "enabled": false,
-                        "widthPx": 2
-                      },
-                      "lineCap": "round",
-                      "lineJoin": "round",
-                      "pointShape": "circle",
-                      "size": 4,
-                      "stroke": {
-                        "color": "#111827",
-                        "mode": "fixed"
-                      },
-                      "strokeOpacity": 0.9,
-                      "weight": 2
-                    },
-                    "image": {
-                      "entries": [
-                        {
-                          "presentation": {
-                            "behavior": {
-                              "anchor": "geometry",
-                              "offsetPx": {
-                                "x": 0,
-                                "y": 0
-                              },
-                              "visibility": "independent"
-                            },
-                            "halo": {
-                              "color": {
-                                "color": "#000000",
-                                "mode": "fixed"
-                              },
-                              "enabled": false,
-                              "widthPx": 0.5
-                            },
-                            "placement": {
-                              "anchor": {
-                                "mode": "center"
-                              },
-                              "offsetPx": {
-                                "x": 0,
-                                "y": 0
-                              }
-                            },
-                            "sizePx": {
-                              "height": 16,
-                              "width": 16
-                            }
-                          },
-                          "sourceForm": "library",
-                          "url": "/image-library/TSR_R.png",
-                          "value": "T"
-                        },
-                        {
-                          "presentation": {
-                            "behavior": {
-                              "anchor": "geometry",
-                              "offsetPx": {
-                                "x": 0,
-                                "y": 0
-                              },
-                              "visibility": "independent"
-                            },
-                            "halo": {
-                              "color": {
-                                "color": "#ffffff",
-                                "mode": "fixed"
-                              },
-                              "enabled": false,
-                              "widthPx": 2
-                            },
-                            "placement": {
-                              "anchor": {
-                                "mode": "center"
-                              },
-                              "offsetPx": {
-                                "x": 0,
-                                "y": 0
-                              }
-                            },
-                            "sizePx": {
-                              "height": 16,
-                              "width": 16
-                            }
-                          },
-                          "sourceForm": "library",
-                          "url": "/image-library/HR_R.png",
-                          "value": "H"
-                        }
-                      ],
-                      "field": "bureau",
-                      "mode": "valueMap"
-                    },
-                    "kind": "externalImage"
-                  }
-                },
-                "when": {
-                  "fields": {
-                    "formula": {
-                      "expression": "C1",
-                      "terms": [
-                        {
-                          "condition": {
-                            "field": "Transfer",
-                            "kind": "fieldCompare",
-                            "operator": "ne",
-                            "value": true
-                          },
-                          "id": "C1",
-                          "relation": "AND"
-                        }
-                      ]
-                    },
-                    "items": [],
-                    "op": "all"
-                  },
-                  "zoom": {
-                    "max": 7,
-                    "min": 4
-                  }
-                }
-              },
-              {
-                "geometryStack": {
-                  "zLevel": 1420
-                },
-                "id": "render-774a31af-403d-4932-8452-57cc3b23683f",
-                "interaction": {
-                  "triggers": {
-                    "boundary": false,
-                    "interior": false,
-                    "label": true,
-                    "line": false,
-                    "point": true
-                  }
-                },
-                "label": {
-                  "candidatePlacement": "aroundAnchor",
-                  "collision": {
-                    "basePriority": 6000,
-                    "role": "important"
-                  },
-                  "mode": "fixed",
-                  "offsetX": 10,
-                  "offsetY": 0,
-                  "placement": "E",
-                  "source": "Name",
-                  "style": {
-                    "family": "bubble-dark",
-                    "size": 14
-                  },
-                  "visible": true,
-                  "withDot": false
-                },
-                "logic": {
-                  "overrides": {
-                    "candidates": {
-                      "anchor": {
-                        "candidates": [
-                          "E",
-                          "NE",
-                          "SE",
-                          "N",
-                          "S",
-                          "NW",
-                          "SW",
-                          "W"
-                        ],
-                        "strategy": "featureCenter"
-                      }
-                    },
-                    "collision": {
-                      "collision": {
-                        "collideWith": [
-                          "role:required",
-                          "role:important"
-                        ],
-                        "hidePolicy": "hide",
-                        "paddingPx": 6
-                      },
-                      "density": {
-                        "enabled": false,
-                        "preserveRequired": true,
-                        "preserveSelected": true
-                      },
-                      "groupId": "transportLabel"
-                    },
-                    "stability": {
-                      "stability": {
-                        "cacheKey": "featureID+zoomBucket",
-                        "enabled": true,
-                        "freezeDuringPan": true,
-                        "hysteresisPx": 36,
-                        "keepPreviousAnchor": true,
-                        "keepPreviousCandidate": false,
-                        "recomputeOnMoveEnd": true,
-                        "recomputeOnZoomEnd": true,
-                        "zoomBucketSize": 1
-                      }
-                    },
-                    "text": {
-                      "labelText": {
-                        "abbreviationEnabled": true,
-                        "adaptiveWrap": true,
-                        "align": "left",
-                        "maxChars": 10,
-                        "maxLines": 3,
-                        "minCharsPerLine": 5,
-                        "multiline": true,
-                        "suffix": "..."
-                      }
-                    },
-                    "visibility": {
-                      "visibility": {
-                        "mode": "always"
-                      }
-                    }
-                  },
-                  "templateId": "point-transport-node"
-                },
-                "multipartAnchor": "featureBbox",
-                "priority": {
-                  "base": 6000,
-                  "mode": "add"
-                },
-                "representation": "geometry",
-                "style": {
-                  "dashPreset": "solid",
-                  "pointSymbol": {
-                    "fallback": {
-                      "behavior": {
-                        "anchor": "geometry",
-                        "offsetPx": {
-                          "x": 0,
-                          "y": 0
-                        },
-                        "visibility": "independent"
-                      },
-                      "fill": {
-                        "fallbackColor": "#0ea5e9",
-                        "field": "DPLID.color",
-                        "mode": "field"
-                      },
-                      "fillOpacity": 0.85,
-                      "halo": {
-                        "color": {
-                          "color": "#ffffff",
-                          "mode": "fixed"
-                        },
-                        "enabled": false,
-                        "widthPx": 2
-                      },
-                      "lineCap": "round",
-                      "lineJoin": "round",
-                      "pointShape": "circle",
-                      "size": 4,
-                      "stroke": {
-                        "color": "#111827",
-                        "mode": "fixed"
-                      },
-                      "strokeOpacity": 0.9,
-                      "weight": 2
-                    },
-                    "image": {
-                      "entries": [
-                        {
-                          "presentation": {
-                            "behavior": {
-                              "anchor": "geometry",
-                              "offsetPx": {
-                                "x": 0,
-                                "y": 0
-                              },
-                              "visibility": "independent"
-                            },
-                            "halo": {
-                              "color": {
-                                "color": "#000000",
-                                "mode": "fixed"
-                              },
-                              "enabled": false,
-                              "widthPx": 0.5
-                            },
-                            "placement": {
-                              "anchor": {
-                                "mode": "center"
-                              },
-                              "offsetPx": {
-                                "x": 0,
-                                "y": 0
-                              }
-                            },
-                            "sizePx": {
-                              "height": 16,
-                              "width": 16
-                            }
-                          },
-                          "sourceForm": "library",
-                          "url": "/image-library/TSR_R.png",
-                          "value": "T"
-                        },
-                        {
-                          "presentation": {
-                            "behavior": {
-                              "anchor": "geometry",
-                              "offsetPx": {
-                                "x": 0,
-                                "y": 0
-                              },
-                              "visibility": "independent"
-                            },
-                            "halo": {
-                              "color": {
-                                "color": "#ffffff",
-                                "mode": "fixed"
-                              },
-                              "enabled": false,
-                              "widthPx": 2
-                            },
-                            "placement": {
-                              "anchor": {
-                                "mode": "center"
-                              },
-                              "offsetPx": {
-                                "x": 0,
-                                "y": 0
-                              }
-                            },
-                            "sizePx": {
-                              "height": 16,
-                              "width": 16
-                            }
-                          },
-                          "sourceForm": "library",
-                          "url": "/image-library/HR_R.png",
-                          "value": "H"
-                        }
-                      ],
-                      "field": "bureau",
-                      "mode": "valueMap"
-                    },
-                    "kind": "externalImage"
-                  }
-                },
-                "when": {
-                  "fields": {
-                    "formula": {
-                      "expression": "C1",
-                      "terms": [
-                        {
-                          "condition": {
-                            "field": "Transfer",
-                            "kind": "fieldCompare",
-                            "operator": "ne",
-                            "value": true
-                          },
-                          "id": "C1",
-                          "relation": "AND"
-                        }
-                      ]
-                    },
-                    "items": [],
-                    "op": "all"
-                  },
-                  "zoom": {
-                    "max": 8,
-                    "min": 8
-                  }
-                }
-              },
-              {
-                "geometryStack": {
-                  "zLevel": 1420
-                },
-                "id": "render-26d9d6e1-f999-4176-8bdd-d1d3df2702c0-transfer",
-                "interaction": {
-                  "triggers": {
-                    "boundary": false,
-                    "interior": false,
-                    "label": true,
-                    "line": false,
-                    "point": true
-                  }
-                },
-                "label": {
-                  "candidatePlacement": "aroundAnchor",
-                  "collision": {
-                    "basePriority": 6000,
-                    "role": "important"
-                  },
-                  "mode": "fixed",
-                  "offsetX": 10,
-                  "offsetY": 0,
-                  "placement": "E",
-                  "source": "Name",
-                  "style": {
-                    "family": "bubble-dark",
-                    "size": 14
-                  },
-                  "visible": true,
-                  "withDot": false
-                },
-                "logic": {
-                  "overrides": {
-                    "candidates": {
-                      "anchor": {
-                        "candidates": [
-                          "E",
-                          "NE",
-                          "SE",
-                          "N",
-                          "S",
-                          "NW",
-                          "SW",
-                          "W"
-                        ],
-                        "strategy": "featureCenter"
-                      }
-                    },
-                    "collision": {
-                      "collision": {
-                        "collideWith": [
-                          "role:required",
-                          "role:important"
-                        ],
-                        "hidePolicy": "hide",
-                        "paddingPx": 6
-                      },
-                      "density": {
-                        "enabled": false,
-                        "preserveRequired": true,
-                        "preserveSelected": true
-                      },
-                      "groupId": "transportLabel"
-                    },
-                    "stability": {
-                      "stability": {
-                        "cacheKey": "featureID+zoomBucket",
-                        "enabled": true,
-                        "freezeDuringPan": true,
-                        "hysteresisPx": 36,
-                        "keepPreviousAnchor": true,
-                        "keepPreviousCandidate": false,
-                        "recomputeOnMoveEnd": true,
-                        "recomputeOnZoomEnd": true,
-                        "zoomBucketSize": 1
-                      }
-                    },
-                    "text": {
-                      "labelText": {
-                        "abbreviationEnabled": true,
-                        "adaptiveWrap": true,
-                        "align": "left",
-                        "maxChars": 10,
-                        "maxLines": 3,
-                        "minCharsPerLine": 5,
-                        "multiline": true,
-                        "suffix": "..."
-                      }
-                    },
-                    "visibility": {}
-                  },
-                  "templateId": "point-transport-node"
-                },
-                "multipartAnchor": "featureBbox",
-                "priority": {
-                  "base": 6000,
-                  "mode": "add"
-                },
-                "representation": "geometry",
-                "style": {
-                  "dashPreset": "solid",
-                  "pointSymbol": {
-                    "fallback": {
-                      "behavior": {
-                        "anchor": "geometry",
-                        "offsetPx": {
-                          "x": 0,
-                          "y": 0
-                        },
-                        "visibility": "independent"
-                      },
-                      "fill": {
-                        "fallbackColor": "#0ea5e9",
-                        "field": "DPLID.color",
-                        "mode": "field"
-                      },
-                      "fillOpacity": 0.85,
-                      "halo": {
-                        "color": {
-                          "color": "#ffffff",
-                          "mode": "fixed"
-                        },
-                        "enabled": false,
-                        "widthPx": 2
-                      },
-                      "lineCap": "round",
-                      "lineJoin": "round",
-                      "pointShape": "circle",
-                      "size": 4,
-                      "stroke": {
-                        "color": "#111827",
-                        "mode": "fixed"
-                      },
-                      "strokeOpacity": 0.9,
-                      "weight": 2
-                    },
-                    "image": {
-                      "mode": "fixed",
-                      "presentation": {
-                        "behavior": {
-                          "anchor": "geometry",
-                          "offsetPx": {
-                            "x": 0,
-                            "y": 0
-                          },
-                          "visibility": "independent"
-                        },
-                        "halo": {
-                          "color": {
-                            "color": "#000000",
-                            "mode": "fixed"
-                          },
-                          "enabled": false,
-                          "widthPx": 0.5
-                        },
-                        "placement": {
-                          "anchor": {
-                            "mode": "center"
-                          },
-                          "offsetPx": {
-                            "x": 0,
-                            "y": 0
-                          }
-                        },
-                        "sizePx": {
-                          "height": 35,
-                          "width": 35
-                        }
-                      },
-                      "sourceForm": "library",
-                      "url": "/image-library/TRS_110px.png"
-                    },
-                    "kind": "externalImage"
-                  }
-                },
-                "when": {
-                  "fields": {
-                    "formula": {
-                      "expression": "C1",
-                      "terms": [
-                        {
-                          "condition": {
-                            "field": "Transfer",
-                            "kind": "fieldCompare",
-                            "operator": "eq",
-                            "value": true
-                          },
-                          "id": "C1",
-                          "relation": "AND"
-                        }
-                      ]
-                    },
-                    "items": [],
-                    "op": "all"
-                  },
-                  "zoom": {
-                    "max": 7,
-                    "min": 4
-                  }
-                }
-              },
-              {
-                "geometryStack": {
-                  "zLevel": 1420
-                },
-                "id": "render-774a31af-403d-4932-8452-57cc3b23683f-transfer",
-                "interaction": {
-                  "triggers": {
-                    "boundary": false,
-                    "interior": false,
-                    "label": true,
-                    "line": false,
-                    "point": true
-                  }
-                },
-                "label": {
-                  "candidatePlacement": "aroundAnchor",
-                  "collision": {
-                    "basePriority": 6000,
-                    "role": "important"
-                  },
-                  "mode": "fixed",
-                  "offsetX": 10,
-                  "offsetY": 0,
-                  "placement": "E",
-                  "source": "Name",
-                  "style": {
-                    "family": "bubble-dark",
-                    "size": 14
-                  },
-                  "visible": true,
-                  "withDot": false
-                },
-                "logic": {
-                  "overrides": {
-                    "candidates": {
-                      "anchor": {
-                        "candidates": [
-                          "E",
-                          "NE",
-                          "SE",
-                          "N",
-                          "S",
-                          "NW",
-                          "SW",
-                          "W"
-                        ],
-                        "strategy": "featureCenter"
-                      }
-                    },
-                    "collision": {
-                      "collision": {
-                        "collideWith": [
-                          "role:required",
-                          "role:important"
-                        ],
-                        "hidePolicy": "hide",
-                        "paddingPx": 6
-                      },
-                      "density": {
-                        "enabled": false,
-                        "preserveRequired": true,
-                        "preserveSelected": true
-                      },
-                      "groupId": "transportLabel"
-                    },
-                    "stability": {
-                      "stability": {
-                        "cacheKey": "featureID+zoomBucket",
-                        "enabled": true,
-                        "freezeDuringPan": true,
-                        "hysteresisPx": 36,
-                        "keepPreviousAnchor": true,
-                        "keepPreviousCandidate": false,
-                        "recomputeOnMoveEnd": true,
-                        "recomputeOnZoomEnd": true,
-                        "zoomBucketSize": 1
-                      }
-                    },
-                    "text": {
-                      "labelText": {
-                        "abbreviationEnabled": true,
-                        "adaptiveWrap": true,
-                        "align": "left",
-                        "maxChars": 10,
-                        "maxLines": 3,
-                        "minCharsPerLine": 5,
-                        "multiline": true,
-                        "suffix": "..."
-                      }
-                    },
-                    "visibility": {
-                      "visibility": {
-                        "mode": "always"
-                      }
-                    }
-                  },
-                  "templateId": "point-transport-node"
-                },
-                "multipartAnchor": "featureBbox",
-                "priority": {
-                  "base": 6000,
-                  "mode": "add"
-                },
-                "representation": "geometry",
-                "style": {
-                  "dashPreset": "solid",
-                  "pointSymbol": {
-                    "fallback": {
-                      "behavior": {
-                        "anchor": "geometry",
-                        "offsetPx": {
-                          "x": 0,
-                          "y": 0
-                        },
-                        "visibility": "independent"
-                      },
-                      "fill": {
-                        "fallbackColor": "#0ea5e9",
-                        "field": "DPLID.color",
-                        "mode": "field"
-                      },
-                      "fillOpacity": 0.85,
-                      "halo": {
-                        "color": {
-                          "color": "#ffffff",
-                          "mode": "fixed"
-                        },
-                        "enabled": false,
-                        "widthPx": 2
-                      },
-                      "lineCap": "round",
-                      "lineJoin": "round",
-                      "pointShape": "circle",
-                      "size": 4,
-                      "stroke": {
-                        "color": "#111827",
-                        "mode": "fixed"
-                      },
-                      "strokeOpacity": 0.9,
-                      "weight": 2
-                    },
-                    "image": {
-                      "mode": "fixed",
-                      "presentation": {
-                        "behavior": {
-                          "anchor": "geometry",
-                          "offsetPx": {
-                            "x": 0,
-                            "y": 0
-                          },
-                          "visibility": "independent"
-                        },
-                        "halo": {
-                          "color": {
-                            "color": "#000000",
-                            "mode": "fixed"
-                          },
-                          "enabled": false,
-                          "widthPx": 0.5
-                        },
-                        "placement": {
-                          "anchor": {
-                            "mode": "center"
-                          },
-                          "offsetPx": {
-                            "x": 0,
-                            "y": 0
-                          }
-                        },
-                        "sizePx": {
-                          "height": 35,
-                          "width": 35
-                        }
-                      },
-                      "sourceForm": "library",
-                      "url": "/image-library/TRS_110px.png"
-                    },
-                    "kind": "externalImage"
-                  }
-                },
-                "when": {
-                  "fields": {
-                    "formula": {
-                      "expression": "C1",
-                      "terms": [
-                        {
-                          "condition": {
-                            "field": "Transfer",
-                            "kind": "fieldCompare",
-                            "operator": "eq",
-                            "value": true
-                          },
-                          "id": "C1",
-                          "relation": "AND"
-                        }
-                      ]
-                    },
-                    "items": [],
-                    "op": "all"
-                  },
-                  "zoom": {
-                    "max": 8,
-                    "min": 8
-                  }
-                }
-              }
-            ]
-          }
-        }
-      },
-      "geometryType": "Point",
-      "inheritDown": {
-        "card": true,
-        "display": true,
-        "fields": true,
-        "search": false
-      },
-      "nodeId": "node-683297c5-54f6-44cc-891d-9ed916752c39",
-      "path": {
-        "class": "RIL",
-        "kind": "STA"
-      },
-      "searchSettings": {
-        "enabled": true,
-        "extension": {
-          "lineChipSource": "station",
-          "mode": "lineChips"
-        },
-        "priority": 100,
-        "queryFields": [
-          "Name",
-          "ID",
-          "Class"
-        ],
-        "subtitle": {
-          "classificationLabel": {
-            "en": "",
-            "zh": "站场"
-          },
-          "mode": "classification"
-        }
-      }
-    },
-    {
-      "card": {
-        "items": [
-          {
             "id": "card-8df64ff1-9550-4cfc-9fb0-c81c1d32ad61",
             "label": {
               "en": "",
@@ -136044,6 +134587,1467 @@
           "mode": "classification"
         }
       }
+    },
+    {
+      "card": {
+        "items": [
+          {
+            "id": "card-e4f49495-7a18-49f1-8b1b-260583a155f9",
+            "label": {
+              "en": "",
+              "zh": "类型"
+            },
+            "options": {
+              "format": "classification"
+            },
+            "renderer": "text",
+            "section": "main",
+            "source": "Class",
+            "visible": true
+          },
+          {
+            "hideWhenEmpty": true,
+            "id": "card-bcc1dce3-1fcc-4826-bd7b-a762e30ebac3",
+            "label": {
+              "en": "",
+              "zh": "高度(y)"
+            },
+            "renderer": "text",
+            "section": "main",
+            "source": "elevation",
+            "visible": true
+          },
+          {
+            "hideWhenEmpty": true,
+            "id": "card-4a9fde2d-b38e-454a-b7f6-2d9317265acc",
+            "label": {
+              "en": "",
+              "zh": "WIKI链接"
+            },
+            "options": {
+              "format": "externalLink",
+              "linkText": "href"
+            },
+            "renderer": "text",
+            "section": "main",
+            "source": "extensions.link.wiki",
+            "visible": true
+          },
+          {
+            "hideWhenEmpty": true,
+            "id": "card-ea5c1598-f259-44e5-b749-843085205de8",
+            "label": {
+              "en": "",
+              "zh": "简介"
+            },
+            "renderer": "text",
+            "section": "main",
+            "source": "extensions.character.brief",
+            "visible": true
+          },
+          {
+            "afterRemaining": true,
+            "hideWhenEmpty": true,
+            "id": "card-279c1294-1807-4843-99eb-d685085d7724",
+            "label": {
+              "en": "",
+              "zh": "创建时间"
+            },
+            "renderer": "text",
+            "section": "other",
+            "source": "CreateTime",
+            "visible": true
+          },
+          {
+            "afterRemaining": true,
+            "hideWhenEmpty": true,
+            "id": "card-4d7e643c-f627-4f05-a056-fc733ff3d802",
+            "label": {
+              "en": "",
+              "zh": "创建者"
+            },
+            "renderer": "text",
+            "section": "other",
+            "source": "CreateBy",
+            "visible": true
+          },
+          {
+            "afterRemaining": true,
+            "hideWhenEmpty": true,
+            "id": "card-3ad716f7-c10e-41aa-ab24-6ab14b09bf8a",
+            "label": {
+              "en": "",
+              "zh": "最后编辑时间"
+            },
+            "renderer": "text",
+            "section": "other",
+            "source": "ModifityTime",
+            "visible": true
+          },
+          {
+            "afterRemaining": true,
+            "hideWhenEmpty": true,
+            "id": "card-c8b73cd6-590b-48db-bcbc-4ed6126327af",
+            "label": {
+              "en": "",
+              "zh": "编辑者"
+            },
+            "renderer": "text",
+            "section": "other",
+            "source": "ModifityBy",
+            "visible": true
+          },
+          {
+            "capsules": {
+              "clickable": true,
+              "collection": "terminalTargets",
+              "colorField": "color",
+              "deduplicate": "first",
+              "missing": "hide",
+              "nameField": "Name",
+              "sourceMode": "inherited",
+              "sources": [
+                "DPLALL[*].ID"
+              ],
+              "terminalScope": {
+                "rows": [
+                  {
+                    "condition": "include",
+                    "id": "c26-DPL",
+                    "path": {
+                      "class": "RIL",
+                      "kind": "DPL"
+                    }
+                  }
+                ]
+              }
+            },
+            "hideWhenEmpty": true,
+            "id": "c26-STA-display",
+            "label": {
+              "en": "",
+              "zh": "经行线路"
+            },
+            "renderer": "capsules",
+            "section": "main",
+            "source": "DPLALL",
+            "visible": true
+          }
+        ],
+        "mode": "fields",
+        "remaining": {
+          "enabled": true,
+          "exclude": [
+            "CoordP",
+            "CoordL",
+            "CoordG",
+            "Conpoints",
+            "Flrpoints",
+            "PLpoints",
+            "Linepoints",
+            "coordinate",
+            "UpdateTime",
+            "updateTime",
+            "UpdateBy",
+            "updateBy",
+            "Class",
+            "Kind",
+            "Skind",
+            "Skind2",
+            "SKind",
+            "SKind2",
+            "STBuilding",
+            "elevation",
+            "extensions.link.wiki",
+            "extensions.character.brief",
+            "platforms",
+            "platforms"
+          ],
+          "hideWhenEmpty": false,
+          "includeSystem": true,
+          "maxArrayLength": 50,
+          "maxDepth": 3,
+          "order": "record",
+          "section": "other"
+        }
+      },
+      "children": [],
+      "classificationLabels": {
+        "class": {
+          "en": "Railway",
+          "zh": "铁路"
+        },
+        "kind": {
+          "en": "Station",
+          "zh": "站场"
+        }
+      },
+      "fields": [
+        {
+          "cardinality": "single",
+          "description": {
+            "en": "",
+            "zh": ""
+          },
+          "fieldId": "field-929ff3f8-117e-4da5-bc07-b9699ae181b8",
+          "input": "text",
+          "key": "Name",
+          "labels": {
+            "en": "",
+            "zh": "车站名"
+          },
+          "required": true,
+          "scenes": {
+            "editor": true,
+            "infocard": true,
+            "search": true,
+            "workflow": true
+          },
+          "sourceRuntimeField": "Name",
+          "type": "string",
+          "validateExistingData": false
+        },
+        {
+          "cardinality": "single",
+          "description": {
+            "en": "",
+            "zh": ""
+          },
+          "fieldId": "field-206e85ea-30d1-47d0-ab76-a7dcafec63fe",
+          "input": "text",
+          "key": "elevation",
+          "labels": {
+            "en": "",
+            "zh": "高度(y)"
+          },
+          "required": false,
+          "scenes": {
+            "editor": true,
+            "infocard": true,
+            "search": false,
+            "workflow": true
+          },
+          "sourceRuntimeField": "elevation",
+          "type": "number",
+          "validateExistingData": false
+        },
+        {
+          "cardinality": "single",
+          "description": {
+            "en": "",
+            "zh": "由 V1 信息卡注册表迁移的可编辑字段。"
+          },
+          "fieldId": "field-90826901-8db5-4bc1-93a8-c90a5052b972",
+          "input": "text",
+          "key": "extensions.link.wiki",
+          "labels": {
+            "en": "",
+            "zh": "WIKI链接"
+          },
+          "scope": "extensions",
+          "type": "string",
+          "validateExistingData": false
+        },
+        {
+          "cardinality": "single",
+          "description": {
+            "en": "",
+            "zh": "由 V1 信息卡注册表迁移的可编辑字段。"
+          },
+          "fieldId": "field-33552721-f4f1-4646-bb67-8d862d5eab6b",
+          "input": "text",
+          "key": "extensions.character.brief",
+          "labels": {
+            "en": "",
+            "zh": "简介"
+          },
+          "scope": "extensions",
+          "type": "string",
+          "validateExistingData": false
+        },
+        {
+          "cardinality": "single",
+          "description": {
+            "en": "",
+            "zh": ""
+          },
+          "fieldId": "c26-STA-DPLID",
+          "format": "inheritanceTarget",
+          "inheritanceTarget": {
+            "displayField": "Name",
+            "fields": [
+              "ID",
+              "Name",
+              "color"
+            ],
+            "matchField": "ID",
+            "targetScope": {
+              "rows": [
+                {
+                  "condition": "include",
+                  "id": "c26-DPL",
+                  "path": {
+                    "class": "RIL",
+                    "kind": "DPL"
+                  }
+                }
+              ]
+            }
+          },
+          "input": "featureSearch",
+          "key": "DPLID",
+          "labels": {
+            "en": "",
+            "zh": "站场展示线"
+          },
+          "required": false,
+          "type": "string"
+        },
+        {
+          "cardinality": "single",
+          "description": {
+            "en": "",
+            "zh": ""
+          },
+          "fieldId": "c27-sta-dplall",
+          "input": "nested",
+          "key": "DPLALL",
+          "labels": {
+            "en": "",
+            "zh": "全部展示线"
+          },
+          "required": false,
+          "type": "nested",
+          "valueSchema": {
+            "items": {
+              "properties": {
+                "ID": {
+                  "inheritanceTarget": {
+                    "displayField": "Name",
+                    "fields": [
+                      "ID",
+                      "Name",
+                      "color"
+                    ],
+                    "matchField": "ID",
+                    "targetScope": {
+                      "rows": [
+                        {
+                          "condition": "include",
+                          "id": "c27-dplall",
+                          "path": {
+                            "class": "RIL",
+                            "kind": "DPL"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "input": "featureSearch",
+                  "labels": {
+                    "en": "",
+                    "zh": "展示线"
+                  },
+                  "type": "string"
+                }
+              },
+              "required": [
+                "ID"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          }
+        },
+        {
+          "cardinality": "single",
+          "description": {
+            "en": "",
+            "zh": ""
+          },
+          "fieldId": "c27-followup-sta-bureau",
+          "input": "text",
+          "key": "bureau",
+          "labels": {
+            "en": "",
+            "zh": "路局代码"
+          },
+          "required": false,
+          "scenes": {
+            "editor": true,
+            "infocard": true,
+            "search": false,
+            "workflow": true
+          },
+          "sourceRuntimeField": "bureau",
+          "type": "string",
+          "validateExistingData": false
+        },
+        {
+          "cardinality": "single",
+          "description": {
+            "en": "",
+            "zh": "是否为换乘站"
+          },
+          "fieldId": "sta-transfer-20261222",
+          "input": "toggle",
+          "key": "Transfer",
+          "labels": {
+            "en": "",
+            "zh": "换乘"
+          },
+          "optionTable": {
+            "rows": [
+              {
+                "label": {
+                  "en": "",
+                  "zh": "为换乘站"
+                },
+                "value": "true"
+              },
+              {
+                "label": {
+                  "en": "",
+                  "zh": "非换乘站"
+                },
+                "value": "false"
+              }
+            ],
+            "valueType": "boolean"
+          },
+          "optionValueType": "boolean",
+          "required": false,
+          "scope": "root",
+          "type": "boolean"
+        }
+      ],
+      "geometryProfiles": {
+        "Point": {
+          "allowMultipleParts": true,
+          "enabled": true,
+          "renderState": "enabled",
+          "zoomPriority": {
+            "rules": [
+              {
+                "geometryStack": {
+                  "zLevel": 1420
+                },
+                "id": "render-eb303763-74f8-4942-a986-eb59e5da2d0f",
+                "interaction": {
+                  "triggers": {
+                    "boundary": false,
+                    "interior": false,
+                    "label": true,
+                    "line": false,
+                    "point": true
+                  }
+                },
+                "label": {
+                  "candidatePlacement": "aroundAnchor",
+                  "collision": {
+                    "basePriority": 6000,
+                    "role": "important"
+                  },
+                  "mode": "fixed",
+                  "offsetY": 0,
+                  "placement": "near",
+                  "source": "Name",
+                  "style": {
+                    "family": "bubble-dark",
+                    "size": 14
+                  },
+                  "visible": false
+                },
+                "logic": {
+                  "overrides": {
+                    "admission": {},
+                    "text": {
+                      "labelText": {
+                        "abbreviationEnabled": true,
+                        "adaptiveWrap": true,
+                        "align": "left",
+                        "maxChars": 10,
+                        "maxLines": 3,
+                        "minCharsPerLine": 5,
+                        "multiline": true,
+                        "suffix": "..."
+                      }
+                    },
+                    "visibility": {}
+                  },
+                  "templateId": "point-transport-node"
+                },
+                "multipartAnchor": "featureBbox",
+                "priority": {
+                  "base": 0,
+                  "mode": "add"
+                },
+                "representation": "hidden",
+                "style": {
+                  "dashPreset": "solid",
+                  "fill": {
+                    "color": "#2563eb",
+                    "mode": "fixed"
+                  },
+                  "fillOpacity": 0.88,
+                  "lineCap": "round",
+                  "lineJoin": "round",
+                  "pointShape": "circle",
+                  "size": 5,
+                  "stroke": {
+                    "color": "#2563eb",
+                    "mode": "fixed"
+                  },
+                  "strokeOpacity": 0.9,
+                  "weight": 2
+                },
+                "when": {
+                  "zoom": {
+                    "max": 3,
+                    "min": 0
+                  }
+                }
+              },
+              {
+                "geometryStack": {
+                  "zLevel": 1420
+                },
+                "id": "render-26d9d6e1-f999-4176-8bdd-d1d3df2702c0",
+                "interaction": {
+                  "triggers": {
+                    "boundary": false,
+                    "interior": false,
+                    "label": true,
+                    "line": false,
+                    "point": true
+                  }
+                },
+                "label": {
+                  "candidatePlacement": "aroundAnchor",
+                  "collision": {
+                    "basePriority": 6000,
+                    "role": "important"
+                  },
+                  "mode": "fixed",
+                  "offsetX": 10,
+                  "offsetY": 0,
+                  "placement": "E",
+                  "source": "Name",
+                  "style": {
+                    "family": "bubble-dark",
+                    "size": 14
+                  },
+                  "visible": true,
+                  "withDot": false
+                },
+                "logic": {
+                  "overrides": {
+                    "candidates": {
+                      "anchor": {
+                        "candidates": [
+                          "E",
+                          "NE",
+                          "SE",
+                          "N",
+                          "S",
+                          "NW",
+                          "SW",
+                          "W"
+                        ],
+                        "strategy": "featureCenter"
+                      }
+                    },
+                    "collision": {
+                      "collision": {
+                        "collideWith": [
+                          "role:required",
+                          "role:important",
+                          "symbol"
+                        ],
+                        "hidePolicy": "hide",
+                        "paddingPx": 6
+                      },
+                      "density": {
+                        "enabled": false,
+                        "preserveRequired": true,
+                        "preserveSelected": true
+                      },
+                      "groupId": "transportLabel"
+                    },
+                    "stability": {
+                      "stability": {
+                        "cacheKey": "featureID+zoomBucket",
+                        "enabled": true,
+                        "freezeDuringPan": true,
+                        "hysteresisPx": 36,
+                        "keepPreviousAnchor": true,
+                        "keepPreviousCandidate": false,
+                        "recomputeOnMoveEnd": true,
+                        "recomputeOnZoomEnd": true,
+                        "zoomBucketSize": 1
+                      }
+                    },
+                    "text": {
+                      "labelText": {
+                        "abbreviationEnabled": true,
+                        "adaptiveWrap": true,
+                        "align": "left",
+                        "maxChars": 10,
+                        "maxLines": 3,
+                        "minCharsPerLine": 5,
+                        "multiline": true,
+                        "suffix": "..."
+                      }
+                    },
+                    "visibility": {}
+                  },
+                  "templateId": "point-transport-node"
+                },
+                "multipartAnchor": "featureBbox",
+                "priority": {
+                  "base": 6000,
+                  "mode": "add"
+                },
+                "representation": "geometry",
+                "style": {
+                  "dashPreset": "solid",
+                  "pointSymbol": {
+                    "fallback": {
+                      "behavior": {
+                        "anchor": "geometry",
+                        "offsetPx": {
+                          "x": 0,
+                          "y": 0
+                        },
+                        "visibility": "independent"
+                      },
+                      "fill": {
+                        "fallbackColor": "#0ea5e9",
+                        "field": "DPLID.color",
+                        "mode": "field"
+                      },
+                      "fillOpacity": 0.85,
+                      "halo": {
+                        "color": {
+                          "color": "#ffffff",
+                          "mode": "fixed"
+                        },
+                        "enabled": false,
+                        "widthPx": 2
+                      },
+                      "lineCap": "round",
+                      "lineJoin": "round",
+                      "pointShape": "circle",
+                      "size": 4,
+                      "stroke": {
+                        "color": "#111827",
+                        "mode": "fixed"
+                      },
+                      "strokeOpacity": 0.9,
+                      "weight": 2
+                    },
+                    "image": {
+                      "entries": [
+                        {
+                          "presentation": {
+                            "behavior": {
+                              "anchor": "geometry",
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              },
+                              "visibility": "independent"
+                            },
+                            "halo": {
+                              "color": {
+                                "color": "#000000",
+                                "mode": "fixed"
+                              },
+                              "enabled": false,
+                              "widthPx": 0.5
+                            },
+                            "placement": {
+                              "anchor": {
+                                "mode": "center"
+                              },
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              }
+                            },
+                            "sizePx": {
+                              "height": 16,
+                              "width": 16
+                            }
+                          },
+                          "sourceForm": "library",
+                          "url": "/image-library/TSR_R.png",
+                          "value": "T"
+                        },
+                        {
+                          "presentation": {
+                            "behavior": {
+                              "anchor": "geometry",
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              },
+                              "visibility": "independent"
+                            },
+                            "halo": {
+                              "color": {
+                                "color": "#ffffff",
+                                "mode": "fixed"
+                              },
+                              "enabled": false,
+                              "widthPx": 2
+                            },
+                            "placement": {
+                              "anchor": {
+                                "mode": "center"
+                              },
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              }
+                            },
+                            "sizePx": {
+                              "height": 16,
+                              "width": 16
+                            }
+                          },
+                          "sourceForm": "library",
+                          "url": "/image-library/HR_R.png",
+                          "value": "H"
+                        }
+                      ],
+                      "field": "bureau",
+                      "mode": "valueMap"
+                    },
+                    "kind": "externalImage"
+                  }
+                },
+                "when": {
+                  "fields": {
+                    "formula": {
+                      "expression": "C1",
+                      "terms": [
+                        {
+                          "condition": {
+                            "field": "Transfer",
+                            "kind": "fieldCompare",
+                            "operator": "ne",
+                            "value": true
+                          },
+                          "id": "C1",
+                          "relation": "AND"
+                        }
+                      ]
+                    },
+                    "items": [],
+                    "op": "all"
+                  },
+                  "zoom": {
+                    "max": 7,
+                    "min": 4
+                  }
+                }
+              },
+              {
+                "geometryStack": {
+                  "zLevel": 1420
+                },
+                "id": "render-774a31af-403d-4932-8452-57cc3b23683f",
+                "interaction": {
+                  "triggers": {
+                    "boundary": false,
+                    "interior": false,
+                    "label": true,
+                    "line": false,
+                    "point": true
+                  }
+                },
+                "label": {
+                  "candidatePlacement": "aroundAnchor",
+                  "collision": {
+                    "basePriority": 6000,
+                    "role": "important"
+                  },
+                  "mode": "fixed",
+                  "offsetX": 10,
+                  "offsetY": 0,
+                  "placement": "E",
+                  "source": "Name",
+                  "style": {
+                    "family": "bubble-dark",
+                    "size": 14
+                  },
+                  "visible": true,
+                  "withDot": false
+                },
+                "logic": {
+                  "overrides": {
+                    "candidates": {
+                      "anchor": {
+                        "candidates": [
+                          "E",
+                          "NE",
+                          "SE",
+                          "N",
+                          "S",
+                          "NW",
+                          "SW",
+                          "W"
+                        ],
+                        "strategy": "featureCenter"
+                      }
+                    },
+                    "collision": {
+                      "collision": {
+                        "collideWith": [
+                          "role:required",
+                          "role:important",
+                          "symbol"
+                        ],
+                        "hidePolicy": "hide",
+                        "paddingPx": 6
+                      },
+                      "density": {
+                        "enabled": false,
+                        "preserveRequired": true,
+                        "preserveSelected": true
+                      },
+                      "groupId": "transportLabel"
+                    },
+                    "stability": {
+                      "stability": {
+                        "cacheKey": "featureID+zoomBucket",
+                        "enabled": true,
+                        "freezeDuringPan": true,
+                        "hysteresisPx": 36,
+                        "keepPreviousAnchor": true,
+                        "keepPreviousCandidate": false,
+                        "recomputeOnMoveEnd": true,
+                        "recomputeOnZoomEnd": true,
+                        "zoomBucketSize": 1
+                      }
+                    },
+                    "text": {
+                      "labelText": {
+                        "abbreviationEnabled": true,
+                        "adaptiveWrap": true,
+                        "align": "left",
+                        "maxChars": 10,
+                        "maxLines": 3,
+                        "minCharsPerLine": 5,
+                        "multiline": true,
+                        "suffix": "..."
+                      }
+                    },
+                    "visibility": {
+                      "visibility": {
+                        "mode": "always"
+                      }
+                    }
+                  },
+                  "templateId": "point-transport-node"
+                },
+                "multipartAnchor": "featureBbox",
+                "priority": {
+                  "base": 6000,
+                  "mode": "add"
+                },
+                "representation": "geometry",
+                "style": {
+                  "dashPreset": "solid",
+                  "pointSymbol": {
+                    "fallback": {
+                      "behavior": {
+                        "anchor": "geometry",
+                        "offsetPx": {
+                          "x": 0,
+                          "y": 0
+                        },
+                        "visibility": "independent"
+                      },
+                      "fill": {
+                        "fallbackColor": "#0ea5e9",
+                        "field": "DPLID.color",
+                        "mode": "field"
+                      },
+                      "fillOpacity": 0.85,
+                      "halo": {
+                        "color": {
+                          "color": "#ffffff",
+                          "mode": "fixed"
+                        },
+                        "enabled": false,
+                        "widthPx": 2
+                      },
+                      "lineCap": "round",
+                      "lineJoin": "round",
+                      "pointShape": "circle",
+                      "size": 4,
+                      "stroke": {
+                        "color": "#111827",
+                        "mode": "fixed"
+                      },
+                      "strokeOpacity": 0.9,
+                      "weight": 2
+                    },
+                    "image": {
+                      "entries": [
+                        {
+                          "presentation": {
+                            "behavior": {
+                              "anchor": "geometry",
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              },
+                              "visibility": "independent"
+                            },
+                            "halo": {
+                              "color": {
+                                "color": "#000000",
+                                "mode": "fixed"
+                              },
+                              "enabled": false,
+                              "widthPx": 0.5
+                            },
+                            "placement": {
+                              "anchor": {
+                                "mode": "center"
+                              },
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              }
+                            },
+                            "sizePx": {
+                              "height": 16,
+                              "width": 16
+                            }
+                          },
+                          "sourceForm": "library",
+                          "url": "/image-library/TSR_R.png",
+                          "value": "T"
+                        },
+                        {
+                          "presentation": {
+                            "behavior": {
+                              "anchor": "geometry",
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              },
+                              "visibility": "independent"
+                            },
+                            "halo": {
+                              "color": {
+                                "color": "#ffffff",
+                                "mode": "fixed"
+                              },
+                              "enabled": false,
+                              "widthPx": 2
+                            },
+                            "placement": {
+                              "anchor": {
+                                "mode": "center"
+                              },
+                              "offsetPx": {
+                                "x": 0,
+                                "y": 0
+                              }
+                            },
+                            "sizePx": {
+                              "height": 16,
+                              "width": 16
+                            }
+                          },
+                          "sourceForm": "library",
+                          "url": "/image-library/HR_R.png",
+                          "value": "H"
+                        }
+                      ],
+                      "field": "bureau",
+                      "mode": "valueMap"
+                    },
+                    "kind": "externalImage"
+                  }
+                },
+                "when": {
+                  "fields": {
+                    "formula": {
+                      "expression": "C1",
+                      "terms": [
+                        {
+                          "condition": {
+                            "field": "Transfer",
+                            "kind": "fieldCompare",
+                            "operator": "ne",
+                            "value": true
+                          },
+                          "id": "C1",
+                          "relation": "AND"
+                        }
+                      ]
+                    },
+                    "items": [],
+                    "op": "all"
+                  },
+                  "zoom": {
+                    "max": 8,
+                    "min": 8
+                  }
+                }
+              },
+              {
+                "geometryStack": {
+                  "zLevel": 1420
+                },
+                "id": "render-26d9d6e1-f999-4176-8bdd-d1d3df2702c0-transfer",
+                "interaction": {
+                  "triggers": {
+                    "boundary": false,
+                    "interior": false,
+                    "label": true,
+                    "line": false,
+                    "point": true
+                  }
+                },
+                "label": {
+                  "candidatePlacement": "aroundAnchor",
+                  "collision": {
+                    "basePriority": 6000,
+                    "role": "important"
+                  },
+                  "mode": "fixed",
+                  "offsetX": 10,
+                  "offsetY": 0,
+                  "placement": "E",
+                  "source": "Name",
+                  "style": {
+                    "family": "bubble-dark",
+                    "size": 14
+                  },
+                  "visible": true,
+                  "withDot": false
+                },
+                "logic": {
+                  "overrides": {
+                    "candidates": {
+                      "anchor": {
+                        "candidates": [
+                          "E",
+                          "NE",
+                          "SE",
+                          "N",
+                          "S",
+                          "NW",
+                          "SW",
+                          "W"
+                        ],
+                        "strategy": "featureCenter"
+                      }
+                    },
+                    "collision": {
+                      "collision": {
+                        "collideWith": [
+                          "role:required",
+                          "role:important",
+                          "symbol"
+                        ],
+                        "hidePolicy": "hide",
+                        "paddingPx": 6
+                      },
+                      "density": {
+                        "enabled": false,
+                        "preserveRequired": true,
+                        "preserveSelected": true
+                      },
+                      "groupId": "transportLabel"
+                    },
+                    "stability": {
+                      "stability": {
+                        "cacheKey": "featureID+zoomBucket",
+                        "enabled": true,
+                        "freezeDuringPan": true,
+                        "hysteresisPx": 36,
+                        "keepPreviousAnchor": true,
+                        "keepPreviousCandidate": false,
+                        "recomputeOnMoveEnd": true,
+                        "recomputeOnZoomEnd": true,
+                        "zoomBucketSize": 1
+                      }
+                    },
+                    "text": {
+                      "labelText": {
+                        "abbreviationEnabled": true,
+                        "adaptiveWrap": true,
+                        "align": "left",
+                        "maxChars": 10,
+                        "maxLines": 3,
+                        "minCharsPerLine": 5,
+                        "multiline": true,
+                        "suffix": "..."
+                      }
+                    },
+                    "visibility": {}
+                  },
+                  "templateId": "point-transport-node"
+                },
+                "multipartAnchor": "featureBbox",
+                "priority": {
+                  "base": 6000,
+                  "mode": "add"
+                },
+                "representation": "geometry",
+                "style": {
+                  "dashPreset": "solid",
+                  "pointSymbol": {
+                    "fallback": {
+                      "behavior": {
+                        "anchor": "geometry",
+                        "offsetPx": {
+                          "x": 0,
+                          "y": 0
+                        },
+                        "visibility": "independent"
+                      },
+                      "fill": {
+                        "fallbackColor": "#0ea5e9",
+                        "field": "DPLID.color",
+                        "mode": "field"
+                      },
+                      "fillOpacity": 0.85,
+                      "halo": {
+                        "color": {
+                          "color": "#ffffff",
+                          "mode": "fixed"
+                        },
+                        "enabled": false,
+                        "widthPx": 2
+                      },
+                      "lineCap": "round",
+                      "lineJoin": "round",
+                      "pointShape": "circle",
+                      "size": 4,
+                      "stroke": {
+                        "color": "#111827",
+                        "mode": "fixed"
+                      },
+                      "strokeOpacity": 0.9,
+                      "weight": 2
+                    },
+                    "image": {
+                      "mode": "fixed",
+                      "presentation": {
+                        "behavior": {
+                          "anchor": "geometry",
+                          "offsetPx": {
+                            "x": 0,
+                            "y": 0
+                          },
+                          "visibility": "independent"
+                        },
+                        "halo": {
+                          "color": {
+                            "color": "#000000",
+                            "mode": "fixed"
+                          },
+                          "enabled": false,
+                          "widthPx": 0.5
+                        },
+                        "placement": {
+                          "anchor": {
+                            "mode": "center"
+                          },
+                          "offsetPx": {
+                            "x": 0,
+                            "y": 0
+                          }
+                        },
+                        "sizePx": {
+                          "height": 35,
+                          "width": 35
+                        }
+                      },
+                      "sourceForm": "library",
+                      "url": "/image-library/TRS_110px.png"
+                    },
+                    "kind": "externalImage"
+                  }
+                },
+                "when": {
+                  "fields": {
+                    "formula": {
+                      "expression": "C1",
+                      "terms": [
+                        {
+                          "condition": {
+                            "field": "Transfer",
+                            "kind": "fieldCompare",
+                            "operator": "eq",
+                            "value": true
+                          },
+                          "id": "C1",
+                          "relation": "AND"
+                        }
+                      ]
+                    },
+                    "items": [],
+                    "op": "all"
+                  },
+                  "zoom": {
+                    "max": 7,
+                    "min": 4
+                  }
+                }
+              },
+              {
+                "geometryStack": {
+                  "zLevel": 1420
+                },
+                "id": "render-774a31af-403d-4932-8452-57cc3b23683f-transfer",
+                "interaction": {
+                  "triggers": {
+                    "boundary": false,
+                    "interior": false,
+                    "label": true,
+                    "line": false,
+                    "point": true
+                  }
+                },
+                "label": {
+                  "candidatePlacement": "aroundAnchor",
+                  "collision": {
+                    "basePriority": 6000,
+                    "role": "important"
+                  },
+                  "mode": "fixed",
+                  "offsetX": 10,
+                  "offsetY": 0,
+                  "placement": "E",
+                  "source": "Name",
+                  "style": {
+                    "family": "bubble-dark",
+                    "size": 14
+                  },
+                  "visible": true,
+                  "withDot": false
+                },
+                "logic": {
+                  "overrides": {
+                    "candidates": {
+                      "anchor": {
+                        "candidates": [
+                          "E",
+                          "NE",
+                          "SE",
+                          "N",
+                          "S",
+                          "NW",
+                          "SW",
+                          "W"
+                        ],
+                        "strategy": "featureCenter"
+                      }
+                    },
+                    "collision": {
+                      "collision": {
+                        "collideWith": [
+                          "role:required",
+                          "role:important",
+                          "symbol"
+                        ],
+                        "hidePolicy": "hide",
+                        "paddingPx": 6
+                      },
+                      "density": {
+                        "enabled": false,
+                        "preserveRequired": true,
+                        "preserveSelected": true
+                      },
+                      "groupId": "transportLabel"
+                    },
+                    "stability": {
+                      "stability": {
+                        "cacheKey": "featureID+zoomBucket",
+                        "enabled": true,
+                        "freezeDuringPan": true,
+                        "hysteresisPx": 36,
+                        "keepPreviousAnchor": true,
+                        "keepPreviousCandidate": false,
+                        "recomputeOnMoveEnd": true,
+                        "recomputeOnZoomEnd": true,
+                        "zoomBucketSize": 1
+                      }
+                    },
+                    "text": {
+                      "labelText": {
+                        "abbreviationEnabled": true,
+                        "adaptiveWrap": true,
+                        "align": "left",
+                        "maxChars": 10,
+                        "maxLines": 3,
+                        "minCharsPerLine": 5,
+                        "multiline": true,
+                        "suffix": "..."
+                      }
+                    },
+                    "visibility": {
+                      "visibility": {
+                        "mode": "always"
+                      }
+                    }
+                  },
+                  "templateId": "point-transport-node"
+                },
+                "multipartAnchor": "featureBbox",
+                "priority": {
+                  "base": 6000,
+                  "mode": "add"
+                },
+                "representation": "geometry",
+                "style": {
+                  "dashPreset": "solid",
+                  "pointSymbol": {
+                    "fallback": {
+                      "behavior": {
+                        "anchor": "geometry",
+                        "offsetPx": {
+                          "x": 0,
+                          "y": 0
+                        },
+                        "visibility": "independent"
+                      },
+                      "fill": {
+                        "fallbackColor": "#0ea5e9",
+                        "field": "DPLID.color",
+                        "mode": "field"
+                      },
+                      "fillOpacity": 0.85,
+                      "halo": {
+                        "color": {
+                          "color": "#ffffff",
+                          "mode": "fixed"
+                        },
+                        "enabled": false,
+                        "widthPx": 2
+                      },
+                      "lineCap": "round",
+                      "lineJoin": "round",
+                      "pointShape": "circle",
+                      "size": 4,
+                      "stroke": {
+                        "color": "#111827",
+                        "mode": "fixed"
+                      },
+                      "strokeOpacity": 0.9,
+                      "weight": 2
+                    },
+                    "image": {
+                      "mode": "fixed",
+                      "presentation": {
+                        "behavior": {
+                          "anchor": "geometry",
+                          "offsetPx": {
+                            "x": 0,
+                            "y": 0
+                          },
+                          "visibility": "independent"
+                        },
+                        "halo": {
+                          "color": {
+                            "color": "#000000",
+                            "mode": "fixed"
+                          },
+                          "enabled": false,
+                          "widthPx": 0.5
+                        },
+                        "placement": {
+                          "anchor": {
+                            "mode": "center"
+                          },
+                          "offsetPx": {
+                            "x": 0,
+                            "y": 0
+                          }
+                        },
+                        "sizePx": {
+                          "height": 35,
+                          "width": 35
+                        }
+                      },
+                      "sourceForm": "library",
+                      "url": "/image-library/TRS_110px.png"
+                    },
+                    "kind": "externalImage"
+                  }
+                },
+                "when": {
+                  "fields": {
+                    "formula": {
+                      "expression": "C1",
+                      "terms": [
+                        {
+                          "condition": {
+                            "field": "Transfer",
+                            "kind": "fieldCompare",
+                            "operator": "eq",
+                            "value": true
+                          },
+                          "id": "C1",
+                          "relation": "AND"
+                        }
+                      ]
+                    },
+                    "items": [],
+                    "op": "all"
+                  },
+                  "zoom": {
+                    "max": 8,
+                    "min": 8
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "geometryType": "Point",
+      "inheritDown": {
+        "card": true,
+        "display": true,
+        "fields": true,
+        "search": false
+      },
+      "nodeId": "node-683297c5-54f6-44cc-891d-9ed916752c39",
+      "path": {
+        "class": "RIL",
+        "kind": "STA"
+      },
+      "searchSettings": {
+        "enabled": true,
+        "extension": {
+          "lineChipSource": "station",
+          "mode": "lineChips"
+        },
+        "priority": 100,
+        "queryFields": [
+          "Name",
+          "ID",
+          "Class"
+        ],
+        "subtitle": {
+          "classificationLabel": {
+            "en": "",
+            "zh": "站场"
+          },
+          "mode": "classification"
+        }
+      }
     }
   ],
   "packageId": "cairnmap-config-v32-semantic",
@@ -137069,7 +137073,7 @@
       }
     ]
   },
-  "revision": 185,
+  "revision": 186,
   "schemaVersion": "cairnmap.config-package.v3",
   "workflows": [
     {
@@ -137684,6 +137688,7 @@
                 "zh": "标签与扩展 · 道岔"
               },
               "outputId": "c26-create-toj-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -137699,6 +137704,7 @@
                 "zh": "所属数据集 · 道岔"
               },
               "outputId": "c26-create-toj-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -167064,6 +167070,7 @@
                 "zh": "标签与扩展 · 输出 1"
               },
               "outputId": "v3-editor-rle-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -167079,6 +167086,7 @@
                 "zh": "所属数据集 · 输出 1"
               },
               "outputId": "v3-editor-rle-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -167333,6 +167341,7 @@
                 "zh": "标签与扩展 · 输出 1"
               },
               "outputId": "v3-editor-dpl-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -167348,6 +167357,7 @@
                 "zh": "所属数据集 · 输出 1"
               },
               "outputId": "v3-editor-dpl-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -167763,6 +167773,7 @@
                 "zh": "标签与扩展 · 道岔"
               },
               "outputId": "v3-editor-toj-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -167778,6 +167789,7 @@
                 "zh": "所属数据集 · 道岔"
               },
               "outputId": "v3-editor-toj-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -168056,6 +168068,7 @@
                 "zh": "标签与扩展 · 输出 1"
               },
               "outputId": "v3-editor-plf-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -168071,6 +168084,7 @@
                 "zh": "所属数据集 · 输出 1"
               },
               "outputId": "v3-editor-plf-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -168346,6 +168360,7 @@
                 "zh": "标签与扩展 · 输出 1"
               },
               "outputId": "v3-editor-sta-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -168361,6 +168376,7 @@
                 "zh": "所属数据集 · 输出 1"
               },
               "outputId": "v3-editor-sta-output",
+              "required": false,
               "systemManaged": true
             },
             {
@@ -168637,6 +168653,7 @@
                 "zh": "标签与扩展 · 输出 1"
               },
               "outputId": "v3-editor-pfb-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -168652,6 +168669,7 @@
                 "zh": "所属数据集 · 输出 1"
               },
               "outputId": "v3-editor-pfb-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -168938,6 +168956,7 @@
                 "zh": "标签与扩展 · 输出 1"
               },
               "outputId": "v3-editor-stb-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -168953,6 +168972,7 @@
                 "zh": "所属数据集 · 输出 1"
               },
               "outputId": "v3-editor-stb-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -169190,6 +169210,7 @@
                 "zh": "标签与扩展 · 输出 1"
               },
               "outputId": "v3-editor-sbp-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -169205,6 +169226,7 @@
                 "zh": "所属数据集 · 输出 1"
               },
               "outputId": "v3-editor-sbp-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -169546,6 +169568,7 @@
                 "zh": "标签与扩展 · 铁路"
               },
               "outputId": "c27-capture-rle-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -169561,6 +169584,7 @@
                 "zh": "所属数据集 · 铁路"
               },
               "outputId": "c27-capture-rle-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -169849,6 +169873,7 @@
                 "zh": "标签与扩展 · 铁路展示线"
               },
               "outputId": "c27-capture-dpl-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -169864,6 +169889,7 @@
                 "zh": "所属数据集 · 铁路展示线"
               },
               "outputId": "c27-capture-dpl-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -170204,6 +170230,7 @@
                 "zh": "标签与扩展 · 站场"
               },
               "outputId": "c27-capture-sta-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -170219,6 +170246,7 @@
                 "zh": "所属数据集 · 站场"
               },
               "outputId": "c27-capture-sta-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -170613,6 +170641,7 @@
                 "zh": "标签与扩展 · 站台"
               },
               "outputId": "c27-capture-plf-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -170628,6 +170657,7 @@
                 "zh": "所属数据集 · 站台"
               },
               "outputId": "c27-capture-plf-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -170936,6 +170966,7 @@
                 "zh": "标签与扩展 · 站台轮廓"
               },
               "outputId": "c27-capture-pfb-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -170951,6 +170982,7 @@
                 "zh": "所属数据集 · 站台轮廓"
               },
               "outputId": "c27-capture-pfb-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -171161,6 +171193,7 @@
                 "zh": "标签与扩展 · 车站建筑"
               },
               "outputId": "c27-capture-stb-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -171176,6 +171209,7 @@
                 "zh": "所属数据集 · 车站建筑"
               },
               "outputId": "c27-capture-stb-output",
+              "required": false,
               "systemManaged": true
             }
           ],
@@ -171353,6 +171387,7 @@
                 "zh": "标签与扩展 · 车站建筑点"
               },
               "outputId": "c27-capture-sbp-output",
+              "required": false,
               "systemManaged": true,
               "tagsExtensions": {
                 "extensionsEnabled": true,
@@ -171368,6 +171403,7 @@
                 "zh": "所属数据集 · 车站建筑点"
               },
               "outputId": "c27-capture-sbp-output",
+              "required": false,
               "systemManaged": true
             }
           ],
