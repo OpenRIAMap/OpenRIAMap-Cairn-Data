@@ -3,7 +3,7 @@
   "releaseId": "review-61f5506de05c26203cfa",
   "cosSource": "cos://openriamap-cairn-data-1433163128/",
   "controlCommit": "19a93562a9bf0201fbb96d5879f1ce5975d1379c",
-  "mirroredAt": "2026-12-24T21:00:03.663Z",
+  "mirroredAt": "2026-12-25T21:00:05.758Z",
   "files": [
     {
       "path": "Current/_release-set.json",
@@ -4699,23 +4699,23 @@
     },
     {
       "path": "Project_Configuration/config.json",
-      "sha256": "32f1503f89ca9de556b2431a78344083563850683bc2b4cefdb0ea4a8b5bc432"
+      "sha256": "ac0dac7c11fed08005f6ccea1725f4d6cf8a521404d5e1d55c996d145f2c0133"
     },
     {
       "path": "Project_Configuration/current.json",
-      "sha256": "378ba31e9865c6d12847d880c1edeedd646c1800f500fddb0ca1cec791963c51"
+      "sha256": "1fc6cdaae3a460243ca2925e667b993e7bb6be6ff64b6dad5dea4397e42a3e91"
     },
     {
       "path": "Project_Configuration/manifest.json",
-      "sha256": "fc646ce15a0c7bc577121b17bfa3ec1d4bca61a653a7d19cb38ffa28b4ffc672"
+      "sha256": "c3fab749ad7f532820f1343a6cc05019623ae18e2985078fe0c3fb053b474624"
     },
     {
       "path": "Project_Configuration/package.zip",
-      "sha256": "d3393432d0fd7a7967c77be00518ab5e3889340eccc78d99ee75ed3ef8b485d3"
+      "sha256": "eb10a11445a3ea269bb8f8fd966f6f29f68a2fbaadc691c389d92a875c7ed73c"
     },
     {
       "path": "Project_Configuration/release.json",
-      "sha256": "f7314835159e43dd4ed6bbe946e1543cc73cb2c19bf539b92b2d2af45c9fc644"
+      "sha256": "7c95ddcedb11133e6008e78f31f968b571ad9117ddc327b7d03068f85a7058a3"
     },
     {
       "path": "Project_Gallery/images/1.png",
@@ -4744,6 +4744,10 @@
     {
       "path": "Project_Gallery/images/default.png",
       "sha256": "6765e567649c42f05685f343d47f89098f48328226ea2810c197ff63ccab2930"
+    },
+    {
+      "path": "Project_Gallery/images/Exchange_R.png",
+      "sha256": "a94bff8bce660ede7da7fdca133556627fd4c366f666d1f63d16aa966198d184"
     },
     {
       "path": "Project_Gallery/images/go.png",
@@ -4826,16 +4830,8 @@
       "sha256": "9ba0f3194ece59bcadf75789f785db020ba4977f9a622b8770286b2a929e993f"
     },
     {
-      "path": "Project_Gallery/images/溯铁_大.png",
-      "sha256": "71308088267ff4aa8735aa25251e50e0c399a39b7f5195f0ad0ee9717ec6c0f7"
-    },
-    {
-      "path": "Project_Gallery/images/溯铁_小.png",
-      "sha256": "defee40727e00b4af4620de8bbddb385ee1a5d1da8f8d2c663361fe83f28eb43"
-    },
-    {
       "path": "Project_Gallery/manifest.json",
-      "sha256": "37eb82b3ff58e1c89639dc12093392525c47ab0aabaf960fbc3fb600b119e173"
+      "sha256": "f5d3d0f88c2dc8b355f96e911ed696a3827b51de4e271f64146ced7473741b1b"
     },
     {
       "path": "Release_Metadata/chunk-catalog/eden-00.json",

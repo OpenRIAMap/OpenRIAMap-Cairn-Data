@@ -135769,12 +135769,12 @@
                           }
                         },
                         "sizePx": {
-                          "height": 35,
-                          "width": 35
+                          "height": 16,
+                          "width": 16
                         }
                       },
                       "sourceForm": "library",
-                      "url": "/image-library/TRS_110px.png"
+                      "url": "/image-library/Exchange_R.png"
                     },
                     "kind": "externalImage"
                   }
@@ -135976,12 +135976,12 @@
                           }
                         },
                         "sizePx": {
-                          "height": 35,
-                          "width": 35
+                          "height": 16,
+                          "width": 16
                         }
                       },
                       "sourceForm": "library",
-                      "url": "/image-library/TRS_110px.png"
+                      "url": "/image-library/Exchange_R.png"
                     },
                     "kind": "externalImage"
                   }
@@ -137073,7 +137073,7 @@
       }
     ]
   },
-  "revision": 186,
+  "revision": 187,
   "schemaVersion": "cairnmap.config-package.v3",
   "workflows": [
     {
