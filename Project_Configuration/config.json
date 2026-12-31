@@ -665,6 +665,58 @@
       }
     },
     "navigation": {
+      "combined": {
+        "auxiliaryWalkMax": 512,
+        "estimates": {
+          "end": {
+            "flight": {
+              "default": 2048,
+              "max": 2048
+            },
+            "walk": {
+              "default": 512,
+              "max": 512
+            }
+          },
+          "facility": {
+            "flight": {
+              "default": 1024,
+              "max": 1024
+            },
+            "walk": {
+              "default": 256,
+              "max": 256
+            }
+          },
+          "gap": {
+            "flight": {
+              "default": 4800,
+              "max": 4800
+            },
+            "walk": {
+              "default": 1200,
+              "max": 1200
+            }
+          },
+          "total": {
+            "flight": {
+              "default": 7200,
+              "max": 7200
+            },
+            "walk": {
+              "default": 1800,
+              "max": 1800
+            }
+          }
+        },
+        "mainChanges": {
+          "default": 2,
+          "max": 4
+        },
+        "sameNetworkBreaks": 2,
+        "schemaVersion": 1,
+        "shortWalkPreference": 50
+      },
       "common": {
         "elytraSpeed": 40,
         "walkSpeed": 4.317
@@ -1360,7 +1412,7 @@
     ]
   },
   "contextBindings": [],
-  "contractRevision": 27,
+  "contractRevision": 28,
   "displayName": {
     "en": "",
     "zh": "铁路显示与采集修复 c27 候选（未激活）"
@@ -137073,8 +137125,12 @@
       }
     ]
   },
-  "revision": 187,
+  "revision": 188,
   "schemaVersion": "cairnmap.config-package.v3",
+  "studioAuthoring": {
+    "entry": "studio.json",
+    "format": "b1/1"
+  },
   "workflows": [
     {
       "external": {
